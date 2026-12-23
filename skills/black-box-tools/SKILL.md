@@ -19,6 +19,6 @@ description: Turn checks and measurements into small commands that answer yes, n
 
 To add one, copy a file in `kit/tools/`. It is found by itself.
 
-What went wrong for us: three of our first fourteen tools failed their own samples. Two of the samples were wrong, one repair was too gentle. Without samples nobody would have known.
+What went wrong for us: four of our first fourteen tools failed their own samples. Three of the samples were wrong, one of them only on another computer, and one repair was too gentle. Without samples nobody would have known.
 
 Planted faults show that a tool sees that kind of fault. They do not show that it sees all others. Fun, beauty and sound need people.
