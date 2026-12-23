@@ -4,6 +4,7 @@ export const id='tunes',about='short tunes for the places of a game',COUNT=24,le
 const M={home:[[0,2],[4,1],[7,1]],climb:[[0,1],[2,1],[4,1],[7,1]],fall:[[7,1],[4,1],[2,1],[0,1]],turn:[[4,.5],[5,.5],[4,1],[2,2]],leap:[[0,1],[9,2],[7,1]],wait:[[7,3],[null,1]],skip:[[0,.5],[4,.5],[0,.5],[4,.5],[7,2]],sigh:[[9,1],[7,3]],step:[[2,1],[0,1],[2,2]],lamp:[[0,1],[7,1],[12,2]]};
 const ASK={home:.05,climb:.35,fall:.3,turn:.45,leap:.75,wait:.1,skip:.6,sigh:.4,step:.2,lamp:.95};
 export const steps=Object.fromEntries(Object.keys(M).map(k=>[k,{about:`motif of ${M[k].length} notes`,ask:ASK[k],teaches:'tune'}])),teaches=()=>['tune'];
+// your own places go here
 const PLACES=['the bakery','the harbor','the attic','the snow road'];
 export function order(n){const r=rng(seedOf('tune'+n));return{id:String(n).padStart(3,'0'),n,place:PLACES[(n-1)%4],hard:.25+.6*r(),seconds:32,known:['tune'],use:[pick(Object.keys(M).filter(k=>ASK[k]>.3),r)],root:57+Math.floor(r()*8)}}
 const beats=k=>M[k].reduce((a,x)=>a+x[1],0);

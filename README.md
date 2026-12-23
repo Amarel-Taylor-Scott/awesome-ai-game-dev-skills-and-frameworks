@@ -138,6 +138,7 @@ We gave a small model (Claude Haiku) only the guides, on 22 December 2026.
 | Write 100 letters for a game | none refused, and good ones |
 | Name and describe 120 ideas | one of 240 answers refused |
 | Put 12 small games into the pack | all 12 on the first try |
+| Invent a world and run the starter with it | worked on the first try: a harbor, a heron who ferries late boats, a motto |
 | Tell the truth in the descriptions | **no.** They promised things that were not in the games. A person rewrote all 12 |
 
 One trial, one project. It shows where a check by a person still matters.

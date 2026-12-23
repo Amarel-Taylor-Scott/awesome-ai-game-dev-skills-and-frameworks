@@ -17,6 +17,8 @@ Write down, in this order:
 
 Test it: ask somebody to tell it back an hour later. What they forgot was not important.
 
+The file has a place for people, object, laws, places, colors, motto and goods. A neighbor is one line there: "the clock mender, who is always early". Keep the longer notes beside it.
+
 Then put it in `world.json` and run `node starter/start.mjs starter/world.json out`. You get a playable game, a brand sheet and a plan from it.
 
 One word, one meaning: if "realm" is a place and "dimension" is a set of laws, never mix them again, in no text and no code.
