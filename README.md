@@ -1,0 +1,225 @@
+# Awesome AI game dev skills and frameworks
+
+**One small world, many things.** 27 short skills, six small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+
+![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
+
+Everything here was cut out of a real family of games you can play now: **[games.teleionlabs.com](https://games.teleionlabs.com)** ([source](https://github.com/Amarel-Taylor-Scott/teleion-fox-games)). Each skill says what went wrong for us, so it does not go wrong for you.
+
+| A runner, 400 levels | A match game, 150 levels and duels | Nine art styles, one fox |
+|:-:|:-:|:-:|
+| ![A fox glides, slides and dodges](media/trails.webp) | ![Two animals play on one board](media/rows.webp) | ![The same fox in nine styles](media/styles.jpg) |
+
+## Start in one minute
+
+Node 20 or newer. Nothing to install.
+
+    git clone https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks
+    cd awesome-ai-game-dev-skills-and-frameworks
+    node starter/start.mjs starter/world.json out
+    python3 -m http.server -d out/game
+
+Now change `starter/world.json`: your people, your colors, your motto. Run it again.
+
+![The starter: a playable game and a brand sheet, made from one file](media/starter.jpg)
+
+Twelve levels, and a test player has won each of them before you see it.
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  W["One small world<br/>two people, one want, one object"] --> G["Games<br/>runner, match game, small games"]
+  W --> S["Stories and letters"]
+  W --> B["Goods<br/>clothing, things, a book"]
+  G --> F["Films<br/>made by the game itself"]
+  G --> M["Music<br/>made by code"]
+  F --> P(("People"))
+  M --> P
+  S --> P
+  P -- "what they stumble over" --> G
+  P -- "what they would wear" --> B
+  B -- "worn in the game too" --> G
+```
+
+## The skills
+
+Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of your project, or just read it.
+
+### World
+*Decide what stays true*
+
+| Skill | Use it to |
+|---|---|
+| [one-small-world](skills/one-small-world/SKILL.md) | Set up a small world that can carry games, music, clothing and films: who lives there, what they want, how they talk |
+| [write-for-players](skills/write-for-players/SKILL.md) | Rules for every word a player or customer reads: letters, hints, buttons, product names |
+| [keep-the-story-straight](skills/keep-the-story-straight/SKILL.md) | Keep names, places, numbers and events consistent across games, films and shop texts |
+
+### Games
+*Rules, players, pictures*
+
+| Skill | Use it to |
+|---|---|
+| [deterministic-core](skills/deterministic-core/SKILL.md) | Build game rules that never draw, never read the clock and never use chance without a seed, so they can be tested, replayed, judged and run on a server |
+| [test-player](skills/test-player/SKILL.md) | Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble |
+| [proof-is-not-a-picture](skills/proof-is-not-a-picture/SKILL.md) | Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots |
+| [match-game](skills/match-game/SKILL.md) | Build a three in a row game with cascades, special pieces, goals and turn based duels |
+| [runner-game](skills/runner-game/SKILL.md) | Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed |
+| [small-games-from-data](skills/small-games-from-data/SKILL.md) | Turn ideas into playable small games without code by combining a kind of play, a place and a law of nature that already exist |
+| [the-first-hour](skills/the-first-hour/SKILL.md) | Design how a game begins: one question at a time, a first lesson, no wall of choices |
+| [phone-ready](skills/phone-ready/SKILL.md) | Make a browser game installable on phones, playable with a thumb and without a network |
+
+### Factories
+*Hundreds of things that hold*
+
+| Skill | Use it to |
+|---|---|
+| [level-factory](skills/level-factory/SKILL.md) | Set up engines that make, prove and repair hundreds of levels, songs, quests or shot lists, with confidence levels and limits |
+| [idea-factory](skills/idea-factory/SKILL.md) | Make many ideas that can really be built, from parts that exist, without copies of each other |
+| [boss-loop](skills/boss-loop/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
+| [small-model-desk](skills/small-model-desk/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
+| [fault-hunt](skills/fault-hunt/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
+
+### Films and music
+*Show it, and let it sound*
+
+| Skill | Use it to |
+|---|---|
+| [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
+| [flash-safe](skills/flash-safe/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
+| [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
+
+### Goods
+*Clothing, things, books*
+
+| Skill | Use it to |
+|---|---|
+| [brand-from-a-game](skills/brand-from-a-game/SKILL.md) | Grow a lifestyle brand from a game world: clothing, home things, books, music and rituals that belong together |
+| [made-to-order-shop](skills/made-to-order-shop/SKILL.md) | Start a shop without stock: choose eight things, calculate what stays, order samples, open quietly |
+| [clear-the-rights](skills/clear-the-rights/SKILL.md) | Check names, characters, fonts, music and safety rules before the first sale |
+
+### Start-up
+*From a hobby to a small company*
+
+| Skill | Use it to |
+|---|---|
+| [gates-not-dreams](skills/gates-not-dreams/SKILL.md) | Plan a small creative company in steps that each have to earn the next one, with numbers that would stop it |
+| [thirty-days](skills/thirty-days/SKILL.md) | A calm plan for the first month of a game with a brand around it, split into what a model can do and what only a person can |
+| [honest-launch](skills/honest-launch/SKILL.md) | Write readmes, store pages and posts that are true, good looking and useful |
+| [one-core-many-hosts](skills/one-core-many-hosts/SKILL.md) | Keep a game or service portable so it can move between cloud providers, a container and a plain server |
+| [clean-copy](skills/clean-copy/SKILL.md) | Put part of a private project on GitHub without leaking secrets, private paths, mail addresses or notes |
+
+## The frameworks
+
+| Framework | What it is | Needs |
+|---|---|---|
+| [level-works](frameworks/level-works/README.md) | five engines and a boss that make, prove and repair levels, tunes, anything a program can try | Node |
+| [match-rows](frameworks/match-rows/rules.mjs) | a match game: board, special pieces, bot, duels, and a picture that plays events | Node, a browser |
+| [runner](frameworks/runner/rules.mjs) | a trail runner: 25 patterns, fair at every speed, three test players | Node |
+| [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
+| [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |
+| [clean-copy](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
+
+```mermaid
+flowchart TD
+  B["Boss: where do the next minutes help most?"] --> K["Keeper: who gets this order?"]
+  K --> M["Pathfinder, Grower, Mosaic, Swarm"] --> T["Try it, many times, with different players"] --> J{"Judge: sure 0 to 100"}
+  J -- "not yet" --> R["Repair that helped before"] --> T
+  J -- good --> D["Desk: one small question for a person or a small model"] --> H["Shelf"]
+  H -. "did it really grow?" .-> B
+```
+
+## What small models could do with this
+
+We gave a small model (Claude Haiku) only the guides, on 22 December 2026.
+
+| Task | Result |
+|---|---|
+| Write 100 letters for a game | none refused, and good ones |
+| Name and describe 120 ideas | one of 240 answers refused |
+| Put 12 small games into the pack | all 12 on the first try |
+| Tell the truth in the descriptions | **no.** They promised things that were not in the games. A person rewrote all 12 |
+
+One trial, one project. It shows where a check by a person still matters.
+
+## Good tools by others
+
+Checked on 22 December 2026: every project exists and none is archived. We have not tried all of them.
+
+**Engines and drawing**
+
+| Project | What for | License |
+|---|---|---|
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 3D in the browser | MIT |
+| [godotengine/godot](https://github.com/godotengine/godot) | full 2D and 3D engine with an editor | MIT |
+| [phaserjs/phaser](https://github.com/phaserjs/phaser) | 2D games for browsers | MIT |
+| [pixijs/pixijs](https://github.com/pixijs/pixijs) | very fast 2D drawing | MIT |
+| [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) | 3D engine for the browser | Apache-2.0 |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | 3D engine for the browser | MIT |
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) | data driven engine in Rust | Apache-2.0 |
+| [raysan5/raylib](https://github.com/raysan5/raylib) | small library in C, many languages | Zlib |
+| [excaliburjs/Excalibur](https://github.com/excaliburjs/Excalibur) | friendly 2D engine in TypeScript | BSD-2-Clause |
+| [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay) | small and playful 2D library | MIT |
+| [pygame-community/pygame-ce](https://github.com/pygame-community/pygame-ce) | 2D games in Python | see repo |
+
+**Rules, physics, worlds**
+
+| Project | What for | License |
+|---|---|---|
+| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | rigid bodies, C++ | MIT |
+| [dimforge/rapier](https://github.com/dimforge/rapier) | 2D and 3D physics, Rust and web | Apache-2.0 |
+| [NateTheGreatt/bitECS](https://github.com/NateTheGreatt/bitECS) | entities and components in TypeScript | MPL-2.0 |
+| [colyseus/colyseus](https://github.com/colyseus/colyseus) | rooms for online play in Node | MIT |
+
+**Levels and assets**
+
+| Project | What for | License |
+|---|---|---|
+| [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | maps and textures from one example | see repo |
+| [mapeditor/tiled](https://github.com/mapeditor/tiled) | level editor | see repo |
+| [deepnight/ldtk](https://github.com/deepnight/ldtk) | level editor for 2D | MIT |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | make 3D files smaller and cleaner | MIT |
+| [google/model-viewer](https://github.com/google/model-viewer) | show a 3D model on any page | Apache-2.0 |
+
+**Sound**
+
+| Project | What for | License |
+|---|---|---|
+| [goldfire/howler.js](https://github.com/goldfire/howler.js) | play sounds everywhere | MIT |
+| [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | make music in the browser | MIT |
+| [chr15m/jsfxr](https://github.com/chr15m/jsfxr) | little retro sound effects | Unlicense |
+
+**Letting a model use the tools**
+
+| Project | What for | License |
+|---|---|---|
+| [anthropics/skills](https://github.com/anthropics/skills) | the skill format, with examples | see repo |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | reference servers for tools | see repo |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | a model works in Blender | GPL-3.0 |
+| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | a model works in the Unity editor | MIT |
+| [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) | a model runs Godot projects | MIT |
+
+**Proving that it works**
+
+| Project | What for | License |
+|---|---|---|
+| [microsoft/playwright](https://github.com/microsoft/playwright) | drive a real browser, take pictures | Apache-2.0 |
+| [dubzzz/fast-check](https://github.com/dubzzz/fast-check) | let a program look for the case that breaks yours | MIT |
+
+**More lists**
+
+| Project | What for | License |
+|---|---|---|
+| [ellisonleao/magictools](https://github.com/ellisonleao/magictools) | game development resources | MIT |
+| [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot) | plugins and scripts for Godot | CC-BY-4.0 |
+| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | free software and free assets | CC-BY-SA-4.0 |
+
+## Honest notes
+
+- Nobody outside our team has judged yet whether the games are fun. Test players only say what is possible.
+- Nothing here is legal, medical or financial advice. The shop numbers in the starter are placeholders for your own.
+- There is no open source license yet, so please ask before you reuse the code in your own project. Reading, running and learning from it is what it is here for.
+
+Ideas and corrections: [open an issue](../../issues). A new skill is welcome if it is one page long, says when to use it, and tells what went wrong at least once.
+
+Copyright 2026 Teleion Labs.

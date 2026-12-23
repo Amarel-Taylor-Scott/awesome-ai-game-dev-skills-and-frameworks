@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+out/
+frameworks/level-works/shelf/
+frameworks/level-works/memory/
+frameworks/level-works/desk/
+frameworks/level-works/out/
