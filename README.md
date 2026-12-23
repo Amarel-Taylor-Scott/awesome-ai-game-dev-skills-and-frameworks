@@ -1,14 +1,14 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 27 short skills, six small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 30 short skills, seven small frameworks, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
 Everything here was cut out of a real family of games you can play now: **[games.teleionlabs.com](https://games.teleionlabs.com)** ([source](https://github.com/Amarel-Taylor-Scott/teleion-fox-games)). Each skill says what went wrong for us, so it does not go wrong for you.
 
-| A runner, 400 levels | A match game, 150 levels and duels | Nine art styles, one fox |
+| A runner, 400 levels | A match game, 150 levels and duels | Seventeen art styles |
 |:-:|:-:|:-:|
-| ![A fox glides, slides and dodges](media/trails.webp) | ![Two animals play on one board](media/rows.webp) | ![The same fox in nine styles](media/styles.jpg) |
+| ![A fox glides, slides and dodges](media/trails.webp) | ![Two animals play on one board](media/rows.webp) | ![One road and one trail in seventeen styles](media/styles.jpg) |
 
 ## Start in one minute
 
@@ -17,7 +17,9 @@ Node 20 or newer. Nothing to install.
     git clone https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks
     cd awesome-ai-game-dev-skills-and-frameworks
     node starter/start.mjs starter/world.json out
-    python3 -m http.server -d out/game
+    python3 -m http.server -d out
+
+Open `/game/` for the match game and `/ride/` for an endless road.
 
 Now change `starter/world.json`: your people, your colors, your motto. Run it again.
 
@@ -67,6 +69,8 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [build-a-runner-game](skills/build-a-runner-game/SKILL.md) | Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed |
 | [small-games-from-data](skills/small-games-from-data/SKILL.md) | Turn ideas into playable small games without code by combining a kind of play, a place and a law of nature that already exist |
 | [first-hour-onboarding](skills/first-hour-onboarding/SKILL.md) | Design how a game begins: one question at a time, a first lesson, no wall of choices |
+| [endless-worlds](skills/endless-worlds/SKILL.md) | Build an endless world with roads, villages and errands, the same for everybody who types the same word |
+| [port-a-game](skills/port-a-game/SKILL.md) | Bring a finished game to another place without changing its rules |
 | [phone-ready](skills/phone-ready/SKILL.md) | Make a browser game installable on phones, playable with a thumb and without a network |
 
 ### Factories
@@ -76,6 +80,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 |---|---|
 | [level-factory](skills/level-factory/SKILL.md) | Set up engines that make, prove and repair hundreds of levels, songs, quests or shot lists, with confidence levels and limits |
 | [idea-factory](skills/idea-factory/SKILL.md) | Make many ideas that can really be built, from parts that exist, without copies of each other |
+| [black-box-tools](skills/black-box-tools/SKILL.md) | Turn checks into small commands that answer yes, no or cannot tell, and know how far to trust each one |
 | [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
 | [use-small-models-well](skills/use-small-models-well/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
 | [find-bugs-with-strange-play](skills/find-bugs-with-strange-play/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
@@ -116,6 +121,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [level-works](frameworks/level-works/README.md) | five engines and a boss that make, prove and repair levels, tunes, anything a program can try | Node |
 | [match-rows](frameworks/match-rows/rules.mjs) | a match game: board, special pieces, bot, duels, and a picture that plays events | Node, a browser |
 | [runner](frameworks/runner/rules.mjs) | a trail runner: 25 patterns, fair at every speed, three test players | Node |
+| [endless-ride](frameworks/endless-ride/rules.mjs) | an endless world with roads, villages, errands and five vehicles; [as a map in the terminal](frameworks/endless-ride/terminal.mjs) | Node |
 | [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
 | [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |
 | [publish-private-code-safely](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
@@ -128,6 +134,74 @@ flowchart TD
   J -- good --> D["Desk: one small question for a person or a small model"] --> H["Shelf"]
   H -. "did it really grow?" .-> B
 ```
+
+## The kit: yes, no, or cannot tell
+
+    node kit/kit.mjs judge trailer.mp4
+
+    yes flash     2.5 flashes a second
+    yes loud      -15.1 LUFS
+    yes moves     0 seconds without a picture
+    yes weighs    39.72 MB
+    YES, as far as 4 tools can tell. The weakest of them is 79 of 100 sure.
+
+Fourteen small commands for films, pictures, sounds, levels, folders and texts. Each ends with 0, 1 or 2, so any script or model can use it. Each is [tested with good samples and planted faults](kit/README.md), and the graph knows how strong every link is:
+
+```mermaid
+flowchart LR
+  alike[["alike"]]
+  endless[["endless"]]
+  flash[["flash"]]
+  links[["links"]]
+  loud[["loud"]]
+  moves[["moves"]]
+  plain[["plain"]]
+  private[["private"]]
+  quick[["quick"]]
+  same[["same"]]
+  sees[["sees"]]
+  soften[["soften"]]
+  weighs[["weighs"]]
+  winnable[["winnable"]]
+  picture("picture") --> alike
+  alike -- "measures 79" --> unchanged{{"unchanged"}}
+  words("words") --> endless
+  endless -- "measures 79" --> a_whole_world{{"a whole world"}}
+  film("film") --> flash
+  flash == "measures 83" ==> calm{{"calm"}}
+  folder("folder") --> links
+  text("text") --> links
+  links -- "measures 79" --> connected{{"connected"}}
+  film("film") --> loud
+  sound("sound") --> loud
+  loud -- "measures 79" --> pleasant_to_hear{{"pleasant to hear"}}
+  film("film") --> moves
+  moves -- "measures 79" --> alive{{"alive"}}
+  text("text") --> plain
+  words("words") --> plain
+  plain -- "measures 79" --> easy_to_read{{"easy to read"}}
+  folder("folder") --> private
+  text("text") --> private
+  private -- "measures 79" --> safe_to_show{{"safe to show"}}
+  cmd("command") --> quick
+  quick -- "measures 79" --> fast_enough{{"fast enough"}}
+  cmd("command") --> same
+  same -- "measures 79" --> repeatable{{"repeatable"}}
+  picture("picture") --> sees
+  sees -- "measures 79" --> shows_something{{"shows something"}}
+  film("film") --> soften
+  soften -- "makes a better 71" --> film{{"film"}}
+  soften -- "repairs 71" --> calm{{"calm"}}
+  folder("folder") --> weighs
+  film("film") --> weighs
+  picture("picture") --> weighs
+  page("page") --> weighs
+  weighs -- "measures 79" --> light_enough{{"light enough"}}
+  level("level") --> winnable
+  winnable -- "measures 79" --> possible{{"possible"}}
+```
+
+Nothing here measures fun, beauty or a nice sound. That needs people.
 
 ## What small models could do with this
 

@@ -1,0 +1,5 @@
+// Does a command give the same answer every time? The first question about any engine. kit same -- node game.mjs --seed=4
+import {spawnSync,sha,yes,no,write,join} from '../lib.mjs';
+export const about='a command that gives different answers',takes='command',asks='repeatable',needs=[],unit='different answers in 3 runs';
+export function run(cmd){const S=new Set();for(let i=0;i<3;i++){const r=spawnSync(cmd[0],cmd.slice(1),{maxBuffer:1<<28,timeout:120000});if(r.error)return no('it does not start: '+r.error.code);S.add(sha(Buffer.concat([r.stdout,Buffer.from([r.status??255])])))}return S.size===1?yes(1,unit):no('the same call gave different answers',S.size,unit)}
+export const samples=d=>({good:[[process.execPath,'-e','console.log([3,1,2].sort())'],[process.execPath,'-e','let s=7;for(let i=0;i<9;i++)s=s*31%97;console.log(s)'],['echo','always the same']],bad:[[process.execPath,'-e','console.log(Math.random())'],[process.execPath,'-e','console.log(process.hrtime.bigint())'],[process.execPath,write(join(d,'pid.mjs'),'console.log(process.pid)')]]});

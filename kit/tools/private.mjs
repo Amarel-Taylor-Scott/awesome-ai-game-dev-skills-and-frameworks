@@ -1,0 +1,7 @@
+// Nothing private in a folder that is about to be shown: keys, home folders, mail addresses. A search for patterns is not an audit.
+import {isDir,walk,readFileSync,write,mkdirSync,join,yes,no} from '../lib.mjs';
+export const about='things that must not be published',takes=['folder','text'],asks='safe to show',needs=[],unit='private things';
+const NO={'a key':/AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|\bsk-[A-Za-z0-9_-]{20,}|-----BEGIN [A-Z ]*PRIVATE KE[Y]|\beyJ[\w-]{20,}\.eyJ/,'a home folder':/\/home\/[a-z][\w-]*\/|\/Users\/[A-Za-z][\w-]*\//,'a mail address':/[\w.+-]+@(?!example\.|users\.noreply)[\w-]+\.(?:com|org|net|io)\b/};
+export function run([f]){const B=[];for(const p of isDir(f)?walk(f):[f]){const b=readFileSync(p);if(b.subarray(0,2000).includes(0))continue;const t=b.toString();for(const [w,r] of Object.entries(NO)){const m=t.match(r);if(m)B.push(`${p.replace(f,'').replace(/^\//,'')||p}: ${w}, line ${t.slice(0,m.index).split('\n').length}`)}}return B.length?no(B.slice(0,3).join('; '),B.length,unit):yes(0,unit)}
+const D=(d,n,t)=>{const p=join(d,n);mkdirSync(p);write(join(p,'a.txt'),t);return[p]};
+export const samples=d=>({good:[D(d,'g1','hello, see src/home/start.mjs'),D(d,'g2','write to somebody@example.com'),D(d,'g3','a sketch-of-a-very-long-word-without-secrets')],bad:[D(d,'b1','key '+'AKIA'+'ABCDEFGHIJKLMNOP'),D(d,'b2','open /ho'+'me/ann/notes.txt'),D(d,'b3','ask ann@'+'mail.com')]});

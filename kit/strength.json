@@ -1,0 +1,72 @@
+{
+ "alike": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "endless": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "flash": {
+  "good": 8,
+  "all": 8,
+  "strength": 83
+ },
+ "links": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "loud": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "moves": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "plain": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "private": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "quick": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "same": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "sees": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "soften": {
+  "good": 4,
+  "all": 4,
+  "strength": 71
+ },
+ "weighs": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ },
+ "winnable": {
+  "good": 6,
+  "all": 6,
+  "strength": 79
+ }
+}

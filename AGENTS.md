@@ -5,5 +5,6 @@ Pick one skill from `skills/`. Each says when to use it. Read only that one, do 
 - To begin something new: `skills/one-small-world`, then `node starter/start.mjs starter/world.json out`
 - To make many things: `skills/level-factory`
 - To write anything a person reads: `skills/write-for-players`
+- To check something: `node kit/kit.mjs judge THING`. 0 is yes, 1 is no, 2 is cannot tell. Never report a 2 as a yes
 - Before you publish: `skills/publish-private-code-safely`, `skills/honest-launch`
 - Check: `node --test test/*.test.mjs`
