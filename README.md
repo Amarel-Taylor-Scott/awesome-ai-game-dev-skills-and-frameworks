@@ -10,6 +10,8 @@ Everything here was cut out of a real family of games you can play now: **[games
 |:-:|:-:|:-:|
 | ![A fox glides, slides and dodges](media/trails.webp) | ![Two animals play on one board](media/rows.webp) | ![One road and one trail in seventeen styles](media/styles.jpg) |
 
+![An endless road by motorcycle, sidecar and van](media/ride.webp)
+
 ## Start in one minute
 
 Node 20 or newer. Nothing to install.
