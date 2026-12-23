@@ -1,6 +1,6 @@
 ---
-name: deterministic-core
-description: Build game rules that never draw, never read the clock and never use chance without a seed, so they can be tested, replayed, judged and run on a server. Use at the start of any game, or when bugs cannot be repeated.
+name: repeatable-game-rules
+description: Build game rules that never draw, never read the clock and never use chance without a seed, so they can be tested, replayed, judged and run on a server. Use at the start of any game, or when bugs cannot be repeated. Formerly deterministic-core.
 ---
 
 # A core that always gives the same answer

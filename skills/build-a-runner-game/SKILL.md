@@ -1,6 +1,6 @@
 ---
-name: runner-game
-description: Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed. Use for endless runners, trail games or auto scrolling platformers.
+name: build-a-runner-game
+description: Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed. Use for endless runners, trail games or auto scrolling platformers. Formerly runner-game.
 ---
 
 # A runner

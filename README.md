@@ -60,13 +60,13 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 
 | Skill | Use it to |
 |---|---|
-| [deterministic-core](skills/deterministic-core/SKILL.md) | Build game rules that never draw, never read the clock and never use chance without a seed, so they can be tested, replayed, judged and run on a server |
-| [test-player](skills/test-player/SKILL.md) | Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble |
-| [proof-is-not-a-picture](skills/proof-is-not-a-picture/SKILL.md) | Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots |
-| [match-game](skills/match-game/SKILL.md) | Build a three in a row game with cascades, special pieces, goals and turn based duels |
-| [runner-game](skills/runner-game/SKILL.md) | Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed |
+| [repeatable-game-rules](skills/repeatable-game-rules/SKILL.md) | Build game rules that never draw, never read the clock and never use chance without a seed, so they can be tested, replayed, judged and run on a server |
+| [bot-playtesters](skills/bot-playtesters/SKILL.md) | Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble |
+| [check-what-players-see](skills/check-what-players-see/SKILL.md) | Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots |
+| [build-a-match-game](skills/build-a-match-game/SKILL.md) | Build a three in a row game with cascades, special pieces, goals and turn based duels |
+| [build-a-runner-game](skills/build-a-runner-game/SKILL.md) | Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed |
 | [small-games-from-data](skills/small-games-from-data/SKILL.md) | Turn ideas into playable small games without code by combining a kind of play, a place and a law of nature that already exist |
-| [the-first-hour](skills/the-first-hour/SKILL.md) | Design how a game begins: one question at a time, a first lesson, no wall of choices |
+| [first-hour-onboarding](skills/first-hour-onboarding/SKILL.md) | Design how a game begins: one question at a time, a first lesson, no wall of choices |
 | [phone-ready](skills/phone-ready/SKILL.md) | Make a browser game installable on phones, playable with a thumb and without a network |
 
 ### Factories
@@ -76,9 +76,9 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 |---|---|
 | [level-factory](skills/level-factory/SKILL.md) | Set up engines that make, prove and repair hundreds of levels, songs, quests or shot lists, with confidence levels and limits |
 | [idea-factory](skills/idea-factory/SKILL.md) | Make many ideas that can really be built, from parts that exist, without copies of each other |
-| [boss-loop](skills/boss-loop/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
-| [small-model-desk](skills/small-model-desk/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
-| [fault-hunt](skills/fault-hunt/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
+| [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
+| [use-small-models-well](skills/use-small-models-well/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
+| [find-bugs-with-strange-play](skills/find-bugs-with-strange-play/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
 
 ### Films and music
 *Show it, and let it sound*
@@ -86,7 +86,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | Skill | Use it to |
 |---|---|
 | [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
-| [flash-safe](skills/flash-safe/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
+| [flash-safety-check](skills/flash-safety-check/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
 | [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
 
 ### Goods
@@ -103,11 +103,11 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 
 | Skill | Use it to |
 |---|---|
-| [gates-not-dreams](skills/gates-not-dreams/SKILL.md) | Plan a small creative company in steps that each have to earn the next one, with numbers that would stop it |
-| [thirty-days](skills/thirty-days/SKILL.md) | A calm plan for the first month of a game with a brand around it, split into what a model can do and what only a person can |
+| [business-plan-in-steps](skills/business-plan-in-steps/SKILL.md) | Plan a small creative company in steps that each have to earn the next one, with numbers that would stop it |
+| [first-30-days](skills/first-30-days/SKILL.md) | A calm plan for the first month of a game with a brand around it, split into what a model can do and what only a person can |
 | [honest-launch](skills/honest-launch/SKILL.md) | Write readmes, store pages and posts that are true, good looking and useful |
-| [one-core-many-hosts](skills/one-core-many-hosts/SKILL.md) | Keep a game or service portable so it can move between cloud providers, a container and a plain server |
-| [clean-copy](skills/clean-copy/SKILL.md) | Put part of a private project on GitHub without leaking secrets, private paths, mail addresses or notes |
+| [portable-hosting](skills/portable-hosting/SKILL.md) | Keep a game or service portable so it can move between cloud providers, a container and a plain server |
+| [publish-private-code-safely](skills/publish-private-code-safely/SKILL.md) | Put part of a private project on GitHub without leaking secrets, private paths, mail addresses or notes |
 
 ## The frameworks
 
@@ -118,7 +118,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [runner](frameworks/runner/rules.mjs) | a trail runner: 25 patterns, fair at every speed, three test players | Node |
 | [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
 | [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |
-| [clean-copy](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
+| [publish-private-code-safely](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
 
 ```mermaid
 flowchart TD
@@ -219,8 +219,8 @@ Checked on 22 December 2026: every project exists and none is archived. We have 
 
 - Nobody outside our team has judged yet whether the games are fun. Test players only say what is possible.
 - Nothing here is legal, medical or financial advice. The shop numbers in the starter are placeholders for your own.
-- There is no open source license yet, so please ask before you reuse the code in your own project. Reading, running and learning from it is what it is here for.
+- Code, skills and texts are under the [MIT license](LICENSE): use them, change them, sell what you build. The fox characters, the art and the clips in `media/` [stay ours](media/README.md).
 
 Ideas and corrections: [open an issue](../../issues). A new skill is welcome if it is one page long, says when to use it, and tells what went wrong at least once.
 
-Copyright 2026 Teleion Labs.
+Copyright 2026 Teleion Labs. [MIT license](LICENSE), except `media/`.

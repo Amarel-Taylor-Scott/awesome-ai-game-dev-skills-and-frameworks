@@ -1,6 +1,6 @@
 ---
-name: proof-is-not-a-picture
-description: Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots. Use after tests pass and before anybody is told that something works.
+name: check-what-players-see
+description: Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots. Use after tests pass and before anybody is told that something works. Formerly proof-is-not-a-picture.
 ---
 
 # Proof is not a picture

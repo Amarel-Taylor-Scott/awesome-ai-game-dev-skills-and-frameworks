@@ -1,6 +1,6 @@
 ---
-name: clean-copy
-description: Put part of a private project on GitHub without leaking secrets, private paths, mail addresses or notes. Use before the first push and for every push after it.
+name: publish-private-code-safely
+description: Put part of a private project on GitHub without leaking secrets, private paths, mail addresses or notes. Use before the first push and for every push after it. Formerly clean-copy.
 ---
 
 # A clean copy

@@ -1,6 +1,6 @@
 ---
-name: small-model-desk
-description: Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks. Use to cut cost, or when several people or models write for one product.
+name: use-small-models-well
+description: Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks. Use to cut cost, or when several people or models write for one product. Formerly small-model-desk.
 ---
 
 # The desk

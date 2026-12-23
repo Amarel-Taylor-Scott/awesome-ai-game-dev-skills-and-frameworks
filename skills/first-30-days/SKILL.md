@@ -1,6 +1,6 @@
 ---
-name: thirty-days
-description: A calm plan for the first month of a game with a brand around it, split into what a model can do and what only a person can. Use when somebody asks where to begin.
+name: first-30-days
+description: A calm plan for the first month of a game with a brand around it, split into what a model can do and what only a person can. Use when somebody asks where to begin. Formerly thirty-days.
 ---
 
 # Thirty days

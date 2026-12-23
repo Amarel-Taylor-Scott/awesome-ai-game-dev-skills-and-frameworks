@@ -1,6 +1,6 @@
 ---
-name: the-first-hour
-description: Design how a game begins: one question at a time, a first lesson, no wall of choices. Use for start pages, menus, tutorials, or when players leave early.
+name: first-hour-onboarding
+description: Design how a game begins: one question at a time, a first lesson, no wall of choices. Use for start pages, menus, tutorials, or when players leave early. Formerly the-first-hour.
 ---
 
 # The first hour

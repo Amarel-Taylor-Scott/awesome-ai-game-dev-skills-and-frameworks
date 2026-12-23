@@ -1,6 +1,6 @@
 ---
-name: test-player
-description: Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble. Use before making levels in number.
+name: bot-playtesters
+description: Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble. Use before making levels in number. Formerly test-player.
 ---
 
 # A test player

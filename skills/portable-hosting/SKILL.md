@@ -1,6 +1,6 @@
 ---
-name: one-core-many-hosts
-description: Keep a game or service portable so it can move between cloud providers, a container and a plain server. Use before choosing a host, or when a bill or a grant changes the plan.
+name: portable-hosting
+description: Keep a game or service portable so it can move between cloud providers, a container and a plain server. Use before choosing a host, or when a bill or a grant changes the plan. Formerly one-core-many-hosts.
 ---
 
 # One core, many hosts

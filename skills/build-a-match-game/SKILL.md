@@ -1,6 +1,6 @@
 ---
-name: match-game
-description: Build a three in a row game with cascades, special pieces, goals and turn based duels. Use for match three, puzzle or versus board games.
+name: build-a-match-game
+description: Build a three in a row game with cascades, special pieces, goals and turn based duels. Use for match three, puzzle or versus board games. Formerly match-game.
 ---
 
 # A match game

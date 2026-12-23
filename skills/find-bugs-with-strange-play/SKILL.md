@@ -1,6 +1,6 @@
 ---
-name: fault-hunt
-description: Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable. Use before a release or when players report strange things.
+name: find-bugs-with-strange-play
+description: Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable. Use before a release or when players report strange things. Formerly fault-hunt.
 ---
 
 # A fault hunt

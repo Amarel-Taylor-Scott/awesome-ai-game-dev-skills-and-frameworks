@@ -1,6 +1,6 @@
 ---
-name: flash-safe
-description: Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them. Use on every video before it is shown to anybody.
+name: flash-safety-check
+description: Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them. Use on every video before it is shown to anybody. Formerly flash-safe.
 ---
 
 # No more than three flashes a second

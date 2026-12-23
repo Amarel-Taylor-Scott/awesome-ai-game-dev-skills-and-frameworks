@@ -1,6 +1,6 @@
 ---
-name: boss-loop
-description: Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself. Use for long autonomous work with several kinds of tasks.
+name: long-work-with-a-supervisor
+description: Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself. Use for long autonomous work with several kinds of tasks. Formerly boss-loop.
 ---
 
 # A boss that looks at results
