@@ -12,6 +12,12 @@ Everything here was cut out of a real family of games you can play now: **[games
 
 ![An endless road by motorcycle, sidecar and van](media/ride.webp)
 
+## Start to finish
+
+**[The handbook](HANDBOOK.md)** goes from an empty folder to a world with two games, a story, covers, borders and a film. Every command in it is run by a test each time something here changes.
+
+![A film made by the handbook: an animal runs past lamps at night, in seven beats](media/handbook.webp)
+
 ## Start in one minute
 
 Node 20 or newer. Nothing to install.

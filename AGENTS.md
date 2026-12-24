@@ -2,6 +2,7 @@
 
 Pick one skill from `skills/`. Each says when to use it. Read only that one, do it, then look at the result with your own eyes before you say that it works.
 
+- The whole way once, every line tested: `HANDBOOK.md`
 - To begin something new: `skills/one-small-world`, then `node starter/start.mjs starter/world.json out`
 - To make many things: `skills/level-factory`
 - To write anything a person reads: `skills/write-for-players`

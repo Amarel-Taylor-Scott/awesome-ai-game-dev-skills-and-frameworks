@@ -1,5 +1,5 @@
 // Storylines: who wants what, what goes wrong, what is planted early and matters late. Between two beats stands "but" or "therefore", never "and then".
-export const id='storylines',about='seven beats with something planted and something paid back, for films of 20 seconds to 10 minutes';
+export const id='storylines',about='seven beats with something planted and something paid back, for films of 45 seconds to 10 minutes';
 // a thing that is planted has to be used, and only what was planted may save anybody
 export const parts={
   want:{deliver:{say:h=>`${h.who} has to bring ${h.thing} to ${h.other} before ${h.time}.`,tags:['way']},find:{say:h=>`${h.who} looks for ${h.other}, who has not come home by ${h.time}.`,tags:['way']},keep:{say:h=>`${h.who} has promised to keep ${h.thing} safe until ${h.time}.`,tags:['stay']},mend:{say:h=>`${h.who} has to mend ${h.thing} before ${h.time}, or ${h.other} sits in the dark.`,tags:['stay']},hide:{say:h=>`${h.who} has broken ${h.thing} and hopes that ${h.other} does not notice before ${h.time}.`,tags:['stay','secret']}},

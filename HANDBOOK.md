@@ -1,0 +1,267 @@
+# The handbook: from an empty folder to a world with games, a film, covers and a test
+
+Every command on this page is run by a program each time something in this repository changes ([test/handbook.test.mjs](test/handbook.test.mjs)). It runs them in this order, in a fresh copy. If one of them stops working, the check turns red.
+
+You need [Node](https://nodejs.org) 20 or newer. Chapter 8 also needs `ffmpeg`, Python 3 and Playwright. Nothing else, and no account anywhere.
+
+It takes about ten minutes. The example is a harbor at night with a heron who brings the last boat home. Copy it as it is. Change it when it works.
+
+## 1. Get it
+
+```text
+git clone https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks
+cd awesome-ai-game-dev-skills-and-frameworks
+```
+
+See what is there:
+
+```sh
+node factories/factory.mjs list
+node kit/kit.mjs list
+```
+
+## 2. One page of truth
+
+Everything comes out of this file: names, colors, places, how people talk. Two people, one thing, one sentence that is always true.
+
+```sh
+mkdir -p harbor
+cat > harbor/world.json <<'JSON'
+{
+ "name": "The Last Boat",
+ "motto": "Nobody sleeps before the last boat is in.",
+ "feeling": "a green lamp at the end of a long pier",
+ "object": "a coil of rope",
+ "mends": "harbor bell",
+ "laws": ["Every boat is waited for", "The lamp is never moved", "A stranger gets the dry blanket"],
+ "runner": {"name": "Tilda", "is": "a heron who brings late boats home", "never": ["sleeps before midnight"]},
+ "keeper": {"name": "Anselm", "is": "an old otter who keeps the harbor lamp"},
+ "neighbors": ["the net mender", "the lighthouse cat", "a boy with one boot", "two arguing gulls"],
+ "numbers": {"piers": 3},
+ "never": ["Christmas"],
+ "colors": {"night": "#10263a", "light": "#ffd98a", "accent": "#e2603c", "paper": "#fdf4e3"},
+ "places": [
+  {"name": "The Long Pier", "sky": ["#10263a", "#2f6d74"], "ground": ["#1d4650", "#2b6164"]},
+  {"name": "Net Street", "sky": ["#2b2148", "#a8576b"], "ground": ["#4a3450", "#7a4a5a"]},
+  {"name": "Bell Rock", "sky": ["#0f2036", "#4a5f9a"], "ground": ["#26406a", "#3d5585"]}
+ ],
+ "asks": ["{who} needs a dry blanket.", "{who} is waiting on the pier.", "{who} heard the bell twice."],
+ "goods": [
+  {"name": "The dry blanket", "price": 58, "cost": 27},
+  {"name": "Tilda on a shirt", "price": 30, "cost": 13},
+  {"name": "A mug for the late", "price": 18, "cost": 8.5}
+ ],
+ "goal": 12000
+}
+JSON
+```
+
+| Field | What it does |
+|---|---|
+| `runner`, `keeper` | the two people. One moves, one stays |
+| `object`, `mends` | what is carried, and what can break |
+| `laws` | what is always true. Stories come from somebody who nearly breaks one |
+| `numbers`, `never` | what the consistency check watches |
+| `places` | each has two colors for the sky and two for the ground |
+| `goods`, `goal` | what one could sell, with price and cost, and what should be left after a year. The plan is worked out from these. The numbers here are guesses: ask a print shop for yours |
+
+## 3. Write something, and hold it against the truth
+
+```sh
+cat > harbor/letter.txt <<'TXT'
+Dear neighbor,
+
+the last boat came in at ten past one. Tilda had seen its lamp before anybody else, and she said nothing, because Anselm was asleep on his chair with the rope in his lap.
+
+We have three piers and one dry blanket. Tonight that was enough.
+
+The harbor
+TXT
+node factories/factory.mjs check harbor/world.json harbor/letter.txt
+node kit/kit.mjs plain harbor/letter.txt
+```
+
+It says `nothing contradicts the page of truth` and `yes`. Now a letter with three mistakes. The check has to say no, and the exclamation mark tells the shell that we expect exactly that:
+
+```sh
+cat > harbor/wrong.txt <<'TXT'
+Tilde ran along all five piers. It was Christmas.
+TXT
+! node factories/factory.mjs check harbor/world.json harbor/wrong.txt
+```
+
+A whole series is held against itself as a list of events. Here the rope is given away before anybody has it:
+
+```sh
+cat > harbor/series.json <<'JSON'
+[
+ {"ep": 1, "who": "Anselm", "does": "take", "what": "the rope"},
+ {"ep": 2, "who": "Anselm", "does": "give", "what": "the rope", "to": "Tilda"},
+ {"ep": 3, "who": "Tilda", "does": "use", "what": "the rope"}
+]
+JSON
+node factories/factory.mjs check harbor/world.json harbor/series.json
+```
+
+## 4. Two games and a brand sheet
+
+```sh
+node starter/start.mjs harbor/world.json harbor/out
+```
+
+In `harbor/out` there are now `game/` (twelve levels, each one won by a test player before you see it), `ride/` (an endless road from above), `brand.html` and `PLAN.md`. Play them:
+
+```text
+python3 -m http.server -d harbor/out 8000
+```
+
+Open `http://localhost:8000/game/` and `http://localhost:8000/ride/`.
+
+Is the endless world whole? Is the road dry, does a letter arrive, is it the same place twice?
+
+```sh
+node kit/kit.mjs endless "The Last Boat"
+```
+
+## 5. A story in seven beats
+
+```sh
+node factories/factory.mjs make storylines --n 12 --world harbor/world.json --seconds 60 --out harbor/stories
+cat harbor/stories/storylines-1.md
+```
+
+What saves somebody was planted early. Between the beats stands "but" and "therefore". Stories need 45 seconds or more; for less, the factory says no and why.
+
+Read them aloud, choose one, and write its sentences again in your own words. The order is the part that works. The words are only a skeleton.
+
+## 6. The first two seconds, and the cover
+
+```sh
+cat > harbor/words.json <<'JSON'
+{"question": "Who is still out there?", "number": "3 piers, 1 blanket", "secret": "He never told her", "rule": "Never move the lamp", "before": "Before the bell rings", "title": "The Last Boat", "clock": "One hour left", "end": "Would you have waited?", "promise": "Tomorrow the bell rings twice."}
+JSON
+node factories/factory.mjs make openings --n 8 --world harbor/world.json --words harbor/words.json --out harbor/openings
+node factories/factory.mjs make thumbnails --n 9 --size youtube --tag "Episode 1" --world harbor/world.json --words harbor/words.json --out harbor/covers
+node factories/factory.mjs make thumbnails --n 9 --size reel --world harbor/world.json --words harbor/words.json --out harbor/covers-tall
+```
+
+Open `harbor/openings/index.html` and `harbor/covers/index.html`. To put your own picture on the covers add `--picture`, followed by the address of a PNG with a clear background.
+
+## 7. Borders, for letters, cards and prints
+
+```sh
+node factories/factory.mjs make borders --n 6 --w 1275 --h 1650 --motif rope --world harbor/world.json --out harbor/borders
+node factories/factory.mjs parts borders
+```
+
+Each one is an SVG for any size. The pattern closes at every corner.
+
+## 8. The film
+
+One file that plays in any browser:
+
+```sh
+node factories/film.mjs harbor/stories/made.json harbor/world.json harbor/film.html --question "Would you have waited?"
+```
+
+It takes the first story. All animals in it have one simple shape, in the colors of your world, whether they are herons or otters. To draw your own, change the function `animal` in `factories/film.mjs`; everything else stays.
+
+ Every picture is worked out from the time alone, so the same second always looks the same. That makes it possible to turn it into an MP4, 1080 by 1920, with steps on the wooden pier and a quiet chord, both worked out here. The steps are more toy than real; [why, and what to do](skills/sound-of-the-ground/SKILL.md). This needs `ffmpeg` and Playwright:
+
+```text
+pip install playwright
+playwright install chromium
+python3 factories/record.py harbor/film.html harbor/film.mp4 --ground wood
+```
+
+A minute of film takes a few minutes. For a first look, four seconds are enough:
+
+<!-- needs: ffmpeg playwright -->
+```sh
+python3 factories/record.py harbor/film.html harbor/look.mp4 --ground wood --seconds 4 --fps 12
+node kit/kit.mjs flash harbor/look.mp4
+node kit/kit.mjs loud harbor/look.mp4
+node kit/kit.mjs moves harbor/look.mp4
+```
+
+The kit says whether something is broken: flashes that can hurt people, sound that is missing or too loud, a picture that stands still. It does not say whether the film is good. For that you need people who are allowed to be strict.
+
+## 9. Does a model understand a noisy group?
+
+First read one lobby yourself, then see how far one gets without understanding anything:
+
+```sh
+node frameworks/loud-lobby/run.mjs --show 5 --level 2
+node frameworks/loud-lobby/run.mjs --level 2 --n 20
+```
+
+To test a model, give the command that asks it. It gets the question on its input and writes the answer. Here a small program takes the place of the model and always gives the same answer, so you see the whole way without an account:
+
+```sh
+cat > harbor/stubborn.sh <<'SH'
+#!/bin/sh
+cat > /dev/null
+echo '{"1":"mill","2":"eight","3":"Moth","4":"Moth","5":"mill"}'
+SH
+chmod +x harbor/stubborn.sh
+node frameworks/loud-lobby/run.mjs --level 1 --n 5 --name "the stubborn one" --ask "$PWD/harbor/stubborn.sh"
+```
+
+## 10. Before anybody else sees it
+
+```sh
+node kit/kit.mjs links harbor/stories
+node kit/kit.mjs private harbor
+node kit/kit.mjs weighs harbor
+node kit/kit.mjs same -- node factories/factory.mjs parts storylines
+node kit/kit.mjs judge harbor/letter.txt
+```
+
+Every tool ends with 0 for yes, 1 for no and 2 for cannot tell. **A 2 is never a yes.** The tools test themselves with good samples and planted faults:
+
+```sh
+node kit/kit.mjs prove plain --dry
+node kit/kit.mjs prove links --dry
+```
+
+To give away only a part of a private folder, name the files and folders you want to show. The filter copies only those, and copies nothing at all if it finds a key, a home folder or a mail address:
+
+```sh
+python3 frameworks/clean-copy/clean_copy.py harbor harbor-public world.json letter.txt stories covers
+```
+
+## 11. Make it better
+
+1. Show it to two strict readers who do not know each other's answer. Ask for the place, the reason and the repair, not for a number.
+2. Repair the heaviest three. Not all twenty.
+3. Put the old and the new version side by side, twice, with the sides changed. Keep the one that wins both times. Ours rejected one of our own improvements that way.
+4. Tell the factory what won, and it will prefer what belongs together:
+
+```sh
+cat > harbor/votes.jsonl <<'JSONL'
+{"choice": {"layout": "left", "hook": "question", "ground": "glow", "letters": "bare", "mark": "none", "tone": "warm"}, "good": true}
+{"choice": {"layout": "bottom", "hook": "number", "ground": "plain", "letters": "plate", "mark": "ring", "tone": "pale"}, "good": false}
+JSONL
+node factories/factory.mjs learn thumbnails harbor/votes.jsonl
+```
+
+The votes are kept in `factories/strengths.json`. Delete that file to forget them.
+
+## When something does not work
+
+| What you see | What it means |
+|---|---|
+| `Nothing came through` | the wishes exclude each other. The line says which rule refused most |
+| `?` and exit code 2 | a program is missing (often `ffmpeg`), or the tool does not know this kind of file |
+| `Your world still needs` | a field is missing in `world.json`. Chapter 2 has all of them |
+| `there are no beats` | `film.mjs` wants the `made.json` of the storyline factory |
+| Playwright cannot find a browser | `playwright install chromium` |
+| A name is reported that is right | add it to `people` in `world.json` |
+
+## Where to go from here
+
+- Every part has a page of its own in [skills/](skills/). Each says when to use it and what went wrong for us.
+- For models that work here: [AGENTS.md](AGENTS.md).
+- A real family of games made this way: [games.teleionlabs.com](https://games.teleionlabs.com), [source](https://github.com/Amarel-Taylor-Scott/teleion-fox-games).
+
+What this cannot do: know whether something is fun, or moving, or needed. The machines keep out what is broken. The rest is yours.
