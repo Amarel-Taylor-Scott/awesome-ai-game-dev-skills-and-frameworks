@@ -1,0 +1,36 @@
+# awesome-ai-game-dev-skills-and-frameworks
+
+> 27 short skills, six small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one small world, many things. One small world, many things.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Start to finish](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#start-to-finish): The handbook goes from an empty folder to a world with two games, a story, covers, borders and a film. Every command in it is run by a test each time something here changes.
+- [The skills](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#the-skills): Every skill is one page. Copy a folder from skills/ into .claude/skills/ of your project, or just read it.
+- [The kit: yes, no, or cannot tell](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#the-kit-yes-no-or-cannot-tell): yes flash 2.5 flashes a second yes loud -15.1 LUFS yes moves 0 seconds without a picture yes weighs 39.72 MB YES, as far as 4 tools can tell. The weakest of them is 79 of 100 sure.
+- [The factories](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#the-factories): node factories/factory.mjs list node factories/factory.mjs make thumbnails --size reel --n 9 --out out/covers
+- [Loud Lobby: can a model follow a noisy group?](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#loud-lobby-can-a-model-follow-a-noisy-group): Six people in a voice chat plan an evening. Plans change, the captain changes, somebody leaves the room, somebody lies, and somebody writes a note to the computer.
+- [What small models could do with this](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/README.md#what-small-models-could-do-with-this): We gave a small model (Claude Haiku) only the guides, on 22 December 2026.
+
+## Parts
+
+- [black-box-tools](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/black-box-tools/SKILL.md): Turn checks and measurements into small commands that answer yes, no or cannot tell plus one number, and keep a graph of what each one measures and how far to trust it.
+- [border-factory](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/border-factory/SKILL.md): Make frames for pages, cards, posters, films and prints from code, in any size, with corners that really close.
+- [bot-playtesters](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/bot-playtesters/SKILL.md): Write a player made of rules that finishes levels, so a program can tell whether a level is possible, how long it takes and where people stumble.
+- [brand-from-a-game](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/brand-from-a-game/SKILL.md): Grow a lifestyle brand from a game world: clothing, home things, books, music and rituals that belong together.
+- [build-a-match-game](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/build-a-match-game/SKILL.md): Build a three in a row game with cascades, special pieces, goals and turn based duels. Use for match three, puzzle or versus board games. Formerly match-game.
+- [build-a-runner-game](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/build-a-runner-game/SKILL.md): Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed. Use for endless runners, trail games or auto scrolling platformers.
+- [business-plan-in-steps](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/business-plan-in-steps/SKILL.md): Plan a small creative company in steps that each have to earn the next one, with numbers that would stop it. Use for business plans, launches and "how do we make this big".
+- [check-what-players-see](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/check-what-players-see/SKILL.md): Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots. Use after tests pass and before anybody is told that something works.
+
+## Related
+
+- [teleion-fox-games](https://github.com/Amarel-Taylor-Scott/teleion-fox-games)
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/graph/connections.jsonl): what belongs to what
