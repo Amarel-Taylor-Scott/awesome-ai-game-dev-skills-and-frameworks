@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 32 short skills, nine small frameworks, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 37 short skills, nine small frameworks, five factories, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -83,6 +83,11 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [level-factory](skills/level-factory/SKILL.md) | Set up engines that make, prove and repair hundreds of levels, songs, quests or shot lists, with confidence levels and limits |
 | [idea-factory](skills/idea-factory/SKILL.md) | Make many ideas that can really be built, from parts that exist, without copies of each other |
 | [black-box-tools](skills/black-box-tools/SKILL.md) | Turn checks into small commands that answer yes, no or cannot tell, and know how far to trust each one |
+| [border-factory](skills/border-factory/SKILL.md) | Make frames for pages, cards, films and prints, with corners that really close |
+| [cover-factory](skills/cover-factory/SKILL.md) | Make thumbnails and covers one can read as small as a stamp |
+| [openings-and-endings](skills/openings-and-endings/SKILL.md) | Plan and preview the first two seconds and the last three of a film |
+| [storyline-factory](skills/storyline-factory/SKILL.md) | Build stories in seven beats: planted early, paid back late |
+| [consistency-check](skills/consistency-check/SKILL.md) | Hold texts and whole series against one page of truth |
 | [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
 | [test-with-a-lobby](skills/test-with-a-lobby/SKILL.md) | Test whether a model can follow a noisy group talk in which plans change |
 | [use-small-models-well](skills/use-small-models-well/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
@@ -208,6 +213,23 @@ flowchart LR
 ```
 
 Nothing here measures fun, beauty or a nice sound. That needs people.
+
+## The factories
+
+    node factories/factory.mjs list
+    node factories/factory.mjs make thumbnails --size reel --n 9 --out out/covers
+
+![Borders and covers, each made and checked by a factory](media/factories.jpg)
+
+A factory is a list of parts, the rules of what fits together, and checks that say no. All of them share [one engine](factories/engine.mjs) without dependencies: it walks through the parts, keeps to what fits, leaves out copies, and learns from votes which parts go well together.
+
+| Factory | Ways that fit | It refuses, for example |
+|---|--:|---|
+| borders | 5,700 | a pattern that does not close at the corner |
+| thumbnails | 3,968 | letters one cannot read as small as a stamp |
+| openings | 7,677 | a question at the end without a way to answer |
+| storylines | 910 | something planted that never matters |
+| consistency | | it makes nothing, it finds contradictions |
 
 ## Loud Lobby: can a model follow a noisy group?
 
