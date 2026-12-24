@@ -215,13 +215,16 @@ Six people in a voice chat plan an evening. Plans change, the captain changes, s
 
 | Right answers of 100 | Level 1 | Level 2 | Level 3 | Level 4 |
 |---|:-:|:-:|:-:|:-:|
-| Claude Haiku | 99 | 98 | 95 | 91 |
-| Whole lobbies without a mistake, of 20 | 19 | 18 | 14 | 12 |
-| Last word heard, no understanding | 44 | 24 | 19 | 21 |
+| Claude Haiku | 99 | 97 | 97 | 95 |
+| Whole lobbies without a mistake, of 20 | 19 | 17 | 17 | 15 |
+| Last word heard, no understanding | 42 | 20 | 17 | 24 |
 
 24 December 2026, 20 lobbies on each level, one run, no tools. Haiku reads the whole talk; a player hears it once.
 
-What we learned about our own test: a model gave "wrong" answers that were a fair reading of an unclear rule. We made the rule clear and asked again. On level 3 it went from 91 to 95.
+What we learned about our own test, on the first day:
+
+- Twice the model gave "wrong" answers that were a fair reading of an unclear text. We made the text clear and asked again. The table shows the last round; the first one said 91 on level 4.
+- We had shuffled with a random sort. Every engine sorts in its own way, so the same number was another lobby in a browser than in Node. Now it is a fair shuffle, and a test compares them.
 
 ## What small models could do with this
 

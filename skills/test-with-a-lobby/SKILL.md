@@ -15,7 +15,8 @@ The command gets the question on its input and writes the answer. Any model fits
 3. Three players without understanding are always tested too: last word heard, said most often, first captain only. If one of them does well, the test is bad. On level 1 one of them does, so level 1 is only for warming up.
 4. Kinds of question: agreed, never said, captain, first word, and what somebody knows who was out of the room.
 5. Count whole lobbies as well. One wrong meeting place is enough to stand alone at the mill.
-6. **Read the mistakes before you believe them.** Four of our first wrong answers came from one unclear rule, not from the model. We repaired the rule and asked the same lobbies again.
-7. Few tries are few. The runner prints a careful lower end beside every result.
+6. **Read the mistakes before you believe them.** Many of our first wrong answers came from one unclear rule and one unclear question, not from the model. We repaired both and asked again.
+7. Never shuffle by sorting with a coin. Each engine does it differently, and the same seed is another lobby.
+8. Few tries are few. The runner prints a careful lower end beside every result.
 
 It is text only. Real voice chat is harder: people overlap, and nobody writes "...".
