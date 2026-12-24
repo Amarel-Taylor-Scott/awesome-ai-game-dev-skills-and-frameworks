@@ -100,7 +100,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 |---|---|
 | [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
 | [flash-safety-check](skills/flash-safety-check/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
-| [sound-of-the-ground](skills/sound-of-the-ground/SKILL.md) | Make steps that fit snow, leaves, wood or water, from code and without recordings |
+| [sound-of-the-ground](skills/sound-of-the-ground/SKILL.md) | Make steps that fit the ground, and learn why different is not the same as real |
 | [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
 
 ### Goods
@@ -131,7 +131,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [match-rows](frameworks/match-rows/rules.mjs) | a match game: board, special pieces, bot, duels, and a picture that plays events | Node, a browser |
 | [runner](frameworks/runner/rules.mjs) | a trail runner: 25 patterns, fair at every speed, three test players | Node |
 | [endless-ride](frameworks/endless-ride/rules.mjs) | an endless world with roads, villages, errands and five vehicles; [as a map in the terminal](frameworks/endless-ride/terminal.mjs) | Node |
-| [ground-sounds](frameworks/ground-sounds/ground.mjs) | steps on eleven kinds of ground, worked out sample by sample; [as a WAV file for films](frameworks/ground-sounds/cli.mjs) | Node, a browser |
+| [ground-sounds](frameworks/ground-sounds/ground.mjs) | steps on eleven kinds of ground, worked out sample by sample, more toy than real; [as a WAV file for films](frameworks/ground-sounds/cli.mjs) | Node, a browser |
 | [loud-lobby](frameworks/loud-lobby/lobby.mjs) | a test for language models: six people in a voice chat, all at once, and one certain truth | Node |
 | [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
 | [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |

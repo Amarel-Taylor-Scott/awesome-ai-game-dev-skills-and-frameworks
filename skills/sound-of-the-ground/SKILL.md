@@ -1,6 +1,6 @@
 ---
 name: sound-of-the-ground
-description: Make footsteps, hooves and paws that fit the ground, from code and without recordings, for games and films. Use when characters walk on snow, leaves, wood, water or stone and all of it sounds the same.
+description: Choose and make footsteps, hooves and paws that fit the ground, from free recordings or from code, for games and films. Use when characters walk on snow, leaves, wood, water or stone and all of it sounds the same.
 ---
 
 # Snow is not wood
@@ -16,4 +16,6 @@ In a browser: `new Feet(audioContext, output).play('leaves', {loud: .4})`.
 4. Never play the same take twice in a row. Left and right foot lie a little apart.
 5. In films take the moments from the animation (`--at`), never by hand.
 6. **Measure that they differ.** Our test takes new steps and has a program guess the ground. It has to be right 95 times in 100.
-7. Then listen. The measurement says that they are different, not that they are good. Nobody has judged ours by ear yet.
+7. **Then let somebody hear it. That was our mistake.** All eleven differed, and our test was happy. An open listening model called them a drum machine, a metronome and a laser, and named the right ground once in eleven. Free recordings (CC0, for example bigsoundbank.com), cut into single steps, came to four of eight, and in six of eight it heard somebody walking.
+
+So: use real steps where it should sound real. Take these worked out ones for toys, signs, cartoons and tests, or while a file is still loading. Ask each page for its licence, and write it down beside the sound.
