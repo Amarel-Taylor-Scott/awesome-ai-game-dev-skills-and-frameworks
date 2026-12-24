@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 30 short skills, seven small frameworks, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 32 short skills, nine small frameworks, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -84,6 +84,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [idea-factory](skills/idea-factory/SKILL.md) | Make many ideas that can really be built, from parts that exist, without copies of each other |
 | [black-box-tools](skills/black-box-tools/SKILL.md) | Turn checks into small commands that answer yes, no or cannot tell, and know how far to trust each one |
 | [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
+| [test-with-a-lobby](skills/test-with-a-lobby/SKILL.md) | Test whether a model can follow a noisy group talk in which plans change |
 | [use-small-models-well](skills/use-small-models-well/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
 | [find-bugs-with-strange-play](skills/find-bugs-with-strange-play/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
 
@@ -94,6 +95,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 |---|---|
 | [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
 | [flash-safety-check](skills/flash-safety-check/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
+| [sound-of-the-ground](skills/sound-of-the-ground/SKILL.md) | Make steps that fit snow, leaves, wood or water, from code and without recordings |
 | [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
 
 ### Goods
@@ -124,6 +126,8 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [match-rows](frameworks/match-rows/rules.mjs) | a match game: board, special pieces, bot, duels, and a picture that plays events | Node, a browser |
 | [runner](frameworks/runner/rules.mjs) | a trail runner: 25 patterns, fair at every speed, three test players | Node |
 | [endless-ride](frameworks/endless-ride/rules.mjs) | an endless world with roads, villages, errands and five vehicles; [as a map in the terminal](frameworks/endless-ride/terminal.mjs) | Node |
+| [ground-sounds](frameworks/ground-sounds/ground.mjs) | steps on eleven kinds of ground, worked out sample by sample; [as a WAV file for films](frameworks/ground-sounds/cli.mjs) | Node, a browser |
+| [loud-lobby](frameworks/loud-lobby/lobby.mjs) | a test for language models: six people in a voice chat, all at once, and one certain truth | Node |
 | [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
 | [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |
 | [publish-private-code-safely](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
@@ -204,6 +208,20 @@ flowchart LR
 ```
 
 Nothing here measures fun, beauty or a nice sound. That needs people.
+
+## Loud Lobby: can a model follow a noisy group?
+
+Six people in a voice chat plan an evening. Plans change, the captain changes, somebody leaves the room, somebody lies, and somebody writes a note to the computer. A program knows what was agreed, because it wrote the talk around it. [You can play it yourself](https://games.teleionlabs.com/lobby/).
+
+| Right answers of 100 | Level 1 | Level 2 | Level 3 | Level 4 |
+|---|:-:|:-:|:-:|:-:|
+| Claude Haiku | 99 | 98 | 95 | 91 |
+| Whole lobbies without a mistake, of 20 | 19 | 18 | 14 | 12 |
+| Last word heard, no understanding | 44 | 24 | 19 | 21 |
+
+24 December 2026, 20 lobbies on each level, one run, no tools. Haiku reads the whole talk; a player hears it once.
+
+What we learned about our own test: a model gave "wrong" answers that were a fair reading of an unclear rule. We made the rule clear and asked again. On level 3 it went from 91 to 95.
 
 ## What small models could do with this
 
