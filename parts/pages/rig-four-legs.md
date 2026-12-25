@@ -2,7 +2,7 @@
 
 ![A walk for anything on four legs](../pictures/rig-four-legs.jpg)
 
-Gives the joints of four legs for any speed, from a slow walk to a gallop. A foot on the ground stays where it is, measured to a thousandth of a body length, so nothing slides. Only numbers come out, so it fits any engine. Bodies for fox, wolf, bear, deer, horse, cat, badger and elephant.
+Gives the joints of four legs for any speed, from a slow walk to a gallop. A foot on the ground stays where it is, measured to a thousandth of a body length, so nothing slides. Only numbers come out, so it fits any engine. Bodies for fox, wolf, dog, bear, deer, horse, cat, badger and elephant.
 
     import {walker,BODIES} from './rigs/four-legs.mjs'; const p=walker(BODIES.deer).pose({distance,pace,time})
 

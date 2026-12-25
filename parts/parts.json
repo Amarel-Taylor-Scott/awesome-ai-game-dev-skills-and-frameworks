@@ -978,7 +978,7 @@
    "parts/rigs/four-legs.mjs"
   ],
   "use": "import {walker,BODIES} from './rigs/four-legs.mjs'; const p=walker(BODIES.deer).pose({distance,pace,time})",
-  "text": "Gives the joints of four legs for any speed, from a slow walk to a gallop. A foot on the ground stays where it is, measured to a thousandth of a body length, so nothing slides. Only numbers come out, so it fits any engine. Bodies for fox, wolf, bear, deer, horse, cat, badger and elephant.",
+  "text": "Gives the joints of four legs for any speed, from a slow walk to a gallop. A foot on the ground stays where it is, measured to a thousandth of a body length, so nothing slides. Only numbers come out, so it fits any engine. Bodies for fox, wolf, dog, bear, deer, horse, cat, badger and elephant.",
   "asked": [
    "how to stop feet sliding in a walk animation",
    "procedural quadruped walk cycle",
@@ -1006,7 +1006,7 @@
    "procedural gait"
   ],
   "attributes": {
-   "bodies": 8,
+   "bodies": 9,
    "runs_offline": true
   },
   "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/rig-four-legs.md"
