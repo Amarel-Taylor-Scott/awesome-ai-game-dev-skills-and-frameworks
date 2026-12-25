@@ -934,6 +934,43 @@
   "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-oil.md"
  },
  {
+  "id": "look-recipes",
+  "kind": "module",
+  "title": "325 looks, each one a small text",
+  "files": [
+   "parts/looks/recipes.mjs"
+  ],
+  "use": "import {Recipe} from './looks/recipes.mjs'; const look=new Recipe(renderer).set({sat:0,hatch:{f:6,n:3,c:'#222'}}); look.render(scene,camera,time)",
+  "text": "Draws any three.js scene after a recipe of a few words: woodcut, toy bricks, silent film, stained glass, blueprint, gold. The recipe is data, so a program or a language model can write new ones. Sizes follow the height of the picture, so a phone and a cinema get the same look. Moving film flicker stays far below what can harm people.",
+  "asked": [
+   "hundreds of art styles for three.js",
+   "describe a visual style as json",
+   "make a scene look like a woodcut or an old film"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "works with"
+   ]
+  ],
+  "names": [
+   "style presets",
+   "look book",
+   "post processing presets",
+   "film look"
+  ],
+  "needs": [
+   "three"
+  ],
+  "attributes": {
+   "engine": "three.js",
+   "looks": 325
+  },
+  "folder": "looks",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-recipes.md"
+ },
+ {
   "id": "rig-four-legs",
   "kind": "rig",
   "title": "A walk for anything on four legs",

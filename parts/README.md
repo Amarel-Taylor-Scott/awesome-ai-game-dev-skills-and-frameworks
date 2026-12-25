@@ -75,6 +75,7 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 | Part | What it is |
 |---|---|
 | [Looks: one 3D scene in seventeen art styles](pages/looks.md) | Draws any three.js scene in one of seventeen art styles, from watercolor to stained glass, without changing a single model. |
+| [325 looks, each one a small text](pages/look-recipes.md) | Draws any three.js scene after a recipe of a few words: woodcut, toy bricks, silent film, stained glass, blueprint, gold. |
 | [Animals that stroll, freeze, flee and look back](pages/animal-moods.md) | How animals move when nobody steers them. |
 | [A graph of things that inherit from each other](pages/things-that-know.md) | Game things as data: a wolf is an animal and a hunter at once, and gets the parts of both. |
 | [Links that have a meaning](pages/typed-links.md) | A small store for links such as fears, eats or opens. |

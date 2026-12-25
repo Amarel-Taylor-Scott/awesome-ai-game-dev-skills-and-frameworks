@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 41 short skills, eleven small frameworks, nine factories, [85 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 41 short skills, eleven small frameworks, nine factories, [86 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -22,10 +22,16 @@ Everything here was cut out of a real family of games you can play now: **[games
 
 ![Eight animals on a dozen kinds of ground, in fifteen drawing styles](media/parts.jpg)
 
-**[85 parts](parts/README.md)**: textures without seams, seventeen looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
+**[86 parts](parts/README.md)**: textures without seams, hundreds of looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
 
     node parts/parts.mjs find "stop feet sliding"
     docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts
+
+### 325 looks from small texts
+
+![The same scene as woodcut, toy bricks, silent film, stained glass, gold, blueprint and more](media/looks325.jpg)
+
+`{"sat":0,"duo":["#0e2a5a","#6a93c8","#f4f6f4"],"paper":{"k":0.35}}` is a sun print. [The book](parts/looks/BOOK.md) shows all 325, and how to write your own.
 
 ## Start in one minute
 
