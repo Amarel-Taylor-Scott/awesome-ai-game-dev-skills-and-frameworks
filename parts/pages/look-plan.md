@@ -1,0 +1,22 @@
+# Blueprint look for 3D scenes
+
+![Blueprint look for 3D scenes](../pictures/look-plan.jpg)
+
+Turns a finished 3D scene into white lines on blue paper. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.
+
+    looks.set('plan')
+
+Take it with everything it needs:
+
+    node parts/parts.mjs take look-plan my-folder
+
+| | |
+|---|---|
+| Kind | texture |
+| Where it lies | [parts/looks/looks.mjs](../looks/looks.mjs) |
+| Also needs | three |
+| License | MIT |
+
+- part of: [Looks: one 3D scene in seventeen art styles](looks.md)
+
+[All parts](../README.md)

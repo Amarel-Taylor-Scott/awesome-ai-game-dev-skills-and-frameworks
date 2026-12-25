@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 37 short skills, nine small frameworks, five factories, a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 37 short skills, nine small frameworks, five factories, [76 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -17,6 +17,15 @@ Everything here was cut out of a real family of games you can play now: **[games
 **[The handbook](HANDBOOK.md)** goes from an empty folder to a world with two games, a story, covers, borders and a film. Every command in it is run by a test each time something here changes.
 
 ![A film made by the handbook: an animal runs past lamps at night, in seven beats](media/handbook.webp)
+
+## Parts
+
+![Eight animals on a dozen kinds of ground, in fifteen drawing styles](media/parts.jpg)
+
+**[76 parts](parts/README.md)**: textures without seams, seventeen looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
+
+    node parts/parts.mjs find "stop feet sliding"
+    docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts
 
 ## Start in one minute
 

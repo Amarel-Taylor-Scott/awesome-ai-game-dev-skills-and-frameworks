@@ -1,0 +1,2093 @@
+[
+ {
+  "id": "texture-paper",
+  "kind": "texture",
+  "title": "Paper, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('paper',{size:256,seed:1})",
+  "text": "Paper as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for pages, maps and paper cut worlds.",
+  "asked": [
+   "seamless paper texture free",
+   "generate a paper texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "paper texture",
+   "tileable paper",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "paper"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-paper.md"
+ },
+ {
+  "id": "texture-card",
+  "kind": "texture",
+  "title": "Card, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('card',{size:256,seed:1})",
+  "text": "Card as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for boxes, signs and cardboard scenery.",
+  "asked": [
+   "seamless card texture free",
+   "generate a card texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "card texture",
+   "tileable card",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "card"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-card.md"
+ },
+ {
+  "id": "texture-felt",
+  "kind": "texture",
+  "title": "Felt, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('felt',{size:256,seed:1})",
+  "text": "Felt as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for soft toys and hand made worlds.",
+  "asked": [
+   "seamless felt texture free",
+   "generate a felt texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "felt texture",
+   "tileable felt",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "felt"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-felt.md"
+ },
+ {
+  "id": "texture-clay",
+  "kind": "texture",
+  "title": "Clay with thumb prints, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('clay',{size:256,seed:1})",
+  "text": "Clay with thumb prints as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for clay animation looks, with rings like thumb prints.",
+  "asked": [
+   "seamless clay with thumb prints texture free",
+   "generate a clay texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "clay texture",
+   "tileable clay",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "clay"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-clay.md"
+ },
+ {
+  "id": "texture-weave",
+  "kind": "texture",
+  "title": "Woven cloth, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('weave',{size:256,seed:1})",
+  "text": "Woven cloth as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for cloth, sails and baskets.",
+  "asked": [
+   "seamless woven cloth texture free",
+   "generate a weave texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "weave texture",
+   "tileable weave",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "weave"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-weave.md"
+ },
+ {
+  "id": "texture-knit",
+  "kind": "texture",
+  "title": "Knitted wool, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('knit',{size:256,seed:1})",
+  "text": "Knitted wool as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for jumpers, scarves and woolly animals.",
+  "asked": [
+   "seamless knitted wool texture free",
+   "generate a knit texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "knit texture",
+   "tileable knit",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "knit"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-knit.md"
+ },
+ {
+  "id": "texture-wood",
+  "kind": "texture",
+  "title": "Wood grain, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('wood',{size:256,seed:1})",
+  "text": "Wood grain as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for tables, toys and doors.",
+  "asked": [
+   "seamless wood grain texture free",
+   "generate a wood texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "wood texture",
+   "tileable wood",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "wood"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-wood.md"
+ },
+ {
+  "id": "texture-bark",
+  "kind": "texture",
+  "title": "Bark, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('bark',{size:256,seed:1})",
+  "text": "Bark as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for tree trunks.",
+  "asked": [
+   "seamless bark texture free",
+   "generate a bark texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "bark texture",
+   "tileable bark",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "bark"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-bark.md"
+ },
+ {
+  "id": "texture-stone",
+  "kind": "texture",
+  "title": "Laid stones, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('stone',{size:256,seed:1})",
+  "text": "Laid stones as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for paths, walls and courtyards.",
+  "asked": [
+   "seamless laid stones texture free",
+   "generate a stone texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "stone texture",
+   "tileable stone",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "stone"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-stone.md"
+ },
+ {
+  "id": "texture-sand",
+  "kind": "texture",
+  "title": "Sand with ripples, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('sand',{size:256,seed:1})",
+  "text": "Sand with ripples as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for deserts and beaches.",
+  "asked": [
+   "seamless sand with ripples texture free",
+   "generate a sand texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "sand texture",
+   "tileable sand",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "sand"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-sand.md"
+ },
+ {
+  "id": "texture-snow",
+  "kind": "texture",
+  "title": "Snow, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('snow',{size:256,seed:1})",
+  "text": "Snow as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for winter ground.",
+  "asked": [
+   "seamless snow texture free",
+   "generate a snow texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "snow texture",
+   "tileable snow",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "snow"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-snow.md"
+ },
+ {
+  "id": "texture-water",
+  "kind": "texture",
+  "title": "Water with light on it, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('water',{size:256,seed:1})",
+  "text": "Water with light on it as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for ponds and shallow sea with light on them.",
+  "asked": [
+   "seamless water with light on it texture free",
+   "generate a water texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "water texture",
+   "tileable water",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "water"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-water.md"
+ },
+ {
+  "id": "texture-moss",
+  "kind": "texture",
+  "title": "Moss, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('moss',{size:256,seed:1})",
+  "text": "Moss as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for forest floors and old roofs.",
+  "asked": [
+   "seamless moss texture free",
+   "generate a moss texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "moss texture",
+   "tileable moss",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "moss"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-moss.md"
+ },
+ {
+  "id": "texture-planks",
+  "kind": "texture",
+  "title": "Planks, a texture that repeats without a seam",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('planks',{size:256,seed:1})",
+  "text": "Planks as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for floors, piers and huts.",
+  "asked": [
+   "seamless planks texture free",
+   "generate a planks texture in javascript"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "texture-normal-map",
+    "works with"
+   ]
+  ],
+  "names": [
+   "planks texture",
+   "tileable planks",
+   "procedural texture"
+  ],
+  "attributes": {
+   "runs_offline": true,
+   "seamless": true,
+   "surface": "planks"
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-planks.md"
+ },
+ {
+  "id": "texture-normal-map",
+  "kind": "texture",
+  "title": "Normal maps from any picture",
+  "files": [
+   "parts/textures/textures.mjs"
+  ],
+  "use": "import {bumps} from './textures/textures.mjs'; const n=bumps(t,{strong:2})",
+  "text": "Turns a texture into the matching normal map, so that light rolls over bumps that are not really there. It reads how light each point is and keeps the seams closed.",
+  "asked": [
+   "make a normal map from a texture",
+   "how to get bumps on a flat surface"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "bump map maker",
+   "height to normal"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-normal-map.md"
+ },
+ {
+  "id": "looks",
+  "kind": "module",
+  "title": "Looks: one 3D scene in seventeen art styles",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "import {styled} from './looks/looks.mjs'; const looks=styled(stage,'ink'); looks.render(scene,camera)",
+  "text": "Draws any three.js scene in one of seventeen art styles, from watercolor to stained glass, without changing a single model. Six sliders, high contrast, markers for color-blind players and a switch for less flashing. A lighter setting is meant for phones.",
+  "asked": [
+   "make a three.js game look hand drawn",
+   "change the art style of a 3d scene",
+   "cel shading and watercolor filter for webgl"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "post processing styles",
+   "non photorealistic rendering",
+   "art style filter"
+  ],
+  "needs": [
+   "three"
+  ],
+  "attributes": {
+   "engine": "three.js",
+   "styles": 17
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/looks.md"
+ },
+ {
+  "id": "look-ink",
+  "kind": "texture",
+  "title": "Storybook ink look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('ink')",
+  "text": "Turns a finished 3D scene into pencil lines and quiet color on paper. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "storybook ink shader for three.js",
+   "make a game look like storybook ink"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "ink shader",
+   "storybook ink effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-ink.md"
+ },
+ {
+  "id": "look-water",
+  "kind": "texture",
+  "title": "Watercolor look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('water')",
+  "text": "Turns a finished 3D scene into wet paint that pools at the edges. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "watercolor shader for three.js",
+   "make a game look like watercolor"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "water shader",
+   "watercolor effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-water.md"
+ },
+ {
+  "id": "look-pixel",
+  "kind": "texture",
+  "title": "Pixel art look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('pixel')",
+  "text": "Turns a finished 3D scene into big square dots and a small box of colors. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "pixel art shader for three.js",
+   "make a game look like pixel art"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "pixel shader",
+   "pixel art effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-pixel.md"
+ },
+ {
+  "id": "look-clay",
+  "kind": "texture",
+  "title": "Clay look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('clay')",
+  "text": "Turns a finished 3D scene into a soft clay look with thumb prints and a shallow focus. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "clay shader for three.js",
+   "make a game look like clay"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "clay shader",
+   "clay effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-clay.md"
+ },
+ {
+  "id": "look-neon",
+  "kind": "texture",
+  "title": "Neon night look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('neon')",
+  "text": "Turns a finished 3D scene into a dark picture in which every edge glows. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "neon night shader for three.js",
+   "make a game look like neon night"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "neon shader",
+   "neon night effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-neon.md"
+ },
+ {
+  "id": "look-paper",
+  "kind": "texture",
+  "title": "Paper cut look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('paper')",
+  "text": "Turns a finished 3D scene into colored card in layers with small shadows. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "paper cut shader for three.js",
+   "make a game look like paper cut"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "paper shader",
+   "paper cut effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-paper.md"
+ },
+ {
+  "id": "look-stitch",
+  "kind": "texture",
+  "title": "Stitched look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('stitch')",
+  "text": "Turns a finished 3D scene into the whole picture sewn with thread. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "stitched shader for three.js",
+   "make a game look like stitched"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "stitch shader",
+   "stitched effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-stitch.md"
+ },
+ {
+  "id": "look-comic",
+  "kind": "texture",
+  "title": "Comic look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('comic')",
+  "text": "Turns a finished 3D scene into thick ink, flat color and printed dots. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "comic shader for three.js",
+   "make a game look like comic"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "comic shader",
+   "comic effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-comic.md"
+ },
+ {
+  "id": "look-wood",
+  "kind": "texture",
+  "title": "Woodcut look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('wood')",
+  "text": "Turns a finished 3D scene into a print cut into a block, with two inks. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "woodcut shader for three.js",
+   "make a game look like woodcut"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "wood shader",
+   "woodcut effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-wood.md"
+ },
+ {
+  "id": "look-riso",
+  "kind": "texture",
+  "title": "Risograph look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('riso')",
+  "text": "Turns a finished 3D scene into three bright inks that never quite meet. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "risograph shader for three.js",
+   "make a game look like risograph"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "riso shader",
+   "risograph effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-riso.md"
+ },
+ {
+  "id": "look-plan",
+  "kind": "texture",
+  "title": "Blueprint look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('plan')",
+  "text": "Turns a finished 3D scene into white lines on blue paper. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "blueprint shader for three.js",
+   "make a game look like blueprint"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "plan shader",
+   "blueprint effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-plan.md"
+ },
+ {
+  "id": "look-glass",
+  "kind": "texture",
+  "title": "Stained glass look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('glass')",
+  "text": "Turns a finished 3D scene into pieces of colored light held by lead. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "stained glass shader for three.js",
+   "make a game look like stained glass"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "glass shader",
+   "stained glass effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-glass.md"
+ },
+ {
+  "id": "look-chalk",
+  "kind": "texture",
+  "title": "Chalkboard look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('chalk')",
+  "text": "Turns a finished 3D scene into chalk strokes on a dark board. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "chalkboard shader for three.js",
+   "make a game look like chalkboard"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "chalk shader",
+   "chalkboard effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-chalk.md"
+ },
+ {
+  "id": "look-type",
+  "kind": "texture",
+  "title": "Typed letters look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('type')",
+  "text": "Turns a finished 3D scene into the whole picture made of typewriter signs. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "typed letters shader for three.js",
+   "make a game look like typed letters"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "type shader",
+   "typed letters effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-type.md"
+ },
+ {
+  "id": "look-oil",
+  "kind": "texture",
+  "title": "Oil paint look for 3D scenes",
+  "files": [
+   "parts/looks/looks.mjs"
+  ],
+  "use": "looks.set('oil')",
+  "text": "Turns a finished 3D scene into thick strokes that follow the light. It works on the picture and its depth, so models stay as they are. Outlines, roughness, color, brightness, sharpness and how much it moves can be set with sliders.",
+  "asked": [
+   "oil paint shader for three.js",
+   "make a game look like oil paint"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "looks",
+    "part of"
+   ]
+  ],
+  "names": [
+   "oil shader",
+   "oil paint effect"
+  ],
+  "needs": [
+   "three"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/look-oil.md"
+ },
+ {
+  "id": "rig-four-legs",
+  "kind": "rig",
+  "title": "A walk for anything on four legs",
+  "files": [
+   "parts/rigs/four-legs.mjs"
+  ],
+  "use": "import {walker,BODIES} from './rigs/four-legs.mjs'; const p=walker(BODIES.deer).pose({distance,pace,time})",
+  "text": "Gives the joints of four legs for any speed, from a slow walk to a gallop. A foot on the ground stays where it is, measured to a thousandth of a body length, so nothing slides. Only numbers come out, so it fits any engine. Bodies for fox, wolf, bear, deer, horse, cat, badger and elephant.",
+  "asked": [
+   "how to stop feet sliding in a walk animation",
+   "procedural quadruped walk cycle",
+   "animate a four legged animal in code"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "rig-tail",
+    "works with"
+   ],
+   [
+    "rig-face",
+    "works with"
+   ],
+   [
+    "animal-moods",
+    "works with"
+   ]
+  ],
+  "names": [
+   "quadruped rig",
+   "inverse kinematics legs",
+   "foot planting",
+   "procedural gait"
+  ],
+  "attributes": {
+   "bodies": 8,
+   "runs_offline": true
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/rig-four-legs.md"
+ },
+ {
+  "id": "rig-tail",
+  "kind": "rig",
+  "title": "A tail that hangs and swings",
+  "files": [
+   "parts/rigs/tail.mjs"
+  ],
+  "use": "import {chain} from './rigs/tail.mjs'; const t=chain({links:7}); t.step(dt,{at,back,ground:0})",
+  "text": "A chain that hangs on one point and follows it: a tail, a scarf, a rope or long ears. It bends, swings, feels wind and lies on the ground. It gives the same result at 30, 60 and 144 pictures a second.",
+  "asked": [
+   "animate a tail with physics",
+   "scarf or rope physics in javascript",
+   "secondary motion for a character"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "rope physics",
+   "secondary motion",
+   "verlet chain",
+   "scarf physics"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/rig-tail.md"
+ },
+ {
+  "id": "rig-face",
+  "kind": "rig",
+  "title": "Blinking, ears and glances",
+  "files": [
+   "parts/rigs/face.mjs"
+  ],
+  "use": "import {alive} from './rigs/face.mjs'; const f=alive(time,seed)",
+  "text": "The small things that make a standing animal look alive: it blinks at moments nobody can guess, an ear turns, the head looks around, the chest breathes. Worked out from the time alone, so a film and a game show the same.",
+  "asked": [
+   "make a character look alive when idle",
+   "blink animation in code",
+   "idle animation for animals"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "idle animation",
+   "eye blink",
+   "ear flick"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/rig-face.md"
+ },
+ {
+  "id": "rig-wheels",
+  "kind": "rig",
+  "title": "Wheels, springs and leaning",
+  "files": [
+   "parts/rigs/wheels.mjs"
+  ],
+  "use": "import {wheels} from './rigs/wheels.mjs'; const v=wheels({track:0}); v.step(dt,{speed,turn,ground})",
+  "text": "A motorcycle, a car or a sled on any ground. Wheels roll as far as the road goes, the front one steers, the frame sinks into its springs, tips with the slope, and a motorcycle leans into the bend by the right angle for its speed.",
+  "asked": [
+   "simple motorcycle physics in javascript",
+   "make a bike lean in turns",
+   "vehicle suspension for a small game"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "vehicle rig",
+   "bike physics",
+   "suspension"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/rig-wheels.md"
+ },
+ {
+  "id": "animal-moods",
+  "kind": "module",
+  "title": "Animals that stroll, freeze, flee and look back",
+  "files": [
+   "parts/modules/moods.mjs"
+  ],
+  "use": "import {gait} from './modules/moods.mjs'; gait(animal,{x,z,speed,why:'flee'},dt,{Move:{walk:1.2,run:6,turn:3,hop:0}},random)",
+  "text": "How animals move when nobody steers them. A walk wanders and pauses, the head turns before the body, fright is freeze, then run, then look back. A hop is push, arc and landing. No two animals share a rhythm.",
+  "asked": [
+   "make npc animals move naturally",
+   "wander and flee behaviour for animals",
+   "stop my npcs moving like robots"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "rig-four-legs",
+    "works with"
+   ]
+  ],
+  "names": [
+   "steering behaviour",
+   "npc wander",
+   "flee ai"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/animal-moods.md"
+ },
+ {
+  "id": "things-that-know",
+  "kind": "module",
+  "title": "A graph of things that inherit from each other",
+  "files": [
+   "parts/modules/ontology.mjs"
+  ],
+  "use": "import {Ontology} from './modules/ontology.mjs'",
+  "text": "Game things as data: a wolf is an animal and a hunter at once, and gets the parts of both. Packs add things or change things from other packs without touching them. Mistakes in the data are named in plain words.",
+  "asked": [
+   "entity component system with inheritance",
+   "data driven game objects",
+   "mod packs for my game"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "typed-links",
+    "needs"
+   ]
+  ],
+  "names": [
+   "ontology",
+   "entity components",
+   "type graph"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/things-that-know.md"
+ },
+ {
+  "id": "typed-links",
+  "kind": "module",
+  "title": "Links that have a meaning",
+  "files": [
+   "parts/modules/graph.mjs"
+  ],
+  "use": "import {Graph} from './modules/graph.mjs'; const g=new Graph({fears:{is:'interacts_with'}})",
+  "text": "A small store for links such as fears, eats or opens. Links can be kinds of other links: whoever asks what interacts with a wolf also finds those who fear it.",
+  "asked": [
+   "small graph database in javascript",
+   "typed edges between game objects"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "graph store",
+   "edge store",
+   "relations"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/typed-links.md"
+ },
+ {
+  "id": "building-blocks",
+  "kind": "module",
+  "title": "Building with blocks",
+  "files": [
+   "parts/modules/blocks.mjs"
+  ],
+  "use": "import {BLOCKS,Blocks} from './modules/blocks.mjs'",
+  "text": "Everything a building game needs without the drawing: a grid, turning, stairs, doors, what one bumps into, what one can stand on, saving in a short line of text, and plans for whole houses.",
+  "asked": [
+   "minecraft like building in javascript",
+   "block building game logic",
+   "voxel grid with collision"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "voxel grid",
+   "building system",
+   "block game"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/building-blocks.md"
+ },
+ {
+  "id": "runner",
+  "kind": "module",
+  "title": "Rules of a runner with test players",
+  "files": [
+   "frameworks/runner/rules.mjs"
+  ],
+  "use": "import {Run,play} from './frameworks/runner/rules.mjs'",
+  "text": "A complete runner without the drawing: three things to do, patterns that can be combined, hearts and test players of different skill. Every level can be tried by the test players before a person sees it.",
+  "asked": [
+   "endless runner game logic",
+   "test if a level can be finished automatically"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "temple run logic",
+   "auto runner",
+   "level tester"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/runner.md"
+ },
+ {
+  "id": "match-game",
+  "kind": "module",
+  "title": "Rules of a match three game",
+  "files": [
+   "frameworks/match-rows/rules.mjs"
+  ],
+  "use": "import {Board,choose} from './frameworks/match-rows/rules.mjs'",
+  "text": "A match three game without the drawing: falling things, special pieces, goals, duels on one board, and players made of rules that say how hard a level is.",
+  "asked": [
+   "match 3 game logic in javascript",
+   "how to check that a match three level is winnable"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "match three",
+   "candy game rules",
+   "puzzle board"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/match-game.md"
+ },
+ {
+  "id": "match-drawing",
+  "kind": "module",
+  "title": "Drawing for a match three game",
+  "files": [
+   "frameworks/match-rows/draw.mjs"
+  ],
+  "use": "import {Picture} from './frameworks/match-rows/draw.mjs'",
+  "text": "Paints the board of a match game and plays every move, with no picture files. Each of the six things has its own outline, so nobody needs color to tell them apart.",
+  "asked": [
+   "draw match 3 pieces on canvas without images",
+   "color blind friendly puzzle pieces"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "match-game",
+    "needs"
+   ]
+  ],
+  "names": [
+   "canvas game board",
+   "puzzle pieces"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/match-drawing.md"
+ },
+ {
+  "id": "endless-land",
+  "kind": "module",
+  "title": "A world without an end",
+  "files": [
+   "frameworks/endless-ride/rules.mjs"
+  ],
+  "use": "import {Land,Ride} from './frameworks/endless-ride/rules.mjs'; const land=new Land('any word')",
+  "text": "Type a word and get a world: hills, roads, villages and rivers in every direction, worked out when somebody comes near and never stored. The same word gives the same world to everybody. With five vehicles and a rider who tests it.",
+  "asked": [
+   "infinite terrain with roads in javascript",
+   "procedural world from a seed",
+   "endless driving game"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "rig-wheels",
+    "works with"
+   ]
+  ],
+  "names": [
+   "procedural terrain",
+   "infinite world",
+   "seeded world"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/endless-land.md"
+ },
+ {
+  "id": "loud-lobby",
+  "kind": "module",
+  "title": "The Loud Lobby: six people talk at once",
+  "files": [
+   "frameworks/loud-lobby/lobby.mjs"
+  ],
+  "use": "import {make,grade} from './frameworks/loud-lobby/lobby.mjs'; const talk=make(118,2)",
+  "text": "Writes a voice chat in which six people plan something, change their minds and interrupt each other, and knows the right answer because it was worked out while writing. Good as a party game and as a test for language models.",
+  "asked": [
+   "benchmark for llm on messy conversations",
+   "test if an ai can follow a group chat"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "llm benchmark",
+   "group chat test",
+   "conversation puzzle"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/loud-lobby.md"
+ },
+ {
+  "id": "ground-steps",
+  "kind": "module",
+  "title": "Steps on eleven kinds of ground",
+  "files": [
+   "frameworks/ground-sounds/ground.mjs"
+  ],
+  "use": "import {step,wav} from './frameworks/ground-sounds/ground.mjs'",
+  "text": "Makes footstep sounds by number, for snow, leaves, wood, stone and seven more, with no recordings. Use it for placeholders and for quick tests: a listening model named the right ground only 1 time in 11, so real recordings are better in a finished game.",
+  "asked": [
+   "footstep sound generator",
+   "make footsteps without audio files"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "procedural footsteps",
+   "foley generator"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/ground-steps.md"
+ },
+ {
+  "id": "play-offline",
+  "kind": "module",
+  "title": "A web game on the home screen, without a network",
+  "files": [
+   "frameworks/offline/offline.mjs"
+  ],
+  "use": "import {offline} from './frameworks/offline/offline.mjs'; offline('dist','game')",
+  "text": "Finds every file a web game needs by following its imports and writes the small program that keeps them on the phone. With a network the newest files win, without one the stored ones are used.",
+  "asked": [
+   "make my web game work offline",
+   "service worker for a game"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "service worker",
+   "pwa game",
+   "offline cache"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/play-offline.md"
+ },
+ {
+  "id": "level-engines",
+  "kind": "module",
+  "title": "Six engines that build and prove levels",
+  "files": [
+   "frameworks/level-works/cli.mjs"
+  ],
+  "use": "node frameworks/level-works/cli.mjs one tunes 3",
+  "text": "Six ways to build something step by step: a path finder, a swarm, a grower, a mosaic, a keeper and a boss that chooses among them. Every result is proved by a judge and repaired until it is right. They come with tunes as an example, and take levels, stories or anything that can be checked.",
+  "asked": [
+   "generate and verify game levels",
+   "procedural content generation with a checker"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "level generator",
+   "search based generation",
+   "agent graph"
+  ],
+  "folder": "../frameworks/level-works",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/level-engines.md"
+ },
+ {
+  "id": "ideas-120",
+  "kind": "idea",
+  "title": "120 ideas for small games",
+  "files": [
+   "parts/stories/ideas.json"
+  ],
+  "use": "import {ideas,mixed} from './stories/shelf.mjs'; ideas({who:'bear'}); mixed(7)",
+  "text": "One hundred and twenty ideas for small games, each with who, where, what one does, what is odd about it and what is different afterwards. They can be searched and mixed into new ones. Whether an idea is fun, only playing can tell.",
+  "asked": [
+   "ideas for small browser games",
+   "mini game ideas list",
+   "what game should I make for a game jam"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "idea-shelf",
+    "works with"
+   ]
+  ],
+  "names": [
+   "game jam ideas",
+   "mini game list"
+  ],
+  "attributes": {
+   "ideas": 120
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/ideas-120.md"
+ },
+ {
+  "id": "idea-shelf",
+  "kind": "tool",
+  "title": "A shelf that searches and mixes ideas and stories",
+  "files": [
+   "parts/stories/shelf.mjs"
+  ],
+  "use": "import {ideas,storylines,mixed,cast} from './stories/shelf.mjs'",
+  "text": "Asks the ideas and storylines by any of their parts, mixes parts of old ideas into a new one, and gives a story other names. The same number always gives the same mix.",
+  "asked": [
+   "random game idea generator",
+   "mix story ideas"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "idea generator",
+   "story mixer"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/idea-shelf.md"
+ },
+ {
+  "id": "storylines-24",
+  "kind": "storyline",
+  "title": "24 short stories in seven beats",
+  "files": [
+   "parts/stories/storylines.json"
+  ],
+  "use": "import {storylines,cast} from './stories/shelf.mjs'; cast(storylines({plant:'spoon'})[0],{Oda:'Mara'})",
+  "text": "Twenty four stories for films of about a minute, each with seconds for every beat. Something small is shown early and saves the day late. Between two beats stands but or therefore, never and then. Change the names and film them.",
+  "asked": [
+   "short story structure for a one minute video",
+   "ready made storylines for shorts"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "storyline-factory",
+    "part of"
+   ],
+   [
+    "story-to-film",
+    "works with"
+   ]
+  ],
+  "names": [
+   "story beats",
+   "short film scripts"
+  ],
+  "attributes": {
+   "stories": 24,
+   "seconds": 60
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/storylines-24.md"
+ },
+ {
+  "id": "storyline-factory",
+  "kind": "storyline",
+  "title": "Storyline factory",
+  "files": [
+   "factories/storylines.mjs"
+  ],
+  "use": "node factories/factory.mjs make storylines --n 12 --out out",
+  "text": "Makes stories of seven beats for films of 45 seconds to 10 minutes. It throws away a story in which something is planted and never used, or somebody is saved by something nobody saw before.",
+  "asked": [
+   "story generator with setup and payoff",
+   "plot generator for videos"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "factory-engine",
+    "needs"
+   ]
+  ],
+  "names": [
+   "plot generator",
+   "setup and payoff"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/storyline-factory.md"
+ },
+ {
+  "id": "story-to-film",
+  "kind": "tool",
+  "title": "From a storyline to a film",
+  "files": [
+   "factories/film.mjs"
+  ],
+  "use": "node factories/film.mjs story.json world.json film.html",
+  "text": "Turns a storyline into a small animated film that plays by itself in any browser, in one file. Every picture depends on the time only, so it can be recorded picture by picture.",
+  "asked": [
+   "turn a story into an animated video with code",
+   "html animation from a script"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "record-film",
+    "works with"
+   ],
+   [
+    "storyline-factory",
+    "works with"
+   ]
+  ],
+  "names": [
+   "code animation",
+   "script to video"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/story-to-film.md"
+ },
+ {
+  "id": "factory-engine",
+  "kind": "module",
+  "title": "The engine behind the factories",
+  "files": [
+   "factories/engine.mjs"
+  ],
+  "use": "import {run} from './factories/engine.mjs'",
+  "text": "Give it parts, what fits together and a check, and it makes things that are all different and all right. It says how often it refused something and why, and it learns from votes which parts go well together.",
+  "asked": [
+   "generate many variations with rules",
+   "combinatorial generator with constraints"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "constraint generator",
+   "variation engine"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/factory-engine.md"
+ },
+ {
+  "id": "border-factory",
+  "kind": "tool",
+  "title": "Border factory",
+  "files": [
+   "factories/borders.mjs"
+  ],
+  "use": "node factories/factory.mjs make borders --n 12 --size reel",
+  "text": "Makes frames for pictures, films and paper whose pattern closes at every corner, for any size. Several thousand combinations fit together.",
+  "asked": [
+   "decorative border generator svg",
+   "frame for instagram reel"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "factory-engine",
+    "needs"
+   ]
+  ],
+  "names": [
+   "frame generator",
+   "svg borders"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/border-factory.md"
+ },
+ {
+  "id": "cover-factory",
+  "kind": "tool",
+  "title": "Cover factory",
+  "files": [
+   "factories/thumbnails.mjs"
+  ],
+  "use": "node factories/factory.mjs make thumbnails --n 12 --size reel",
+  "text": "Makes covers for films, posts and shop pages and refuses those whose words cannot be read when the cover is as small as a stamp.",
+  "asked": [
+   "thumbnail generator",
+   "readable youtube thumbnail"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "factory-engine",
+    "needs"
+   ]
+  ],
+  "names": [
+   "thumbnail maker",
+   "cover maker"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/cover-factory.md"
+ },
+ {
+  "id": "opening-factory",
+  "kind": "tool",
+  "title": "Factory for openings and endings",
+  "files": [
+   "factories/openings.mjs"
+  ],
+  "use": "node factories/factory.mjs make openings --n 12",
+  "text": "Plans the first two seconds and the last three of a short film, as a time line and as a page that plays it. The first picture is never dark or empty.",
+  "asked": [
+   "hook ideas for short videos",
+   "first two seconds of a reel"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "factory-engine",
+    "needs"
+   ]
+  ],
+  "names": [
+   "video hook generator",
+   "intro and outro"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/opening-factory.md"
+ },
+ {
+  "id": "consistency-check",
+  "kind": "tool",
+  "title": "One page of truth",
+  "files": [
+   "factories/consistency.mjs"
+  ],
+  "use": "node factories/factory.mjs check world.json letters/*.txt",
+  "text": "Holds every text about a world against one page of names, places, colors, laws and numbers, and names the line that contradicts it. Made for people who write with several helpers at once.",
+  "asked": [
+   "keep story facts consistent",
+   "continuity checker for a series"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "continuity check",
+   "story bible check"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/consistency-check.md"
+ },
+ {
+  "id": "record-film",
+  "kind": "tool",
+  "title": "Record a page as a film",
+  "files": [
+   "factories/record.py"
+  ],
+  "use": "python3 factories/record.py film.html film.mp4",
+  "text": "Records an animated page picture by picture into an MP4 with even speed on any computer, adds the sound and brings it to a set loudness.",
+  "asked": [
+   "convert html animation to mp4",
+   "record a web page as video without dropped frames"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "html to mp4",
+   "frame by frame recording"
+  ],
+  "needs": [
+   "playwright",
+   "ffmpeg"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/record-film.md"
+ },
+ {
+  "id": "calm-flashes",
+  "kind": "tool",
+  "title": "Take the flashes out of a film",
+  "files": [
+   "frameworks/flash-check/calm.py"
+  ],
+  "use": "python3 frameworks/flash-check/calm.py fix in.mp4 out.mp4",
+  "text": "Finds places in a film that flash more than three times a second, which can harm people, and softens exactly those places.",
+  "asked": [
+   "check video for photosensitive epilepsy",
+   "remove flashing from a video"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "flash test",
+   "photosensitive check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/calm-flashes.md"
+ },
+ {
+  "id": "clean-copy",
+  "kind": "tool",
+  "title": "A clean copy for the public",
+  "files": [
+   "frameworks/clean-copy/clean_copy.py"
+  ],
+  "use": "python3 frameworks/clean-copy/clean_copy.py PRIVATE PUBLIC src README.md",
+  "text": "Copies the named files of a private project into a public folder and stops when it finds a key, a mail address or a home folder in them.",
+  "asked": [
+   "publish private code safely",
+   "check for secrets before open sourcing"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "secret scan",
+   "open source export"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/clean-copy.md"
+ },
+ {
+  "id": "kit-alike",
+  "kind": "tool",
+  "title": "Are two pictures the same?",
+  "files": [
+   "kit/tools/alike.mjs"
+  ],
+  "use": "node kit/kit.mjs alike THING",
+  "text": "A small black box that says how different two pictures are, so a change that nobody wanted is seen. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "compare two screenshots"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "alike check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-alike.md"
+ },
+ {
+  "id": "kit-endless",
+  "kind": "tool",
+  "title": "Does the world go on?",
+  "files": [
+   "kit/tools/endless.mjs"
+  ],
+  "use": "node kit/kit.mjs endless THING",
+  "text": "A small black box that looks for holes in worlds that are made from a seed. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "test procedural terrain for holes"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "endless check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-endless.md"
+ },
+ {
+  "id": "kit-flash",
+  "kind": "tool",
+  "title": "Does the film flash?",
+  "files": [
+   "kit/tools/flash.mjs"
+  ],
+  "use": "node kit/kit.mjs flash THING",
+  "text": "A small black box that says whether a film flashes more often than three times a second. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "photosensitive test for video"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "flash check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-flash.md"
+ },
+ {
+  "id": "kit-links",
+  "kind": "tool",
+  "title": "Do all links lead somewhere?",
+  "files": [
+   "kit/tools/links.mjs"
+  ],
+  "use": "node kit/kit.mjs links THING",
+  "text": "A small black box that finds links in a folder that lead to nothing. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "check markdown for broken links"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "links check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-links.md"
+ },
+ {
+  "id": "kit-loud",
+  "kind": "tool",
+  "title": "Is the film loud enough?",
+  "files": [
+   "kit/tools/loud.mjs"
+  ],
+  "use": "node kit/kit.mjs loud THING",
+  "text": "A small black box that measures loudness and peaks of a film or a sound. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "measure loudness of a video"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "loud check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-loud.md"
+ },
+ {
+  "id": "kit-moves",
+  "kind": "tool",
+  "title": "Does the film move?",
+  "files": [
+   "kit/tools/moves.mjs"
+  ],
+  "use": "node kit/kit.mjs moves THING",
+  "text": "A small black box that finds black or frozen parts in a film. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "detect frozen frames in video"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "moves check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-moves.md"
+ },
+ {
+  "id": "kit-plain",
+  "kind": "tool",
+  "title": "Is the text plain?",
+  "files": [
+   "kit/tools/plain.mjs"
+  ],
+  "use": "node kit/kit.mjs plain THING",
+  "text": "A small black box that finds big empty words and very long sentences. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "check if text is easy to read"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "plain check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-plain.md"
+ },
+ {
+  "id": "kit-private",
+  "kind": "tool",
+  "title": "Is anything private in it?",
+  "files": [
+   "kit/tools/private.mjs"
+  ],
+  "use": "node kit/kit.mjs private THING",
+  "text": "A small black box that finds keys, mail addresses and home folders before something is published. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "scan a folder for secrets"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "private check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-private.md"
+ },
+ {
+  "id": "kit-quick",
+  "kind": "tool",
+  "title": "Is it quick?",
+  "files": [
+   "kit/tools/quick.mjs"
+  ],
+  "use": "node kit/kit.mjs quick THING",
+  "text": "A small black box that measures how long a command takes and compares it with a limit. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "fail a build when a command is slow"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "quick check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-quick.md"
+ },
+ {
+  "id": "kit-same",
+  "kind": "tool",
+  "title": "Does it give the same answer twice?",
+  "files": [
+   "kit/tools/same.mjs"
+  ],
+  "use": "node kit/kit.mjs same THING",
+  "text": "A small black box that runs a command several times and compares what comes out. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "test if a program is deterministic"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "same check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-same.md"
+ },
+ {
+  "id": "kit-sees",
+  "kind": "tool",
+  "title": "Is there anything in the picture?",
+  "files": [
+   "kit/tools/sees.mjs"
+  ],
+  "use": "node kit/kit.mjs sees THING",
+  "text": "A small black box that finds empty and almost empty pictures, such as a page that did not load. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "detect blank screenshots"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "sees check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-sees.md"
+ },
+ {
+  "id": "kit-soften",
+  "kind": "tool",
+  "title": "Make a flashing film calm",
+  "files": [
+   "kit/tools/soften.mjs"
+  ],
+  "use": "node kit/kit.mjs soften THING",
+  "text": "A small black box that repairs a film that flashes too often and leaves the rest alone. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "reduce flashing in video"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "soften check"
+  ],
+  "needs": [
+   "ffmpeg"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-soften.md"
+ },
+ {
+  "id": "kit-weighs",
+  "kind": "tool",
+  "title": "Is it too heavy?",
+  "files": [
+   "kit/tools/weighs.mjs"
+  ],
+  "use": "node kit/kit.mjs weighs THING",
+  "text": "A small black box that measures files, pictures and page folders against a limit. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "check page weight"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "weighs check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-weighs.md"
+ },
+ {
+  "id": "kit-winnable",
+  "kind": "tool",
+  "title": "Can the level be won?",
+  "files": [
+   "kit/tools/winnable.mjs"
+  ],
+  "use": "node kit/kit.mjs winnable THING",
+  "text": "A small black box that lets a test player try a level and says whether it can be finished. It answers yes, no or cannot tell, with one number and an exit code, so a person, a script or a language model can use it. It has to find its own planted faults before it is trusted.",
+  "asked": [
+   "is my game level possible"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "part of"
+   ]
+  ],
+  "names": [
+   "winnable check"
+  ],
+  "needs": [],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit-winnable.md"
+ },
+ {
+  "id": "kit",
+  "kind": "tool",
+  "title": "A box of yes or no tools",
+  "files": [
+   "kit/kit.mjs"
+  ],
+  "use": "node kit/kit.mjs list",
+  "text": "Fourteen small checks for films, pictures, texts, folders and game levels. Each answers yes, no or cannot tell, proves itself on planted faults, and a graph shows which repair helps against which fault.",
+  "asked": [
+   "small command line checks for ai agents",
+   "quality checks for generated content"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "quality gate",
+   "checker kit"
+  ],
+  "folder": "../kit",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/kit.md"
+ },
+ {
+  "id": "parts-container",
+  "kind": "tool",
+  "title": "All parts in one container",
+  "files": [
+   "parts/parts.mjs"
+  ],
+  "use": "docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts",
+  "text": "Every part of this collection in one small container: a page to try them, a search, a picture address for every texture, and each part as a folder of its own to take away. It needs no network once it is built.",
+  "asked": [
+   "game dev assets in a docker container",
+   "self hosted texture generator"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "kit",
+    "works with"
+   ],
+   [
+    "looks",
+    "works with"
+   ]
+  ],
+  "names": [
+   "docker game assets",
+   "asset server"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/parts-container.md"
+ }
+]
