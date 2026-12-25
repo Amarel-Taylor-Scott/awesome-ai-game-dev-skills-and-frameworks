@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/controls.schema.json",
+ "title": "Controls",
+ "description": "What a player can do, and with which key, finger or button.",
+ "type": "object",
+ "required": ["actions"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "actions": {
+   "type": "object",
+   "minProperties": 1,
+   "propertyNames": {"pattern": "^[a-z][a-z0-9_-]*$"},
+   "description": "Everything a player can do.",
+   "additionalProperties": {
+    "type": "object",
+    "required": ["say", "keys"],
+    "properties": {
+     "say": {"type": "string", "minLength": 1, "description": "What it is called for the player."},
+     "keys": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1, "description": "A key as the browser names it in event.code.", "examples": ["ArrowLeft"]},
+      "description": "Keys, by event.code.",
+      "uniqueItems": true
+     },
+     "pad": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "a",
+        "b",
+        "x",
+        "y",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "back",
+        "start",
+        "up",
+        "down",
+        "left",
+        "right",
+        "stick-up",
+        "stick-down",
+        "stick-left",
+        "stick-right"
+       ]
+      },
+      "description": "Buttons of a gamepad.",
+      "uniqueItems": true
+     },
+     "touch": {
+      "enum": ["tap", "tap-left", "tap-right", "hold", "hold-left", "hold-right", "swipe-left", "swipe-right", "swipe-up", "swipe-down", "button"],
+      "description": "What a finger does."
+     },
+     "when": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "In which parts of the game. Left out means always."},
+     "must": {"type": "boolean", "description": "False if one can finish without it."}
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

@@ -1,0 +1,91 @@
+{
+ "id": "night-noises",
+ "about": "small mysteries for one minute at night",
+ "parts": {
+  "noise": {
+   "tap": {
+    "say": "three taps on the window",
+    "tags": [
+     "window"
+    ]
+   },
+   "hum": {
+    "say": "a low humming",
+    "tags": [
+     "house"
+    ]
+   },
+   "steps": {
+    "say": "steps on the stairs, one too many",
+    "tags": [
+     "house"
+    ]
+   },
+   "bell": {
+    "say": "the bell of a bicycle nobody owns",
+    "tags": [
+     "street"
+    ]
+   }
+  },
+  "who": {
+   "baker": {
+    "say": "the baker"
+   },
+   "child": {
+    "say": "a child who should be asleep"
+   },
+   "cat": {
+    "say": "the cat",
+    "not": [
+     "bell"
+    ]
+   }
+  },
+  "really": {
+   "branch": {
+    "say": "a branch that has grown since spring",
+    "needs": [
+     "window"
+    ]
+   },
+   "fridge": {
+    "say": "the old fridge, singing",
+    "needs": [
+     "hum"
+    ]
+   },
+   "friend": {
+    "say": "a friend who has forgotten the key",
+    "needs": [
+     [
+      "window",
+      "street"
+     ]
+    ]
+   },
+   "echo": {
+    "say": "the clock tower, half a second late",
+    "not": [
+     "hum",
+     "bell"
+    ]
+   }
+  }
+ },
+ "title": "{noise}",
+ "lines": [
+  "At 2 in the morning, {who} hears {noise}.",
+  "It comes again. This time nearer.",
+  "In the end it is {really}.",
+  "And then, when everything is quiet: once more."
+ ],
+ "rules": {
+  "most_words": 45,
+  "words_a_line": 14,
+  "never": [
+   "suddenly",
+   "epic"
+  ]
+ }
+}

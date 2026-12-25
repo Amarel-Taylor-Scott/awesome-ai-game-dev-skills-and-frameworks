@@ -1,0 +1,11 @@
+{
+ "work": "A letter from the harbor",
+ "old": "letter-1.txt",
+ "new": "letter-2.txt",
+ "votes": [
+  {"by": "Reader one", "family": "person", "first": "old", "chose": "second", "why": "It starts with the cold glass."},
+  {"by": "Reader one", "family": "person", "first": "new", "chose": "first"},
+  {"by": "Reader two", "family": "person", "first": "old", "chose": "second"},
+  {"by": "Reader two", "family": "person", "first": "new", "chose": "second", "why": "I took the second one both times."}
+ ]
+}

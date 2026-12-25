@@ -1,0 +1,61 @@
+{
+ "id": "code",
+ "version": 1,
+ "title": "A tool, a program, a set of files",
+ "gates": [
+  "links",
+  "private"
+ ],
+ "criteria": [
+  {
+   "id": "does",
+   "weight": 30,
+   "sense": "see",
+   "ask": "Does it do what it says? Run it",
+   "low": "No, or it cannot be tried",
+   "middle": "In the normal case",
+   "high": "Also when something is wrong, and it says so"
+  },
+  {
+   "id": "tests",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Would a fault be noticed?",
+   "low": "No tests, or tests that always pass",
+   "middle": "The main things",
+   "high": "Planted faults are found"
+  },
+  {
+   "id": "start",
+   "weight": 18,
+   "sense": "see",
+   "ask": "How long until a stranger has it running?",
+   "low": "Gives up",
+   "middle": "Ten minutes",
+   "high": "One minute, one command"
+  },
+  {
+   "id": "read",
+   "weight": 16,
+   "sense": "see",
+   "ask": "Can somebody else change it?",
+   "low": "No",
+   "middle": "With effort",
+   "high": "Yes, on the first day"
+  },
+  {
+   "id": "safe",
+   "weight": 16,
+   "sense": "see",
+   "ask": "Secrets, deleting, sending things away",
+   "low": "Dangerous",
+   "middle": "Careful",
+   "high": "It asks before anything that cannot be undone"
+  }
+ ],
+ "stops": [
+  "A secret inside",
+  "Deletes without asking"
+ ],
+ "how": "Run it in an empty folder. Break it on purpose once."
+}

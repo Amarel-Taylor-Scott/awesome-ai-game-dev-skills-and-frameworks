@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 43 short skills, twelve small frameworks, nine factories, [87 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 54 short skills, 21 small frameworks, nine factories, [21 schemas](schemas/README.md), [96 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -22,7 +22,7 @@ Everything here was cut out of a real family of games you can play now: **[games
 
 ![Eight animals on a dozen kinds of ground, in fifteen drawing styles](media/parts.jpg)
 
-**[87 parts](parts/README.md)**: textures without seams, hundreds of looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
+**[96 parts](parts/README.md)**: textures without seams, hundreds of looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
 
     node parts/parts.mjs find "stop feet sliding"
     docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts
@@ -79,6 +79,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [one-small-world](skills/one-small-world/SKILL.md) | Set up a small world that can carry games, music, clothing and films: who lives there, what they want, how they talk |
 | [write-for-players](skills/write-for-players/SKILL.md) | Rules for every word a player or customer reads: letters, hints, buttons, product names |
 | [keep-the-story-straight](skills/keep-the-story-straight/SKILL.md) | Keep names, places, numbers and events consistent across games, films and shop texts |
+| [conversations-without-dead-ends](skills/conversations-without-dead-ends/SKILL.md) | Write conversations with choices and prove that every way through them ends somewhere |
 
 ### Games
 *Rules, players, pictures*
@@ -95,6 +96,10 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [endless-worlds](skills/endless-worlds/SKILL.md) | Build an endless world with roads, villages and errands, the same for everybody who types the same word |
 | [port-a-game](skills/port-a-game/SKILL.md) | Bring a finished game to another place without changing its rules |
 | [phone-ready](skills/phone-ready/SKILL.md) | Make a browser game installable on phones, playable with a thumb and without a network |
+| [controls-for-everybody](skills/controls-for-everybody/SKILL.md) | Plan and check keys, fingers and a gamepad from one file |
+| [saves-that-survive](skills/saves-that-survive/SKILL.md) | Store what a player has done so that a crash, a full disk or a new version never destroys it |
+| [balance-the-economy](skills/balance-the-economy/SKILL.md) | Play through prices and earnings with four kinds of players before anything is built |
+| [words-in-many-languages](skills/words-in-many-languages/SKILL.md) | Bring the words of a game into other languages without broken sentences, wrong plurals or cut off buttons |
 
 ### Factories
 *Hundreds of things that hold*
@@ -118,6 +123,10 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [test-with-a-lobby](skills/test-with-a-lobby/SKILL.md) | Test whether a model can follow a noisy group talk in which plans change |
 | [use-small-models-well](skills/use-small-models-well/SKILL.md) | Let cheap models or volunteers do the part that needs taste, through small closed questions that a program checks |
 | [find-bugs-with-strange-play](skills/find-bugs-with-strange-play/SKILL.md) | Find bugs by letting engines play in ways nobody planned, and keep every fault repeatable |
+| [describe-your-data](skills/describe-your-data/SKILL.md) | Give every data file a written shape, so people, programs and models can write it without breaking it |
+| [grade-and-repair](skills/grade-and-repair/SKILL.md) | Turn reviews into a list of repairs, and find out whether the new version is really better |
+| [write-a-good-skill](skills/write-a-good-skill/SKILL.md) | Write an instruction page that a model finds at the right moment and can follow |
+| [hand-over-your-work](skills/hand-over-your-work/SKILL.md) | Leave a project so that somebody else, or a model without memory, can go on tomorrow |
 
 ### Films and music
 *Show it, and let it sound*
@@ -126,6 +135,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 |---|---|
 | [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
 | [film-a-walkthrough](skills/film-a-walkthrough/SKILL.md) | Let a browser game play itself and film it, with subtitles |
+| [plan-a-film-in-shots](skills/plan-a-film-in-shots/SKILL.md) | Plan a film as a list of shots, and check the timing before anything is drawn |
 | [flash-safety-check](skills/flash-safety-check/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
 | [sound-of-the-ground](skills/sound-of-the-ground/SKILL.md) | Make steps that fit the ground, and learn why different is not the same as real |
 | [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
@@ -138,6 +148,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [brand-from-a-game](skills/brand-from-a-game/SKILL.md) | Grow a lifestyle brand from a game world: clothing, home things, books, music and rituals that belong together |
 | [made-to-order-shop](skills/made-to-order-shop/SKILL.md) | Start a shop without stock: choose eight things, calculate what stays, order samples, open quietly |
 | [clear-the-rights](skills/clear-the-rights/SKILL.md) | Check names, characters, fonts, music and safety rules before the first sale |
+| [credit-what-you-use](skills/credit-what-you-use/SKILL.md) | Keep a list of everything by others, with its terms, and make the thank you page from it |
 
 ### Start-up
 *From a hobby to a small company*
@@ -163,6 +174,18 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [flash-check](frameworks/flash-check/calm.py) | finds and softens flashes in films | Python, ffmpeg, numpy, scipy, Pillow |
 | [offline](frameworks/offline/offline.mjs) | makes a browser game playable without a network | Node |
 | [publish-private-code-safely](frameworks/clean-copy/clean_copy.py) | puts part of a private project on GitHub and stops at anything private | Python |
+| [schema-check](frameworks/schema-check/check.mjs) | says in sentences whether a data file has the right shape | Node |
+| [controls](frameworks/controls/controls.mjs) | keys, fingers and a gamepad from one file, with keys players can change | Node, a browser |
+| [saves](frameworks/saves/saves.mjs) | saved games that survive a crash, a full disk, a new version and an old one | Node, a browser |
+| [talk](frameworks/talk/talk.mjs) | conversations with choices; a program has every possible one | Node |
+| [economy](frameworks/economy/economy.mjs) | prices and earnings, played through by four kinds of players | Node |
+| [words](frameworks/words/words.mjs) | many languages: what is missing, what will not fit, and a pretend language | Node |
+| [credits](frameworks/credits/credits.mjs) | whose is this, may I use it, and the page with thanks | Node |
+| [shots](frameworks/shots/shots.mjs) | a film on paper: timing, storyboard, subtitles | Node |
+| [grading](frameworks/grading/grading.mjs) | reviews that become repairs, old against new with the sides changed | Node |
+| [walkthrough](frameworks/walkthrough/walkthrough.py) | films a game that plays itself | Python, ffmpeg, Playwright |
+| [scout](frameworks/scout/scout.mjs) | one question to fifteen open places | Node |
+| [formats](frameworks/formats/shapes.mjs) | which kinds of titles really do better | Node |
 
 ```mermaid
 flowchart TD
@@ -172,6 +195,29 @@ flowchart TD
   J -- good --> D["Desk: one small question for a person or a small model"] --> H["Shelf"]
   H -. "did it really grow?" .-> B
 ```
+
+### The plain things a game breaks on
+
+Lost saves, a key that does nothing, a talk without an ending, a price nobody can pay. Seven of these files are plain data with a check, and each check was tried with planted faults:
+
+    node frameworks/schema-check/check.mjs example talk > talk.json
+    node frameworks/talk/talk.mjs check talk.json
+
+    yes every way through was tried: 9 situations, endings: nobody asked, everybody knows, the lantern burns
+
+![A storyboard made from a list of shots, with times, words, sounds and reasons](media/storyboard.png)
+
+## The schemas
+
+**[21 kinds of files](schemas/README.md)**, each with a written shape and an example: worlds, levels of talk, prices, controls, saved games, shot lists, reviews, looks, quests, skills. It is plain JSON Schema, so your editor can help while you type, and a model knows what it may write.
+
+    node frameworks/schema-check/check.mjs my-talk.json talk
+
+    no  my-talk.json is not a talk yet
+        lines.hello.answers[1]: "to" is missing
+        lines.hello.answers[1]: nobody reads "goto". Did you mean "to"?
+
+Our checker and a well known one gave the same answer on 1,575 files, 1,163 of them broken on purpose.
 
 ## The kit: yes, no, or cannot tell
 

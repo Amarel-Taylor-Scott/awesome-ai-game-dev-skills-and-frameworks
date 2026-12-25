@@ -1,0 +1,59 @@
+{
+ "id": "sound",
+ "version": 1,
+ "title": "Music, a voice or noises",
+ "gates": [
+  "loud"
+ ],
+ "criteria": [
+  {
+   "id": "fit",
+   "weight": 25,
+   "sense": "hear",
+   "ask": "Does it fit what it is for?",
+   "low": "No",
+   "middle": "Yes, like many others",
+   "high": "It could only be this one"
+  },
+  {
+   "id": "clean",
+   "weight": 22,
+   "sense": "hear",
+   "ask": "Clicks, hiss, cut ends, too loud, too dull",
+   "low": "Heard at once",
+   "middle": "Heard with headphones",
+   "high": "None"
+  },
+  {
+   "id": "alive",
+   "weight": 22,
+   "sense": "hear",
+   "ask": "Does it breathe, or is it a machine?",
+   "low": "Machine",
+   "middle": "Here and there alive",
+   "high": "One hears somebody"
+  },
+  {
+   "id": "stay",
+   "weight": 18,
+   "sense": "hear",
+   "ask": "Can one hear it for its whole length?",
+   "low": "It tires after a minute",
+   "middle": "Yes, beside something else",
+   "high": "One turns it up"
+  },
+  {
+   "id": "voice",
+   "weight": 13,
+   "sense": "hear",
+   "ask": "If somebody speaks: words, names, pauses",
+   "low": "Wrong words or names",
+   "middle": "Right, a little flat",
+   "high": "One believes it"
+  }
+ ],
+ "stops": [
+  "Another person's voice or song"
+ ],
+ "how": "Use headphones once and a phone once. If you cannot hear, you cannot grade this. Say so."
+}

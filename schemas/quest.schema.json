@@ -1,0 +1,35 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/quest.schema.json",
+ "title": "A quest",
+ "description": "Steps with places, things and doors, as a game can read them.",
+ "type": "object",
+ "required": ["id", "title", "steps"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "integer", "description": "Its number."},
+  "choice": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "minLength": 1}, "description": "What the factory chose."},
+  "title": {"type": "string", "minLength": 1, "description": "Its title."},
+  "steps": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": ["id", "place", "text", "after", "needs", "gives", "uses"],
+    "properties": {
+     "id": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"]},
+     "place": {"type": "string", "minLength": 1},
+     "text": {"type": "string", "minLength": 1},
+     "after": {"type": "array", "items": {"type": "string", "minLength": 1}},
+     "needs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+     "gives": {"type": "array", "items": {"type": "string", "minLength": 1}},
+     "uses": {"type": "array", "items": {"type": "string", "minLength": 1}}
+    },
+    "additionalProperties": false
+   },
+   "description": "What can be done, after what, with what."
+  },
+  "ways": {"type": "integer", "minimum": 1, "description": "In how many orders one can do it."}
+ },
+ "additionalProperties": false
+}

@@ -1,0 +1,25 @@
+{
+ "$schema": "../world.schema.json",
+ "name": "The Night Bakery",
+ "motto": "Somebody keeps the oven warm.",
+ "feeling": "a warm window in a cold street",
+ "object": "a round loaf",
+ "laws": ["Nobody goes to bed hungry", "The recipe is never told", "A stranger is served first"],
+ "runner": {"name": "Pim", "is": "a hedgehog who carries bread before sunrise"},
+ "keeper": {"name": "Oda", "is": "an owl who bakes at night and never tells the recipe"},
+ "neighbors": ["the ferry goose", "two sleepy moles", "the clock mender", "a child who cannot sleep"],
+ "colors": {"night": "#1b2450", "light": "#ffcf7a", "accent": "#e4633a", "paper": "#fff6e4"},
+ "places": [
+  {"name": "Mill Lane", "sky": ["#1b2450", "#6a4f86"], "ground": ["#3a3f6a", "#54507e"]},
+  {"name": "The Harbor", "sky": ["#12314a", "#4f8f9a"], "ground": ["#23505a", "#3f7a78"]},
+  {"name": "Clock Hill", "sky": ["#3a2450", "#e08a6a"], "ground": ["#5a3a4a", "#8a5a4a"]}
+ ],
+ "asks": ["{who} needs {what}.", "{who} would like {what}.", "Before sunrise {who} asks for {what}."],
+ "goods": [
+  {"name": "The baker's apron", "price": 34, "cost": 15},
+  {"name": "Pim on a shirt", "price": 30, "cost": 13},
+  {"name": "A mug for the early", "price": 18, "cost": 8.5},
+  {"name": "Six recipe postcards", "price": 12, "cost": 5}
+ ],
+ "goal": 20000
+}

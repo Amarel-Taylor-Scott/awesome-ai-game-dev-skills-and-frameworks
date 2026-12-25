@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/skill.schema.json",
+ "title": "A skill",
+ "description": "A SKILL.md: front matter and text. The checker reads the .md file itself.",
+ "type": "object",
+ "required": ["name", "description", "text"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "name": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "maxLength": 64,
+   "examples": ["one-small-world"],
+   "description": "Small letters and hyphens, the same as the folder."
+  },
+  "description": {
+   "type": "string",
+   "minLength": 40,
+   "maxLength": 1024,
+   "pattern": "\\b[Uu]se (for|when|before|after|on|at|to|this)\\b",
+   "examples": ["Make frames that close at every corner. Use for covers and posters."],
+   "description": "What it does and when to use it. This is all a model sees before it decides."
+  },
+  "license": {"type": "string", "minLength": 1, "description": "Terms, if they differ."},
+  "text": {"type": "string", "minLength": 100, "maxLength": 20000, "description": "The skill itself. Ours stay under one page."}
+ },
+ "additionalProperties": true
+}

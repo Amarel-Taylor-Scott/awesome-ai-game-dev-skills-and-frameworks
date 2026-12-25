@@ -1,0 +1,26 @@
+{
+ "title": "The late boat",
+ "start": "hello",
+ "longest": 22,
+ "lines": {
+  "hello": {
+   "who": "Anselm",
+   "say": "The boat is late. Nobody says why.",
+   "answers": [
+    {"say": "What do you know?", "to": "lantern", "without": ["truth"]},
+    {"say": "I looked at the lantern. It was never lit.", "to": "caught", "needs": ["truth"]},
+    {"say": "I will come back tomorrow.", "to": "tomorrow"}
+   ]
+  },
+  "lantern": {"who": "Anselm", "say": "Only that the lantern on the pier is out. Go and touch it. Glass stays warm for an hour.", "to": "pier"},
+  "pier": {"who": "You", "say": "The glass is cold, and there is dust on the wick.", "gives": ["truth"], "to": "hello"},
+  "caught": {
+   "who": "Anselm",
+   "say": "I forgot it. For the first time in thirty years.",
+   "answers": [{"say": "Then we light it now.", "to": "lit"}, {"say": "I have to tell the others.", "to": "told"}]
+  },
+  "lit": {"who": "Anselm", "say": "Hold the ladder. And do not look so proud.", "end": "the lantern burns"},
+  "told": {"who": "Anselm", "say": "Do that. I will be here, with the matches.", "end": "everybody knows"},
+  "tomorrow": {"who": "Anselm", "say": "Tomorrow is a good day for boats.", "end": "nobody asked"}
+ }
+}

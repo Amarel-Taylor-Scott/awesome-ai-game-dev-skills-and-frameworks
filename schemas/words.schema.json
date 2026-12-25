@@ -1,0 +1,42 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/words.schema.json",
+ "title": "Words in one language",
+ "description": "All words of a game in one language, by name.",
+ "type": "object",
+ "required": ["language", "words"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "language": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "examples": ["en"], "description": "The language, as in en or pt-BR."},
+  "name": {"type": "string", "minLength": 1, "description": "What the language calls itself."},
+  "most": {
+   "type": "object",
+   "additionalProperties": {"type": "integer", "minimum": 1},
+   "description": "The most letters that fit, by name. Only in the first language."
+  },
+  "words": {
+   "type": "object",
+   "minProperties": 1,
+   "additionalProperties": {
+    "anyOf": [
+     {"type": "string", "minLength": 1},
+     {
+      "type": "object",
+      "required": ["other"],
+      "properties": {
+       "zero": {"type": "string", "minLength": 1},
+       "one": {"type": "string", "minLength": 1},
+       "two": {"type": "string", "minLength": 1},
+       "few": {"type": "string", "minLength": 1},
+       "many": {"type": "string", "minLength": 1},
+       "other": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+     }
+    ]
+   },
+   "description": "The words. {name} is filled in by the game. Plurals are an object with one, few, many, other."
+  }
+ },
+ "additionalProperties": false
+}

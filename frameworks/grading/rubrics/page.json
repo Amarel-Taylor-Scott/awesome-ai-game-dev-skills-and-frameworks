@@ -1,0 +1,67 @@
+{
+ "id": "page",
+ "version": 1,
+ "title": "A web page or an app screen",
+ "gates": [],
+ "criteria": [
+  {
+   "id": "five",
+   "weight": 22,
+   "sense": "see",
+   "ask": "After five seconds: what is it, for whom, what now?",
+   "low": "One of three at most",
+   "middle": "Two",
+   "high": "All three"
+  },
+  {
+   "id": "phone",
+   "weight": 18,
+   "sense": "see",
+   "ask": "On a phone, with one thumb",
+   "low": "Cut off or tiny",
+   "middle": "Works",
+   "high": "Made for it"
+  },
+  {
+   "id": "order",
+   "weight": 16,
+   "sense": "see",
+   "ask": "One way to go on, or a wall of choices?",
+   "low": "A wall",
+   "middle": "Some order",
+   "high": "One clear way, the rest is quiet"
+  },
+  {
+   "id": "look",
+   "weight": 14,
+   "sense": "see",
+   "ask": "Spacing, type, color",
+   "low": "Accidents",
+   "middle": "Clean",
+   "high": "One trusts it at first sight"
+  },
+  {
+   "id": "true",
+   "weight": 18,
+   "sense": "see",
+   "ask": "Is every sentence true?",
+   "low": "No",
+   "middle": "Yes, a little puffed up",
+   "high": "Yes, and plain"
+  },
+  {
+   "id": "all",
+   "weight": 12,
+   "sense": "see",
+   "ask": "Contrast, keyboard, words for pictures",
+   "low": "Shuts people out",
+   "middle": "Mostly fine",
+   "high": "For everybody"
+  }
+ ],
+ "stops": [
+  "Says something untrue about price or function",
+  "Asks for more data than needed"
+ ],
+ "how": "Look at the pictures of three widths. Then read every word."
+}

@@ -1,6 +1,6 @@
 # awesome-ai-game-dev-skills-and-frameworks
 
-> 43 short skills, twelve small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one small world, many things. One small world, many things.
+> 54 short skills, 21 small frameworks, 21 schemas and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one small world, many things. One small world, many things.
 
 ## Start here
 
@@ -25,6 +25,7 @@
 - [build-a-runner-game](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/build-a-runner-game/SKILL.md): Build a trail runner whose levels are lists of patterns, with obstacles that stay fair at every speed. Use for endless runners, trail games or auto scrolling platformers.
 - [business-plan-in-steps](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/business-plan-in-steps/SKILL.md): Plan a small creative company in steps that each have to earn the next one, with numbers that would stop it. Use for business plans, launches and "how do we make this big".
 - [check-what-players-see](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/skills/check-what-players-see/SKILL.md): Catch faults that tests cannot see by comparing the picture with the rules and by looking at screenshots. Use after tests pass and before anybody is told that something works.
+- [schemas](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/schemas/README.md): the shape of 21 kinds of game files, with examples and a checker
 
 ## Related
 

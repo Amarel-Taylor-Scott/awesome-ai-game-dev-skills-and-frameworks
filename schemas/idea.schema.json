@@ -1,0 +1,21 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/idea.schema.json",
+ "title": "An idea for a small game",
+ "description": "An idea made only of things that exist.",
+ "type": "object",
+ "required": ["id", "name", "happens", "who", "where", "play"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "integer", "description": "Its number."},
+  "name": {"type": "string", "minLength": 1, "description": "Its name."},
+  "happens": {"type": "string", "minLength": 1, "description": "What one does, in one or two sentences."},
+  "who": {"type": "string", "minLength": 1, "description": "The animal."},
+  "where": {"type": "string", "minLength": 1, "description": "The place."},
+  "play": {"type": "string", "minLength": 1, "description": "The kind of play."},
+  "verb": {"type": "string", "minLength": 1, "description": "What the hands do."},
+  "twist": {"type": "string", "minLength": 1, "description": "The one thing that is different."},
+  "after": {"type": "string", "minLength": 1, "description": "What stays in the world."}
+ },
+ "additionalProperties": false
+}

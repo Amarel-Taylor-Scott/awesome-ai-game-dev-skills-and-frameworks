@@ -1,0 +1,45 @@
+{
+ "comparison": {"by": ["frameworks/grading/grading.mjs"], "files": ["schemas/examples/comparison.json"]},
+ "controls": {"by": ["frameworks/controls/controls.mjs"], "files": ["schemas/examples/controls.json"]},
+ "credits": {"by": ["frameworks/credits/credits.mjs"], "files": ["schemas/examples/credits.json"]},
+ "economy": {"by": ["frameworks/economy/economy.mjs"], "files": ["schemas/examples/economy.json"]},
+ "factory": {"by": ["factories/own.mjs"], "files": ["schemas/examples/factory.json"]},
+ "format": {"by": ["parts/stories/shelf.mjs"], "files": ["parts/stories/formats.json", "schemas/examples/format.json"]},
+ "idea": {"by": ["parts/stories/shelf.mjs"], "files": ["parts/stories/ideas.json", "schemas/examples/idea.json"]},
+ "look": {"by": ["parts/looks/recipes.mjs"], "files": ["parts/looks/recipes.json", "schemas/examples/look.json"]},
+ "part": {"by": ["parts/parts.mjs"], "files": ["parts/parts.json", "schemas/examples/part.json"]},
+ "quest": {"by": ["parts/stories/shelf.mjs"], "files": ["parts/stories/quests.json", "schemas/examples/quest.json"]},
+ "review": {"by": ["frameworks/grading/grading.mjs"], "files": ["schemas/examples/review.json"]},
+ "rubric": {
+  "by": ["frameworks/grading/grading.mjs"],
+  "files": [
+   "frameworks/grading/rubrics/animation.json",
+   "frameworks/grading/rubrics/code.json",
+   "frameworks/grading/rubrics/film-long.json",
+   "frameworks/grading/rubrics/film-short.json",
+   "frameworks/grading/rubrics/game.json",
+   "frameworks/grading/rubrics/page.json",
+   "frameworks/grading/rubrics/picture.json",
+   "frameworks/grading/rubrics/sound.json",
+   "frameworks/grading/rubrics/text.json",
+   "schemas/examples/rubric.json"
+  ]
+ },
+ "save": {"by": ["frameworks/saves/saves.mjs"], "files": ["schemas/examples/save.json"]},
+ "shots": {"by": ["frameworks/shots/shots.mjs"], "files": ["schemas/examples/shots.json"]},
+ "skill": {"by": ["frameworks/schema-check/check.mjs"], "files": []},
+ "storyline": {"by": ["parts/stories/shelf.mjs"], "files": ["parts/stories/storylines.json", "schemas/examples/storyline.json"]},
+ "talk": {"by": ["frameworks/talk/talk.mjs"], "files": ["schemas/examples/talk.json"]},
+ "vote": {"by": ["factories/engine.mjs"], "files": ["schemas/examples/vote.json"]},
+ "walkthrough": {
+  "by": ["frameworks/walkthrough/walkthrough.py"],
+  "files": [
+   "frameworks/walkthrough/plans/match.json",
+   "frameworks/walkthrough/plans/ride.json",
+   "frameworks/walkthrough/plans/ride-short.json",
+   "schemas/examples/walkthrough.json"
+  ]
+ },
+ "words": {"by": ["frameworks/words/words.mjs"], "files": ["schemas/examples/words.json"]},
+ "world": {"by": ["starter/start.mjs", "factories/consistency.mjs"], "files": ["starter/world.json", "schemas/examples/world.json"]}
+}

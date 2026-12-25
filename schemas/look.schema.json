@@ -1,0 +1,40 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/look.schema.json",
+ "title": "A look",
+ "description": "One drawing style for any three.js scene.",
+ "type": "object",
+ "required": ["id", "name", "what", "group", "look"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "examples": ["first-door"], "description": "Its name in one word."},
+  "name": {"type": "string", "minLength": 1, "description": "What people call it."},
+  "what": {"type": "string", "minLength": 1, "description": "One sentence: what one sees."},
+  "group": {"type": "string", "minLength": 1, "description": "Which family it belongs to."},
+  "look": {
+   "type": "object",
+   "minProperties": 1,
+   "description": "The recipe. parts/looks/BOOK.md explains the words, and compile(look).leaves names unknown ones.",
+   "properties": {
+    "mat": {"type": "object"},
+    "toon": {"type": "object"},
+    "line": {"type": "object"},
+    "paper": {"type": "object"},
+    "tone": {"type": "object"},
+    "hatch": {"type": "object"},
+    "paint": {"type": "object"},
+    "mosaic": {"type": "object"},
+    "riso": {"type": "object"},
+    "relief": {"type": "object"},
+    "sat": {"type": "number", "minimum": 0},
+    "bri": {"type": "number", "minimum": 0},
+    "con": {"type": "number", "minimum": 0},
+    "grain": {"type": "number", "minimum": 0},
+    "fps": {"type": "integer", "minimum": 1},
+    "pal": {"type": "array", "minItems": 2, "items": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "examples": ["#1b2450"]}},
+    "duo": {"type": "array", "minItems": 2, "items": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "examples": ["#1b2450"]}, "maxItems": 3}
+   }
+  }
+ },
+ "additionalProperties": false
+}

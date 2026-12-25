@@ -1,0 +1,17 @@
+{
+ "id": 1,
+ "choice": {"want": "deliver", "plant": "spoon", "trouble": "wrong", "worse": "lost", "turn": "look", "end": "home"},
+ "beats": [
+  {"beat": "hook", "secs": 4.8, "text": "Oda runs. We do not know why yet."},
+  {"beat": "want", "secs": 7.2, "text": "Oda has to bring the round loaf to Pim before the first snow."},
+  {"beat": "plant", "secs": 7.2, "text": "We see a wooden spoon in the belt. Somebody asks what it is for. Nobody knows."},
+  {"beat": "trouble", "secs": 12, "text": "But the door that opens is the wrong one, and it closes behind Oda."},
+  {"beat": "worse", "secs": 10.8, "text": "Therefore Oda turns round, and the way back looks like the way there."},
+  {
+   "beat": "turn",
+   "secs": 10.8,
+   "text": "Oda looks at the thing again, slowly, from below. The door is stuck. The wooden spoon is exactly as long as it has to be."
+  },
+  {"beat": "end", "secs": 7.2, "text": "They come in together. The round loaf is on the table, a little late."}
+ ]
+}

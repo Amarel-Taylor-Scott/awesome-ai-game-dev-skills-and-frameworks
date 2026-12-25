@@ -1,0 +1,18 @@
+{
+ "id": 1,
+ "choice": {"unit": "letter", "stay": "back", "view": "split", "voice": "read", "reply": "next", "thread": "owed", "length": "reel"},
+ "name": "Post, Backwards",
+ "one": "Every episode is one letter and what it changes, two pictures at once, one above the other. One stays because the end comes first, and one wants to know how.",
+ "seconds": 38,
+ "beats": [
+  {"t": 0, "what": "The last picture of the story."},
+  {"t": 3, "what": "We learn what it is about: one letter and what it changes."},
+  {"t": 11.4, "what": "One step further back. It begins to make sense."},
+  {"t": 20.9, "what": "One word in it was read wrong all along."},
+  {"t": 30.4, "what": "The one picture everything was leading to."},
+  {"t": 34.2, "what": "Which one should be next?"}
+ ],
+ "first": ["the letter that came nine years late", "a letter with no name on it", "a reply to a letter nobody sent"],
+ "ask": "Which one should be next?",
+ "next": "each episode answers the reply to the last one"
+}

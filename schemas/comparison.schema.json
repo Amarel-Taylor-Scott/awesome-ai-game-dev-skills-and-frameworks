@@ -1,0 +1,32 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/comparison.schema.json",
+ "title": "Old against new",
+ "description": "Votes about two versions, asked in both orders.",
+ "type": "object",
+ "required": ["work", "old", "new", "votes"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "work": {"type": "string", "minLength": 1, "description": "What is compared."},
+  "old": {"type": "string", "minLength": 1, "description": "The old version."},
+  "new": {"type": "string", "minLength": 1, "description": "The new version."},
+  "votes": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": ["by", "family", "first", "chose"],
+    "properties": {
+     "by": {"type": "string", "minLength": 1},
+     "family": {"type": "string", "minLength": 1},
+     "first": {"enum": ["old", "new"], "description": "Which one was shown first."},
+     "chose": {"enum": ["first", "second", "same"]},
+     "why": {"type": "string", "minLength": 1}
+    },
+    "additionalProperties": false
+   },
+   "description": "The answers."
+  }
+ },
+ "additionalProperties": false
+}

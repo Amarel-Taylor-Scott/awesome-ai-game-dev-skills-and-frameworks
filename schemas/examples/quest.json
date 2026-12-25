@@ -1,0 +1,72 @@
+{
+ "id": 1,
+ "choice": {"want": "lost", "shape": "ring", "lock": "dark", "second": "map", "helper": "snail", "turn": "none", "after": "name"},
+ "title": "Not Lost at All",
+ "steps": [
+  {
+   "id": "ask",
+   "place": "home",
+   "text": "Pim has not come home. Oda pretends not to worry.",
+   "after": [],
+   "needs": [],
+   "gives": [],
+   "uses": []
+  },
+  {
+   "id": "first",
+   "place": "shed",
+   "text": "In the shed lies a jar of fireflies.",
+   "after": ["ask"],
+   "needs": [],
+   "gives": ["a jar of fireflies"],
+   "uses": []
+  },
+  {
+   "id": "door1",
+   "place": "gate",
+   "text": "The dark tunnel. They light the way and complain about it. Behind it lies the first half of what you need.",
+   "after": ["ask"],
+   "needs": ["a jar of fireflies"],
+   "gives": ["the first half"],
+   "uses": []
+  },
+  {
+   "id": "meet",
+   "place": "wood",
+   "text": "A snail wants you to wait. Then you get half a map.",
+   "after": ["ask"],
+   "needs": [],
+   "gives": ["half a map"],
+   "uses": []
+  },
+  {
+   "id": "door2",
+   "place": "far",
+   "text": "The maze of reeds. The other half is on the back. There lies the other half.",
+   "after": ["ask"],
+   "needs": ["half a map"],
+   "gives": ["the other half"],
+   "uses": []
+  },
+  {
+   "id": "again",
+   "place": "home",
+   "text": "You need a jar of fireflies once more. Good that you kept it.",
+   "after": ["door1", "door2"],
+   "needs": ["a jar of fireflies"],
+   "gives": [],
+   "uses": ["a jar of fireflies"]
+  },
+  {
+   "id": "goal",
+   "place": "hill",
+   "text": "Now you can reach the far shore. Pim was not lost at all. Pim was waiting for somebody to come looking.",
+   "after": ["again", "door2"],
+   "needs": ["the first half", "the other half"],
+   "gives": [],
+   "uses": []
+  },
+  {"id": "after", "place": "home", "text": "They call you by your name.", "after": ["goal"], "needs": [], "gives": [], "uses": []}
+ ],
+ "ways": 6
+}

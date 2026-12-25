@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/format.schema.json",
+ "title": "A kind of film that comes back",
+ "description": "What every episode of a series is made of.",
+ "type": "object",
+ "required": ["id", "name", "one", "seconds", "beats"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "integer", "description": "Its number."},
+  "choice": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "minLength": 1}, "description": "What the factory chose."},
+  "name": {"type": "string", "minLength": 1, "description": "The name of the series."},
+  "one": {"type": "string", "minLength": 1, "description": "What an episode is, in a sentence."},
+  "seconds": {"type": "number", "exclusiveMinimum": 0, "description": "How long."},
+  "beats": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": ["t", "what"],
+    "properties": {"t": {"type": "number", "minimum": 0}, "what": {"type": "string", "minLength": 1}},
+    "additionalProperties": false
+   },
+   "description": "What happens when."
+  },
+  "first": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "The first episodes."},
+  "ask": {"type": "string", "description": "What viewers can answer. Empty if nothing is asked."},
+  "next": {"type": "string", "minLength": 1, "description": "What binds the episodes."}
+ },
+ "additionalProperties": false
+}

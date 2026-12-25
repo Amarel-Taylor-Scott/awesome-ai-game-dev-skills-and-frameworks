@@ -1,0 +1,16 @@
+{
+ "work": "A letter from the harbor",
+ "rubric": "text",
+ "version": 1,
+ "by": {"name": "Reader one", "family": "person", "senses": ["see", "read"]},
+ "scores": {
+  "first": {"score": 4, "at": "line 1", "why": "One wants to know why the boat is late."},
+  "true": {"score": 5, "at": "whole", "why": "It promises nothing."},
+  "plain": {"score": 4, "at": "line 3", "why": "Short sentences, one long one."},
+  "order": {"score": 4, "at": "whole", "why": "One thing after the other."},
+  "need": {"score": 3, "at": "the end", "why": "Nice, but one could do without it."}
+ },
+ "stops": [],
+ "faults": [{"at": "line 3", "what": "Thirty words in one sentence.", "fix": "Cut it after \"pier\".", "weight": 1}],
+ "keep": "The cold glass."
+}

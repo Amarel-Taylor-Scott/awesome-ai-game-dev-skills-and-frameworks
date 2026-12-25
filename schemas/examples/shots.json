@@ -1,0 +1,52 @@
+{
+ "title": "The lantern",
+ "size": [1080, 1920],
+ "seconds": [15, 30],
+ "shots": [
+  {
+   "name": "cold glass",
+   "secs": 2.5,
+   "see": "A hand touches a lantern. The glass is cold.",
+   "camera": "close",
+   "read": "The boat is late.",
+   "hear": "wind",
+   "why": "The question: why is it dark?",
+   "plants": ["cold-lantern"]
+  },
+  {
+   "name": "the pier",
+   "secs": 4,
+   "see": "Anselm stands alone at the end of the pier, looking at the sea.",
+   "camera": "wide",
+   "say": "Anselm says he does not know why.",
+   "why": "We meet the one who hides something"
+  },
+  {
+   "name": "matches",
+   "secs": 3,
+   "see": "A full box of matches in his pocket.",
+   "camera": "close",
+   "hear": "the matches rattle",
+   "why": "He could have lit it",
+   "plants": ["matches"]
+  },
+  {
+   "name": "found out",
+   "secs": 4.5,
+   "see": "You hold out the lantern. He looks down.",
+   "camera": "middle",
+   "say": "The lantern was never lit.",
+   "why": "The turn",
+   "pays": ["cold-lantern"]
+  },
+  {
+   "name": "light",
+   "secs": 4,
+   "see": "He strikes a match. Far out, a horn answers.",
+   "camera": "behind",
+   "hear": "a match, then a ship horn",
+   "why": "It ends on something",
+   "pays": ["matches"]
+  }
+ ]
+}

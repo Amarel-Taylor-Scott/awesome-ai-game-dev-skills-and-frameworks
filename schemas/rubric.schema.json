@@ -1,0 +1,37 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/rubric.schema.json",
+ "title": "Questions for a reviewer",
+ "description": "What a reviewer is asked about one kind of work.",
+ "type": "object",
+ "required": ["id", "version", "title", "criteria"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"], "description": "Its name in one word."},
+  "version": {"type": "integer", "minimum": 1, "description": "Goes up when a question changes. Old scores are not comparable."},
+  "title": {"type": "string", "minLength": 1, "description": "What is judged."},
+  "gates": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Checks by a program that come first."},
+  "criteria": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": ["id", "weight", "sense", "ask", "low", "middle", "high"],
+    "properties": {
+     "id": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"]},
+     "weight": {"type": "number", "exclusiveMinimum": 0, "description": "All together make 100."},
+     "sense": {"enum": ["see", "hear", "read", "play"]},
+     "ask": {"type": "string", "minLength": 1, "description": "The question."},
+     "low": {"type": "string", "minLength": 1, "description": "What a 1 looks like."},
+     "middle": {"type": "string", "minLength": 1, "description": "What a 3 looks like."},
+     "high": {"type": "string", "minLength": 1, "description": "What a 5 looks like."}
+    },
+    "additionalProperties": false
+   },
+   "description": "The questions."
+  },
+  "stops": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "What ends it at once, however good the rest is."},
+  "how": {"type": "string", "minLength": 1, "description": "How to look."}
+ },
+ "additionalProperties": false
+}

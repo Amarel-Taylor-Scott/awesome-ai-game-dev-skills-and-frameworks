@@ -126,6 +126,15 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 | [Search many open places at once](pages/scout.md) | One question goes to fifteen places at once: code, packages, papers, data, pictures, sounds, films, answers and talk. |
 | [A browser game plays itself and is filmed](pages/walkthrough.md) | A player made of rules plays, the clock of the page stands still between two pictures, and the film comes out smooth on a slow computer, with subtitles. |
 | [Which kinds of titles really do better](pages/title-shapes.md) | Takes lists of films with titles, lengths and views, compares each film with the usual one of its own channel, finds what goes together with more views, and tests it on channels it has not looked at. |
+| [Written shapes for 21 kinds of game files](pages/schemas.md) | Says whether a data file has the shape its tool expects, in whole sentences: which field is missing, which word is a typing mistake, which entry is wrong. |
+| [Keys, fingers and gamepad from one file](pages/controls.md) | One file lists what a player can do. |
+| [Saved games that survive](pages/saves.md) | Stores what a player has done in two places in turn, notices damage, brings old versions up to date step by step and never overwrites a newer one. |
+| [Conversations in which nobody gets stuck](pages/talk.md) | Conversations with choices as one file. |
+| [Prices and earnings, played before they are built](pages/economy.md) | Four kinds of players go through a shop: one always busy, one saving, one spending at once, one calm. |
+| [Words of a game in many languages](pages/words.md) | Finds missing sentences, lost names in brackets, missing plural forms and texts too long for their button. |
+| [Whose is this, and may I use it](pages/credits.md) | A list of every picture, sound, font and model by others with its terms. |
+| [A film on paper, with a clock](pages/shots.md) | A shot list that knows whether there is time to say and to read everything, and whether what is shown early matters later. |
+| [Reviews that become repairs](pages/grading.md) | Questions for films, games, pages, pictures, sounds, texts and code, with what a bad, a middling and a good answer look like. |
 | [Are two pictures the same?](pages/kit-alike.md) | A small black box that says how different two pictures are, so a change that nobody wanted is seen. |
 | [Does the world go on?](pages/kit-endless.md) | A small black box that looks for holes in worlds that are made from a seed. |
 | [Does the film flash?](pages/kit-flash.md) | A small black box that says whether a film flashes more often than three times a second. |

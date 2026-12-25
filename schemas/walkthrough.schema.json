@@ -1,0 +1,43 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/walkthrough.schema.json",
+ "title": "A plan for a film of a game",
+ "description": "Which moments of a game that plays itself are filmed.",
+ "type": "object",
+ "required": ["player", "shots"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "size": {"type": "array", "minItems": 2, "items": {"type": "integer", "minimum": 16}, "description": "Width and height of the film.", "maxItems": 2},
+  "fps": {"type": "integer", "minimum": 1, "maximum": 120, "description": "Pictures a second."},
+  "scale": {"type": "number", "exclusiveMinimum": 0, "description": "How much bigger the film is than the page."},
+  "player": {"type": "string", "minLength": 1, "description": "The file with the player, seen from the plan."},
+  "ready": {"type": "string", "minLength": 1, "description": "A line of JavaScript that is true once the game has loaded."},
+  "start": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Buttons to press first, as CSS selectors."},
+  "score": {"type": "string", "minLength": 1, "description": "A line of JavaScript for the report."},
+  "seed": {"type": "integer", "description": "Chance with a fixed beginning."},
+  "canvas": {"type": "string", "minLength": 1, "description": "Take the picture from this canvas. Faster."},
+  "paint_all": {"type": "boolean", "description": "True if the game paints over old pictures."},
+  "browser": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Other options for the browser."},
+  "shots": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": ["secs"],
+    "properties": {
+     "name": {"type": "string", "minLength": 1, "description": "What one sees."},
+     "skip": {"type": "number", "minimum": 0, "description": "Seconds played, not filmed."},
+     "secs": {"type": "number", "exclusiveMinimum": 0, "description": "Seconds filmed, at most."},
+     "until": {"type": "string", "minLength": 1, "description": "JavaScript: stop once this is true."},
+     "hide": {"type": "string", "minLength": 1, "description": "CSS of what must not be seen."},
+     "setup": {"type": "string", "minLength": 1, "description": "JavaScript before it begins."},
+     "seed": {"type": "integer"},
+     "hash": {"type": "string", "minLength": 1}
+    },
+    "additionalProperties": true
+   },
+   "description": "The shots, in order."
+  }
+ },
+ "additionalProperties": false
+}

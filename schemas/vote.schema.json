@@ -1,0 +1,14 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/vote.schema.json",
+ "title": "A vote for a factory",
+ "description": "One thing a factory made, and whether it was good. One a line, in a .jsonl file.",
+ "type": "object",
+ "required": ["choice", "good"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "choice": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "minLength": 1}, "description": "What was chosen in each slot."},
+  "good": {"type": "boolean", "description": "Was it good?"}
+ },
+ "additionalProperties": true
+}

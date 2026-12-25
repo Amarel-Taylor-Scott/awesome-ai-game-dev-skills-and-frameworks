@@ -1,0 +1,10 @@
+{
+ "actions": {
+  "left": {"say": "Go left", "keys": ["ArrowLeft", "KeyA"], "pad": ["left", "stick-left"], "touch": "swipe-left", "when": ["road"]},
+  "right": {"say": "Go right", "keys": ["ArrowRight", "KeyD"], "pad": ["right", "stick-right"], "touch": "swipe-right", "when": ["road"]},
+  "jump": {"say": "Jump", "keys": ["Space", "ArrowUp"], "pad": ["a"], "touch": "tap", "when": ["road"]},
+  "duck": {"say": "Duck", "keys": ["ArrowDown", "KeyS"], "pad": ["b"], "touch": "hold", "when": ["road"]},
+  "pause": {"say": "Pause", "keys": ["Escape", "KeyP"], "pad": ["start"], "touch": "button"},
+  "yes": {"say": "Yes", "keys": ["Enter", "Space"], "pad": ["a"], "touch": "tap", "when": ["menu"]}
+ }
+}

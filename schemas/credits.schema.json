@@ -1,0 +1,33 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/credits.schema.json",
+ "title": "What we used",
+ "description": "Every picture, sound, model and font by others, and its terms.",
+ "type": "object",
+ "required": ["project", "sold", "things"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "project": {"type": "string", "minLength": 1, "description": "Your project."},
+  "sold": {"type": "boolean", "description": "Is money earned with it? Advertising counts."},
+  "ours": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Files or folders made by you, seen from this file."},
+  "things": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["file", "name", "licence"],
+    "properties": {
+     "file": {"type": "string", "minLength": 1, "description": "Where it lies in your project."},
+     "name": {"type": "string", "minLength": 1, "description": "What it is called."},
+     "by": {"type": "string", "minLength": 1, "description": "Who made it."},
+     "from": {"type": "string", "pattern": "^https?://", "examples": ["https://kenney.nl/assets/nature-kit"], "description": "Where you got it."},
+     "licence": {"type": "string", "minLength": 1, "description": "The short name, like CC0-1.0, CC-BY-4.0 or MIT."},
+     "changed": {"type": "string", "minLength": 1, "description": "What you changed, if anything."},
+     "on": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\d$", "examples": ["2026-12-25"], "description": "When you got it."}
+    },
+    "additionalProperties": false
+   },
+   "description": "The things."
+  }
+ },
+ "additionalProperties": false
+}

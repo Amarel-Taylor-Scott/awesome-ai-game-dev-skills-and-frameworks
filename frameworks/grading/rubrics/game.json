@@ -1,0 +1,76 @@
+{
+ "id": "game",
+ "version": 1,
+ "title": "A game one can play",
+ "gates": [],
+ "criteria": [
+  {
+   "id": "start",
+   "weight": 18,
+   "sense": "play",
+   "ask": "How long until one plays, and does one know what to do?",
+   "low": "Over a minute, or lost",
+   "middle": "Under a minute, with reading",
+   "high": "A few seconds, by doing"
+  },
+  {
+   "id": "hand",
+   "weight": 18,
+   "sense": "play",
+   "ask": "Does it do what the hand wants, on a phone, too?",
+   "low": "Fights the player",
+   "middle": "Works",
+   "high": "One forgets the hand"
+  },
+  {
+   "id": "fair",
+   "weight": 14,
+   "sense": "play",
+   "ask": "When one loses, does one know why?",
+   "low": "No idea",
+   "middle": "Mostly",
+   "high": "Always, and wants to try again"
+  },
+  {
+   "id": "again",
+   "weight": 18,
+   "sense": "play",
+   "ask": "After the first round: does one want another?",
+   "low": "No",
+   "middle": "One more",
+   "high": "One looks at the clock and is surprised"
+  },
+  {
+   "id": "look",
+   "weight": 10,
+   "sense": "see",
+   "ask": "Is it good to look at, and never in the way?",
+   "low": "Ugly or crowded",
+   "middle": "Pleasant",
+   "high": "One would show it to somebody"
+  },
+  {
+   "id": "sound",
+   "weight": 8,
+   "sense": "hear",
+   "ask": "Do sounds help?",
+   "low": "They annoy or are missing",
+   "middle": "Fit",
+   "high": "One would miss them"
+  },
+  {
+   "id": "honest",
+   "weight": 14,
+   "sense": "play",
+   "ask": "Does it respect the player: no tricks, no pressure, plain words, no tracking?",
+   "low": "Tricks",
+   "middle": "Fine",
+   "high": "One trusts it"
+  }
+ ],
+ "stops": [
+  "It loses what the player did",
+  "It asks for data it does not need"
+ ],
+ "how": "Play ten minutes on a phone and on a computer. If you cannot play, say so: then only the tests and pictures count, and hand, again and fair stay empty."
+}

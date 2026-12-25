@@ -1,0 +1,7 @@
+{
+ "id": "saturday-morning-cel",
+ "name": "Saturday morning cel",
+ "what": "Bold black lines, two flat tones, loud colors.",
+ "group": "cartoon",
+ "look": {"mat": {"flat": 1, "fur": 0}, "toon": {"n": 2, "shadow": "#6a63a8"}, "line": {"w": 2.2, "c": "#1a1714"}, "sat": 1.25}
+}

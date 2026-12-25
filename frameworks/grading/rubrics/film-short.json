@@ -1,0 +1,91 @@
+{
+ "id": "film-short",
+ "version": 1,
+ "title": "A film up to three minutes",
+ "gates": [
+  "flash",
+  "loud",
+  "moves"
+ ],
+ "criteria": [
+  {
+   "id": "opening",
+   "weight": 18,
+   "sense": "see",
+   "ask": "Do the first two seconds make a stranger stay?",
+   "low": "Nothing happens, or one has to know us",
+   "middle": "One understands what it is, but nothing pulls",
+   "high": "A question, a danger or a joke that one wants to see answered"
+  },
+  {
+   "id": "clear",
+   "weight": 12,
+   "sense": "see",
+   "ask": "Does somebody without sound, on a phone, understand it?",
+   "low": "One is lost",
+   "middle": "The main thing is clear, details are not",
+   "high": "Every moment is clear at first sight"
+  },
+  {
+   "id": "story",
+   "weight": 14,
+   "sense": "see",
+   "ask": "Does something change from beginning to end?",
+   "low": "Pictures in a row",
+   "middle": "There is a line, but no surprise",
+   "high": "Set up, trouble, turn: and it pays off"
+  },
+  {
+   "id": "craft",
+   "weight": 12,
+   "sense": "see",
+   "ask": "Movement, cuts, light, no faults in the picture",
+   "low": "Faults one sees at once: through walls, floating, jumping",
+   "middle": "Clean, a little stiff",
+   "high": "Movement has weight, every cut has a reason"
+  },
+  {
+   "id": "words",
+   "weight": 10,
+   "sense": "see",
+   "ask": "Can the words be read, do they fit, are they free of the picture and of the buttons of the app?",
+   "low": "They cover something or are gone too fast",
+   "middle": "Readable, but too many or in the way",
+   "high": "Few, plain, at the right moment, nothing covered"
+  },
+  {
+   "id": "sound",
+   "weight": 14,
+   "sense": "hear",
+   "ask": "Do voice, music and noises fit together and to the picture?",
+   "low": "Missing, wrong, or it hurts",
+   "middle": "Fits, but could belong to any film",
+   "high": "Every sound has a reason, and the voice is easy to follow"
+  },
+  {
+   "id": "ending",
+   "weight": 12,
+   "sense": "see",
+   "ask": "Does it end on something?",
+   "low": "It just stops",
+   "middle": "It ends, one forgets it",
+   "high": "A turn, an answer or a question one can reply to"
+  },
+  {
+   "id": "own",
+   "weight": 8,
+   "sense": "see",
+   "ask": "Is it our own, and not the tenth of its kind?",
+   "low": "A copy, or the same as our last one",
+   "middle": "Known form, own idea",
+   "high": "One has not seen this before"
+  }
+ ],
+ "stops": [
+  "Shows a real private person",
+  "Claims something that is not true",
+  "Somebody could be hurt by copying it",
+  "Other people's characters, music or pictures"
+ ],
+ "how": "Watch it once without stopping, as a stranger would. Then once more with a pencil."
+}

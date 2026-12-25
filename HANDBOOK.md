@@ -315,6 +315,66 @@ node factories/factory.mjs learn thumbnails harbor/votes.jsonl
 
 The votes are kept in `factories/strengths.json`. Delete that file to forget them.
 
+## 17. The plain things a game breaks on
+
+Seven small files, each with a check. Print an example, change it, check it. First how one plays, and in which words:
+
+```sh
+S=frameworks/schema-check/check.mjs
+node $S example controls > harbor/controls.json
+node frameworks/controls/controls.mjs check harbor/controls.json
+node frameworks/controls/controls.mjs help harbor/controls.json
+node $S example words > harbor/en.json
+node frameworks/words/words.mjs pretend harbor/en.json > harbor/pretend.json
+node frameworks/words/words.mjs check harbor/en.json harbor/pretend.json || echo "too long for the button: now we know"
+```
+
+Then a talk, a shop, and what must never be lost:
+
+```sh
+S=frameworks/schema-check/check.mjs
+node $S example talk > harbor/talk.json
+node frameworks/talk/talk.mjs check harbor/talk.json
+node $S example economy > harbor/economy.json
+node frameworks/economy/economy.mjs check harbor/economy.json
+node frameworks/saves/saves.mjs prove
+```
+
+And what is not yours, with thanks:
+
+```sh
+node frameworks/schema-check/check.mjs example credits > harbor/credits.json
+node frameworks/credits/credits.mjs check harbor/credits.json
+node frameworks/credits/credits.mjs page harbor/credits.json > harbor/THANKS.md
+```
+
+## 18. A film on paper, and two readers
+
+```sh
+node frameworks/schema-check/check.mjs example shots > harbor/shots.json
+node frameworks/shots/shots.mjs check harbor/shots.json
+node frameworks/shots/shots.mjs board harbor/shots.json harbor/board.svg
+node frameworks/shots/shots.mjs subtitles harbor/shots.json > harbor/film.srt
+```
+
+When it is made, give the questions to two reviewers who do not know each other, and join their answers. One reviewer alone is a 2, cannot tell:
+
+```sh
+node frameworks/grading/grading.mjs ask film-short > harbor/questions.txt
+node frameworks/schema-check/check.mjs example review > harbor/review.json
+node frameworks/grading/grading.mjs join text harbor/review.json || test $? = 2
+```
+
+## 19. Files that fit
+
+Every file in this handbook has a written shape in [schemas/](schemas/README.md). `guess` finds out which one it is:
+
+```sh
+node frameworks/schema-check/check.mjs harbor/world.json world
+node frameworks/schema-check/check.mjs guess harbor/talk.json
+node frameworks/schema-check/check.mjs all
+```
+
 ## When something does not work
 
 | What you see | What it means |

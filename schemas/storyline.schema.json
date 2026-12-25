@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/storyline.schema.json",
+ "title": "A storyline",
+ "description": "A story in seven beats, with seconds.",
+ "type": "object",
+ "required": ["id", "beats"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "integer", "description": "Its number."},
+  "choice": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "minLength": 1}, "description": "What the factory chose."},
+  "beats": {
+   "type": "array",
+   "minItems": 3,
+   "items": {
+    "type": "object",
+    "required": ["beat", "secs", "text"],
+    "properties": {
+     "beat": {"type": "string", "minLength": 1, "description": "What this beat is for."},
+     "secs": {"type": "number", "exclusiveMinimum": 0},
+     "text": {"type": "string", "minLength": 1}
+    },
+    "additionalProperties": false
+   },
+   "description": "The beats, in order."
+  }
+ },
+ "additionalProperties": false
+}

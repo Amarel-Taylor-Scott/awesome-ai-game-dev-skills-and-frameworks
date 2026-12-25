@@ -1,0 +1,81 @@
+{
+ "id": "film-long",
+ "version": 1,
+ "title": "A film over three minutes",
+ "gates": [
+  "flash",
+  "loud",
+  "moves"
+ ],
+ "criteria": [
+  {
+   "id": "opening",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Do the first two seconds make a stranger stay?",
+   "low": "Nothing happens, or one has to know us",
+   "middle": "One understands what it is, but nothing pulls",
+   "high": "A question, a danger or a joke that one wants to see answered"
+  },
+  {
+   "id": "people",
+   "weight": 18,
+   "sense": "see",
+   "ask": "Does one care about somebody in it?",
+   "low": "Nobody one knows",
+   "middle": "One knows who it is about",
+   "high": "One is afraid for them and glad with them"
+  },
+  {
+   "id": "story",
+   "weight": 18,
+   "sense": "see",
+   "ask": "Is something set up and paid back later?",
+   "low": "Scenes in a row",
+   "middle": "A line one can follow",
+   "high": "Things from the beginning matter at the end"
+  },
+  {
+   "id": "pace",
+   "weight": 14,
+   "sense": "see",
+   "ask": "Where would one stop watching? Name the minute",
+   "low": "In the first minute",
+   "middle": "In the middle",
+   "high": "One wants to see the end"
+  },
+  {
+   "id": "craft",
+   "weight": 10,
+   "sense": "see",
+   "ask": "Movement, light, cuts, places that stay the same",
+   "low": "Faults one sees at once",
+   "middle": "Clean",
+   "high": "One forgets that somebody made it"
+  },
+  {
+   "id": "sound",
+   "weight": 15,
+   "sense": "hear",
+   "ask": "Do voice, music and noises fit together and to the picture?",
+   "low": "Missing, wrong, or it hurts",
+   "middle": "Fits, but could belong to any film",
+   "high": "Every sound has a reason, and the voice is easy to follow"
+  },
+  {
+   "id": "true",
+   "weight": 12,
+   "sense": "see",
+   "ask": "Are facts right, and are guesses called guesses?",
+   "low": "Wrong or made up",
+   "middle": "Right, without a source",
+   "high": "Right, with a source one can open"
+  }
+ ],
+ "stops": [
+  "Shows a real private person",
+  "A fact that is wrong",
+  "Other people's music or pictures"
+ ],
+ "how": "Watch all of it. Write down each time you wanted to stop."
+}

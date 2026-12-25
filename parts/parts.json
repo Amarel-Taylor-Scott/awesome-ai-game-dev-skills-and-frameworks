@@ -2002,6 +2002,262 @@
   "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/title-shapes.md"
  },
  {
+  "id": "schemas",
+  "kind": "tool",
+  "title": "Written shapes for 21 kinds of game files",
+  "files": [
+   "frameworks/schema-check/check.mjs"
+  ],
+  "use": "node frameworks/schema-check/check.mjs FILE",
+  "text": "Says whether a data file has the shape its tool expects, in whole sentences: which field is missing, which word is a typing mistake, which entry is wrong. Worlds, conversations, prices, controls, shot lists, reviews, skills and more, as JSON Schema 2020-12, each with an example.",
+  "asked": [
+   "json schema for game data",
+   "validate a level or world file"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "json schema validator",
+   "data validation",
+   "config checker"
+  ],
+  "folder": "../schemas",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/schemas.md"
+ },
+ {
+  "id": "controls",
+  "kind": "tool",
+  "title": "Keys, fingers and gamepad from one file",
+  "files": [
+   "frameworks/controls/controls.mjs"
+  ],
+  "use": "import {Controls} from './frameworks/controls/controls.mjs'",
+  "text": "One file lists what a player can do. The keyboard, touch and a gamepad read it, players can change their keys, and the help page is made from it. A check finds two actions on one key, actions a finger cannot do, and keys that belong to the browser.",
+  "asked": [
+   "touch swipe and keyboard input for a browser game",
+   "let players remap keys"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ]
+  ],
+  "names": [
+   "input mapping",
+   "key bindings",
+   "touch gestures"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/controls.md"
+ },
+ {
+  "id": "saves",
+  "kind": "tool",
+  "title": "Saved games that survive",
+  "files": [
+   "frameworks/saves/saves.mjs"
+  ],
+  "use": "import {Saves} from './frameworks/saves/saves.mjs'",
+  "text": "Stores what a player has done in two places in turn, notices damage, brings old versions up to date step by step and never overwrites a newer one. It also makes a code that can be copied to another device. A dozen ways to break it are tried in its own test.",
+  "asked": [
+   "save game that does not get corrupted",
+   "migrate old save files to a new version"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ]
+  ],
+  "names": [
+   "save system",
+   "localstorage saves",
+   "savegame migration"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/saves.md"
+ },
+ {
+  "id": "talk",
+  "kind": "tool",
+  "title": "Conversations in which nobody gets stuck",
+  "files": [
+   "frameworks/talk/talk.mjs"
+  ],
+  "use": "node frameworks/talk/talk.mjs check talk.json",
+  "text": "Conversations with choices as one file. A program has every possible talk and names answers nobody can choose, circles without an ending and moments with nothing to say. It can be played in the terminal and drawn as a map.",
+  "asked": [
+   "branching dialogue in json",
+   "find dead ends in a dialogue tree"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ],
+   [
+    "quest-factory",
+    "works with"
+   ]
+  ],
+  "names": [
+   "dialogue tree",
+   "visual novel choices",
+   "npc conversation"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/talk.md"
+ },
+ {
+  "id": "economy",
+  "kind": "tool",
+  "title": "Prices and earnings, played before they are built",
+  "files": [
+   "frameworks/economy/economy.mjs"
+  ],
+  "use": "node frameworks/economy/economy.mjs check economy.json",
+  "text": "Four kinds of players go through a shop: one always busy, one saving, one spending at once, one calm. It says when each gets the first thing, how long the longest wait is, what nobody buys and when money becomes useless.",
+  "asked": [
+   "balance upgrade prices in a game",
+   "simulate a game economy"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ]
+  ],
+  "names": [
+   "idle game balancing",
+   "shop prices",
+   "progression curve"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/economy.md"
+ },
+ {
+  "id": "words",
+  "kind": "tool",
+  "title": "Words of a game in many languages",
+  "files": [
+   "frameworks/words/words.mjs"
+  ],
+  "use": "node frameworks/words/words.mjs check en.json de.json",
+  "text": "Finds missing sentences, lost names in brackets, missing plural forms and texts too long for their button. It also makes a pretend language with longer words, to see what will be cut off before anything is translated.",
+  "asked": [
+   "localization check for a browser game",
+   "pseudo localization generator"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ]
+  ],
+  "names": [
+   "i18n",
+   "translation checker",
+   "plural forms"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/words.md"
+ },
+ {
+  "id": "credits",
+  "kind": "tool",
+  "title": "Whose is this, and may I use it",
+  "files": [
+   "frameworks/credits/credits.mjs"
+  ],
+  "use": "node frameworks/credits/credits.mjs check credits.json FOLDER",
+  "text": "A list of every picture, sound, font and model by others with its terms. It finds files that stand nowhere, things that must not be sold or changed, and makers who are not named, and it writes the page with thanks. No legal advice.",
+  "asked": [
+   "check asset licenses before selling a game",
+   "generate a credits page for assets"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ],
+   [
+    "clean-copy",
+    "works with"
+   ]
+  ],
+  "names": [
+   "asset license checker",
+   "attribution page",
+   "creative commons credits"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/credits.md"
+ },
+ {
+  "id": "shots",
+  "kind": "tool",
+  "title": "A film on paper, with a clock",
+  "files": [
+   "frameworks/shots/shots.mjs"
+  ],
+  "use": "node frameworks/shots/shots.mjs check shots.json",
+  "text": "A shot list that knows whether there is time to say and to read everything, and whether what is shown early matters later. It becomes a storyboard, subtitles and a plan for filming a game that plays itself.",
+  "asked": [
+   "make a storyboard from a shot list",
+   "check narration timing before animating"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ],
+   [
+    "walkthrough",
+    "works with"
+   ]
+  ],
+  "names": [
+   "storyboard generator",
+   "shot list",
+   "animatic"
+  ],
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/shots.md"
+ },
+ {
+  "id": "grading",
+  "kind": "tool",
+  "title": "Reviews that become repairs",
+  "files": [
+   "frameworks/grading/grading.mjs"
+  ],
+  "use": "node frameworks/grading/grading.mjs join film-short a.json b.json",
+  "text": "Questions for films, games, pages, pictures, sounds, texts and code, with what a bad, a middling and a good answer look like. Reviews without a place and a reason do not count, two families of reviewers are needed, and old against new is asked with the sides changed.",
+  "asked": [
+   "llm as judge rubric for videos",
+   "compare two versions without position bias"
+  ],
+  "licence": "MIT",
+  "links": [
+   [
+    "schemas",
+    "works with"
+   ],
+   [
+    "kit",
+    "works with"
+   ]
+  ],
+  "names": [
+   "review rubric",
+   "ai grader",
+   "a b comparison"
+  ],
+  "folder": "../frameworks/grading",
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/grading.md"
+ },
+ {
   "id": "kit-alike",
   "kind": "tool",
   "title": "Are two pictures the same?",

@@ -1,0 +1,22 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/save.schema.json",
+ "title": "A saved game",
+ "description": "What the save framework writes: a version, a counter, a fingerprint and your data.",
+ "type": "object",
+ "required": ["v", "n", "sum", "data"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "v": {"type": "integer", "minimum": 1, "description": "Version of the shape of your data."},
+  "n": {"type": "integer", "minimum": 1, "description": "Goes up with every save. The highest whole one wins."},
+  "at": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\dT", "examples": ["2026-12-25T08:00:00.000Z"], "description": "When."},
+  "sum": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{8}$",
+   "examples": ["0a1b2c3d"],
+   "description": "Fingerprint of the data, to notice damage. No protection against cheating."
+  },
+  "data": {"type": ["object", "array"], "description": "Your game."}
+ },
+ "additionalProperties": false
+}

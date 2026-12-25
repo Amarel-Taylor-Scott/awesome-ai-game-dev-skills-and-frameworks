@@ -1,0 +1,60 @@
+{
+ "id": "text",
+ "version": 1,
+ "title": "A post, a page of text, a story, a script",
+ "gates": [
+  "plain"
+ ],
+ "criteria": [
+  {
+   "id": "first",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Does the first sentence make one read the second?",
+   "low": "No",
+   "middle": "One reads on out of kindness",
+   "high": "One has to"
+  },
+  {
+   "id": "true",
+   "weight": 25,
+   "sense": "see",
+   "ask": "Is everything true, and can it be checked?",
+   "low": "Something is wrong",
+   "middle": "True, but without proof",
+   "high": "True, and one sees why"
+  },
+  {
+   "id": "plain",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Plain words, no empty ones, right for its reader",
+   "low": "Big words, a wall",
+   "middle": "Clear",
+   "high": "One hears a person"
+  },
+  {
+   "id": "order",
+   "weight": 15,
+   "sense": "see",
+   "ask": "Is the most important thing first?",
+   "low": "Last or missing",
+   "middle": "In the middle",
+   "high": "First"
+  },
+  {
+   "id": "need",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Does its reader get what they came for?",
+   "low": "No",
+   "middle": "Partly",
+   "high": "Yes, and knows what to do now"
+  }
+ ],
+ "stops": [
+  "Promises something that is not there",
+  "Private things of somebody"
+ ],
+ "how": "Read it aloud once."
+}

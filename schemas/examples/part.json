@@ -1,0 +1,14 @@
+{
+ "id": "texture-paper",
+ "kind": "texture",
+ "title": "Paper, a texture that repeats without a seam",
+ "files": ["parts/textures/textures.mjs"],
+ "use": "import {tile,png} from './textures/textures.mjs'; const t=tile('paper',{size:256,seed:1})",
+ "text": "Paper as a square picture that repeats in every direction with no visible seam. It is worked out by a short program, so there is no picture file to load. Any size, any seed, any three colors, and a matching normal map. Made for pages, maps and paper cut worlds.",
+ "asked": ["seamless paper texture free", "generate a paper texture in javascript"],
+ "licence": "MIT",
+ "links": [["texture-normal-map", "works with"]],
+ "names": ["paper texture", "tileable paper", "procedural texture"],
+ "attributes": {"runs_offline": true, "seamless": true, "surface": "paper"},
+ "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/texture-paper.md"
+}

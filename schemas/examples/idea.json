@@ -1,0 +1,11 @@
+{
+ "id": 1,
+ "name": "Gems for the soup",
+ "happens": "Take the gems off the ice before it cracks through. the raccoon wants one more thing for his soup, and three kits copy every move you make.",
+ "who": "raccoon",
+ "where": "an icy ridge",
+ "play": "thinice",
+ "verb": "take gems off cracking ice",
+ "twist": "three kits copy whatever you do",
+ "after": "a tree stands where nothing grew"
+}

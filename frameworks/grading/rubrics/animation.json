@@ -1,0 +1,59 @@
+{
+ "id": "animation",
+ "version": 1,
+ "title": "A movement or a loop",
+ "gates": [
+  "moves"
+ ],
+ "criteria": [
+  {
+   "id": "weight",
+   "weight": 28,
+   "sense": "see",
+   "ask": "Does the body have weight? Look at the feet",
+   "low": "It slides or floats",
+   "middle": "Feet hold, body is stiff",
+   "high": "Weight goes from foot to foot, everything follows a little later"
+  },
+  {
+   "id": "read",
+   "weight": 22,
+   "sense": "see",
+   "ask": "Does one know at once what it does and why?",
+   "low": "No",
+   "middle": "What, but not why",
+   "high": "What, why, and how it feels"
+  },
+  {
+   "id": "faults",
+   "weight": 22,
+   "sense": "see",
+   "ask": "Limbs through the body, through the ground, jumps",
+   "low": "Seen at once",
+   "middle": "Seen when one looks for it",
+   "high": "None in a slow look"
+  },
+  {
+   "id": "charm",
+   "weight": 16,
+   "sense": "see",
+   "ask": "Would one watch it twice?",
+   "low": "No",
+   "middle": "Once with pleasure",
+   "high": "Again, for a small thing"
+  },
+  {
+   "id": "loop",
+   "weight": 12,
+   "sense": "see",
+   "ask": "If it repeats: does one see where?",
+   "low": "A jump",
+   "middle": "A small stop",
+   "high": "No"
+  }
+ ],
+ "stops": [
+  "A joint that bends the wrong way"
+ ],
+ "how": "Look at it at a quarter of the speed as well. A sheet with one picture after the other helps."
+}

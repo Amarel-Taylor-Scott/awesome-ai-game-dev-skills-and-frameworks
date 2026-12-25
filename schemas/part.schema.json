@@ -1,0 +1,30 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/part.schema.json",
+ "title": "A part",
+ "description": "One thing one can take out of the container and use alone.",
+ "type": "object",
+ "required": ["id", "kind", "title", "files", "use", "text", "asked", "licence"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"], "description": "Its name in one word."},
+  "kind": {"enum": ["texture", "module", "rig", "idea", "storyline", "tool"], "description": "What sort of thing."},
+  "title": {"type": "string", "minLength": 1, "description": "What it is."},
+  "files": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "The files, seen from the top of the collection."},
+  "folder": {"type": "string", "minLength": 1, "description": "The folder, if it is more than one file."},
+  "use": {"type": "string", "minLength": 1, "description": "The line one copies to use it."},
+  "text": {"type": "string", "minLength": 1, "description": "What it does and what it does not."},
+  "asked": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "How people ask for it."},
+  "needs": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "What has to be installed."},
+  "licence": {"type": "string", "minLength": 1, "description": "Under which terms."},
+  "links": {
+   "type": "array",
+   "items": {"type": "array", "minItems": 2, "items": {"type": "string", "minLength": 1}, "maxItems": 2},
+   "description": "Other parts it belongs to, and how."
+  },
+  "names": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Other names for it."},
+  "attributes": {"type": "object", "description": "Facts to filter by."},
+  "page": {"type": "string", "pattern": "^https://", "description": "Its page."}
+ },
+ "additionalProperties": false
+}

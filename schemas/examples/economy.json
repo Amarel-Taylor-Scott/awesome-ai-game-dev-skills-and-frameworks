@@ -1,0 +1,17 @@
+{
+ "title": "The harbor shop",
+ "minutes": 30,
+ "have": {"coins": 0},
+ "earn": [
+  {"id": "fish", "say": "Sell a crate of fish", "every": 20, "gives": {"coins": 5}},
+  {"id": "letters", "say": "Row letters across", "every": 45, "gives": {"coins": 22}, "needs": ["boat"]}
+ ],
+ "buy": [
+  {"id": "crate", "say": "A bigger crate", "cost": {"coins": 20}, "more": {"fish": 1.5}, "times": 3, "grows": 1.7},
+  {"id": "boat", "say": "A small boat", "cost": {"coins": 90}},
+  {"id": "oars", "say": "Better oars", "cost": {"coins": 140}, "more": {"letters": 1.5}, "needs": ["boat"]},
+  {"id": "lamp", "say": "A lamp for the pier", "cost": {"coins": 260}, "needs": ["boat"]},
+  {"id": "bench", "say": "A bench for everybody", "cost": {"coins": 420}, "needs": ["lamp"]}
+ ],
+ "limits": {"first": 7, "wait": 15, "left": 3}
+}

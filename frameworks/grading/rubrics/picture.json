@@ -1,0 +1,70 @@
+{
+ "id": "picture",
+ "version": 1,
+ "title": "A photo or a drawing",
+ "gates": [
+  "sees"
+ ],
+ "criteria": [
+  {
+   "id": "first",
+   "weight": 25,
+   "sense": "see",
+   "ask": "What does one see first, and is that the right thing?",
+   "low": "Nothing, or the wrong thing",
+   "middle": "The right thing, next to others",
+   "high": "The right thing, at once, also as small as a stamp"
+  },
+  {
+   "id": "light",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Light and color",
+   "low": "Flat, dirty or too much",
+   "middle": "Pleasant",
+   "high": "It has a mood one can name"
+  },
+  {
+   "id": "order",
+   "weight": 15,
+   "sense": "see",
+   "ask": "Is everything where it belongs?",
+   "low": "Crowded or empty by accident",
+   "middle": "In order",
+   "high": "One could not move a thing"
+  },
+  {
+   "id": "faults",
+   "weight": 20,
+   "sense": "see",
+   "ask": "Hands, eyes, letters, edges, things that melt together",
+   "low": "Seen at once",
+   "middle": "Seen when one looks",
+   "high": "None"
+  },
+  {
+   "id": "own",
+   "weight": 10,
+   "sense": "see",
+   "ask": "Is it our own?",
+   "low": "Could be anybody's",
+   "middle": "Known form, own idea",
+   "high": "One knows whose it is"
+  },
+  {
+   "id": "use",
+   "weight": 10,
+   "sense": "see",
+   "ask": "Does it fit its place: cover, shop, post, shirt?",
+   "low": "Too small, cut off or unreadable there",
+   "middle": "It works",
+   "high": "It is made for exactly that"
+  }
+ ],
+ "stops": [
+  "A real person changed or shown without their yes",
+  "Sexual, or somebody who may be under 18 made to look so",
+  "Other people's characters or marks"
+ ],
+ "how": "Look at it large, and then as small as a stamp."
+}

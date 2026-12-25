@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/factory.schema.json",
+ "title": "A factory of your own",
+ "description": "A generator without code: slots, options, sentences and rules.",
+ "type": "object",
+ "required": ["id", "parts", "lines"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "id": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"], "description": "Its name in one word."},
+  "about": {"type": "string", "minLength": 1, "description": "What it makes."},
+  "parts": {
+   "type": "object",
+   "minProperties": 1,
+   "propertyNames": {"pattern": "^\\w+$"},
+   "additionalProperties": {
+    "type": "object",
+    "minProperties": 2,
+    "additionalProperties": {
+     "type": "object",
+     "required": ["say"],
+     "properties": {
+      "say": {"type": "string", "minLength": 1, "description": "The words that go into the sentence."},
+      "tags": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Words other options can ask for."},
+      "needs": {
+       "type": "array",
+       "items": {"anyOf": [{"type": "string", "minLength": 1}, {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}]},
+       "description": "What must have been chosen above. A list inside means: one of these."
+      },
+      "not": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "What spoils it."}
+     },
+     "additionalProperties": false
+    }
+   },
+   "description": "Slots, and in each at least two options."
+  },
+  "title": {"type": "string", "minLength": 1, "description": "The title, with {slots}."},
+  "lines": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "The sentences, with {slots}."},
+  "rules": {
+   "type": "object",
+   "required": [],
+   "properties": {
+    "most_words": {"type": "integer", "minimum": 1},
+    "words_a_line": {"type": "integer", "minimum": 1},
+    "never": {"type": "array", "items": {"type": "string", "minLength": 1}}
+   },
+   "additionalProperties": false,
+   "description": "What must not pass."
+  }
+ },
+ "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+{
+ "language": "en",
+ "name": "English",
+ "most": {"start": 12},
+ "words": {
+  "start": "Set sail",
+  "hello": "Good morning, {name}.",
+  "fish": {"one": "{n} fish", "other": "{n} fish in the crate"},
+  "late": "The boat is late."
+ }
+}

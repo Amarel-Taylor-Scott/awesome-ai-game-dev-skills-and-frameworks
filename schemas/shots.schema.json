@@ -1,0 +1,50 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/main/schemas/shots.schema.json",
+ "title": "A shot list",
+ "description": "A film before it is made: what one sees, hears and why.",
+ "type": "object",
+ "required": ["title", "shots"],
+ "properties": {
+  "$schema": {"type": "string", "description": "Where this schema lies, for editors that help while typing."},
+  "title": {"type": "string", "minLength": 1, "description": "Its title."},
+  "size": {"type": "array", "minItems": 2, "items": {"type": "integer", "minimum": 16}, "description": "Width and height.", "maxItems": 2},
+  "seconds": {"type": "array", "minItems": 2, "items": {"type": "number", "exclusiveMinimum": 0}, "description": "Shortest and longest length.", "maxItems": 2},
+  "player": {"type": "string", "minLength": 1, "description": "For a film of a game: the file with the player."},
+  "ready": {"type": "string", "minLength": 1, "description": "For a film of a game: JavaScript that is true once it has loaded."},
+  "shots": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": ["name", "secs", "see", "camera", "why"],
+    "properties": {
+     "name": {"type": "string", "minLength": 1, "description": "A name."},
+     "secs": {"type": "number", "exclusiveMinimum": 0, "description": "How long."},
+     "see": {"type": "string", "minLength": 1, "description": "What one sees."},
+     "camera": {"enum": ["wide", "middle", "close", "above", "behind", "beside", "still", "page"], "description": "From where."},
+     "moves": {"type": "string", "minLength": 1, "description": "What the camera does."},
+     "say": {"type": "string", "minLength": 1, "description": "What is spoken."},
+     "read": {"type": "string", "minLength": 1, "description": "What is written on the picture."},
+     "hear": {"type": "string", "minLength": 1, "description": "Sound."},
+     "why": {"type": "string", "minLength": 1, "description": "What would be missing without it."},
+     "plants": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"]},
+      "description": "What is shown here and matters later."
+     },
+     "pays": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$", "examples": ["first-door"]},
+      "description": "What was planted and matters now."
+     },
+     "skip": {"type": "number", "minimum": 0, "description": "For a film of a game: seconds played before."},
+     "until": {"type": "string", "minLength": 1, "description": "For a film of a game: stop once this is true."}
+    },
+    "additionalProperties": false
+   },
+   "description": "The shots, in order."
+  }
+ },
+ "additionalProperties": false
+}

@@ -1,0 +1,23 @@
+{
+ "project": "The harbor",
+ "sold": true,
+ "ours": ["pictures/ours", "sounds"],
+ "things": [
+  {
+   "file": "models/boats",
+   "name": "Watercraft Kit",
+   "by": "Kenney",
+   "from": "https://kenney.nl/assets/watercraft-kit",
+   "licence": "CC0-1.0",
+   "on": "2026-12-25"
+  },
+  {
+   "file": "code/three.module.js",
+   "name": "three.js",
+   "by": "the three.js authors",
+   "from": "https://github.com/mrdoob/three.js",
+   "licence": "MIT",
+   "on": "2026-12-25"
+  }
+ ]
+}
