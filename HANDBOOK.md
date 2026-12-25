@@ -2,7 +2,7 @@
 
 Every command on this page is run by a program each time something in this repository changes ([test/handbook.test.mjs](test/handbook.test.mjs)). It runs them in this order, in a fresh copy. If one of them stops working, the check turns red.
 
-You need [Node](https://nodejs.org) 20 or newer. Chapter 8 also needs `ffmpeg`, Python 3 and Playwright. Nothing else, and no account anywhere.
+You need [Node](https://nodejs.org) 20 or newer. Chapter 11 also needs `ffmpeg`, Python 3 and Playwright. Nothing else, and no account anywhere.
 
 It takes about ten minutes. The example is a harbor at night with a heron who brings the last boat home. Copy it as it is. Change it when it works.
 
@@ -156,7 +156,50 @@ node factories/factory.mjs parts borders
 
 Each one is an SVG for any size. The pattern closes at every corner.
 
-## 8. The film
+## 8. Colors, animals, quests and formats
+
+```sh
+node factories/factory.mjs make palettes --n 6 --out harbor/palettes
+node factories/factory.mjs make creatures --n 6 --out harbor/creatures
+node factories/factory.mjs make quests --n 6 --world harbor/world.json --out harbor/quests
+node factories/factory.mjs make formats --n 6 --world harbor/world.json --out harbor/formats
+cat harbor/quests/quests-1.md
+```
+
+Open the `index.html` in each folder, except for the quests, which are texts. `made.json` beside them holds the same things as data: colors, bodies for the walking rig, steps for a game, time lines for a film.
+
+Every quest was played in every possible order before you see it. Every color set stays apart for the three kinds of color blindness.
+
+## 9. A factory of your own
+
+One text file, no code:
+
+```sh
+node factories/factory.mjs new harbor/noises.json
+node factories/factory.mjs doctor harbor/noises.json
+node factories/factory.mjs make harbor/noises.json --n 6 --out harbor/noises
+cat harbor/noises/night-noises-1.md
+```
+
+Change the file, then ask the doctor again. It names options that can never be chosen and slots nobody uses.
+
+## 10. Look for something new
+
+```sh
+node parts/parts.mjs find "make a tail swing"
+node parts/parts.mjs take rig-tail harbor/tail
+```
+
+That searches this collection. To search the world outside, fifteen open places at once:
+
+<!-- needs: network -->
+```sh
+node frameworks/scout/scout.mjs find "canvas animation" --only npm --n 3
+```
+
+Without `--only` it asks all of them. Add `--free` to see only what a license allows you to use.
+
+## 11. The film
 
 One file that plays in any browser:
 
@@ -186,7 +229,7 @@ node kit/kit.mjs moves harbor/look.mp4
 
 The kit says whether something is broken: flashes that can hurt people, sound that is missing or too loud, a picture that stands still. It does not say whether the film is good. For that you need people who are allowed to be strict.
 
-## 9. Does a model understand a noisy group?
+## 12. Does a model understand a noisy group?
 
 First read one lobby yourself, then see how far one gets without understanding anything:
 
@@ -207,7 +250,7 @@ chmod +x harbor/stubborn.sh
 node frameworks/loud-lobby/run.mjs --level 1 --n 5 --name "the stubborn one" --ask "$PWD/harbor/stubborn.sh"
 ```
 
-## 10. Before anybody else sees it
+## 13. Before anybody else sees it
 
 ```sh
 node kit/kit.mjs links harbor/stories
@@ -230,7 +273,7 @@ To give away only a part of a private folder, name the files and folders you wan
 python3 frameworks/clean-copy/clean_copy.py harbor harbor-public world.json letter.txt stories covers
 ```
 
-## 11. Make it better
+## 14. Make it better
 
 1. Show it to two strict readers who do not know each other's answer. Ask for the place, the reason and the repair, not for a number.
 2. Repair the heaviest three. Not all twenty.

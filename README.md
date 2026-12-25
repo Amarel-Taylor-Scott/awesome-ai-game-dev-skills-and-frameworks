@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 37 short skills, nine small frameworks, five factories, [76 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 41 short skills, eleven small frameworks, nine factories, [85 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -22,7 +22,7 @@ Everything here was cut out of a real family of games you can play now: **[games
 
 ![Eight animals on a dozen kinds of ground, in fifteen drawing styles](media/parts.jpg)
 
-**[76 parts](parts/README.md)**: textures without seams, seventeen looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
+**[85 parts](parts/README.md)**: textures without seams, seventeen looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
 
     node parts/parts.mjs find "stop feet sliding"
     docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts
@@ -102,6 +102,10 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [cover-factory](skills/cover-factory/SKILL.md) | Make thumbnails and covers one can read as small as a stamp |
 | [openings-and-endings](skills/openings-and-endings/SKILL.md) | Plan and preview the first two seconds and the last three of a film |
 | [storyline-factory](skills/storyline-factory/SKILL.md) | Build stories in seven beats: planted early, paid back late |
+| [build-your-own-factory](skills/build-your-own-factory/SKILL.md) | Make a generator out of one text file, with rules and checks and no code |
+| [quests-without-dead-ends](skills/quests-without-dead-ends/SKILL.md) | Design quests in which nobody can get stuck, proved by playing every order |
+| [find-new-formats](skills/find-new-formats/SKILL.md) | Find and test new kinds of films with data instead of advice |
+| [search-for-new-things](skills/search-for-new-things/SKILL.md) | Search fifteen open places at once for tools, sounds, pictures and papers, with their licenses |
 | [consistency-check](skills/consistency-check/SKILL.md) | Hold texts and whole series against one page of truth |
 | [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
 | [test-with-a-lobby](skills/test-with-a-lobby/SKILL.md) | Test whether a model can follow a noisy group talk in which plans change |
@@ -244,7 +248,31 @@ A factory is a list of parts, the rules of what fits together, and checks that s
 | thumbnails | 3,968 | letters one cannot read as small as a stamp |
 | openings | 7,677 | a question at the end without a way to answer |
 | storylines | 910 | something planted that never matters |
+| formats | 17,948 | reading aloud against a clock |
+| quests | 31,500 | an order in which one gets stuck |
+| palettes | 8,640 | two colors that are one for color-blind people |
+| creatures | 2.1 million | legs too short for the body |
+| your own, from a text file | | an option that can never be chosen |
 | consistency | | it makes nothing, it finds contradictions |
+
+![Twelve animals nobody has seen before, made by the animal factory](media/creatures.jpg)
+
+## Search for new things, and for new formats
+
+    node frameworks/scout/scout.mjs find "stop motion rig" --free
+    node frameworks/formats/shapes.mjs films.json
+
+The [scout](frameworks/scout/scout.mjs) asks fifteen open places at once: code, packages, papers, data, pictures, sounds, films, answers. No key, nothing to install. It names the places that did not answer, because silence is not "nothing there".
+
+The [title finder](frameworks/formats/shapes.mjs) compares each film with the usual one of its own channel and tests what it finds on channels it has not looked at. On 7,401 films of 34 channels that tell true stories, 27 shapes were tried. This is what held:
+
+| Shape | Views against the usual film | Likely range |
+|---|--:|---|
+| "what happened" or "what if" | 1.3 times | 1.2 to 1.8 |
+| the most of something | 1.2 times | 1.1 to 1.7 |
+| 1 to 4 minutes long | 0.4 times | 0.1 to 1.0 |
+
+Questions, numbers, capitals, mysteries and warnings did not hold. It shows what goes together, not what causes it, and with 27 tries one can pass by luck.
 
 ## Loud Lobby: can a model follow a noisy group?
 

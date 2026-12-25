@@ -94,6 +94,7 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 | Part | What it is |
 |---|---|
 | [120 ideas for small games](pages/ideas-120.md) | One hundred and twenty ideas for small games, each with who, where, what one does, what is odd about it and what is different afterwards. |
+| [60 formats for films that come back every week](pages/formats-60.md) | Sixty kinds of films that can become a series. |
 
 ### Storylines
 
@@ -101,6 +102,7 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 |---|---|
 | [24 short stories in seven beats](pages/storylines-24.md) | Twenty four stories for films of about a minute, each with seconds for every beat. |
 | [Storyline factory](pages/storyline-factory.md) | Makes stories of seven beats for films of 45 seconds to 10 minutes. |
+| [40 quests in which nobody gets stuck](pages/quests-40.md) | Forty small quests with places, things, doors and helpers, as data a game can read. |
 
 ### Tools
 
@@ -115,6 +117,13 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 | [Record a page as a film](pages/record-film.md) | Records an animated page picture by picture into an MP4 with even speed on any computer, adds the sound and brings it to a set loudness. |
 | [Take the flashes out of a film](pages/calm-flashes.md) | Finds places in a film that flash more than three times a second, which can harm people, and softens exactly those places. |
 | [A clean copy for the public](pages/clean-copy.md) | Copies the named files of a private project into a public folder and stops when it finds a key, a mail address or a home folder in them. |
+| [Format factory](pages/format-factory.md) | Puts together new kinds of films: what an episode is about, why one stays, from where one looks, who speaks, what viewers answer and what binds the episodes. |
+| [Quest factory](pages/quest-factory.md) | Makes quests with two locks, a helper and a turn, and walks through every order in which a player could do them. |
+| [Color factory](pages/palette-factory.md) | Makes sets of six colors for a whole world: paper, ink, light, two accents and ground. |
+| [Animal factory](pages/creature-factory.md) | Draws animals nobody has seen before, each with a name and a habit. |
+| [A factory of your own, without code](pages/own-factory.md) | Write one text file with slots, options and sentences, and it becomes a factory with rules, checks and no copies. |
+| [Search many open places at once](pages/scout.md) | One question goes to fifteen places at once: code, packages, papers, data, pictures, sounds, films, answers and talk. |
+| [Which kinds of titles really do better](pages/title-shapes.md) | Takes lists of films with titles, lengths and views, compares each film with the usual one of its own channel, finds what goes together with more views, and tests it on channels it has not looked at. |
 | [Are two pictures the same?](pages/kit-alike.md) | A small black box that says how different two pictures are, so a change that nobody wanted is seen. |
 | [Does the world go on?](pages/kit-endless.md) | A small black box that looks for holes in worlds that are made from a seed. |
 | [Does the film flash?](pages/kit-flash.md) | A small black box that says whether a film flashes more often than three times a second. |

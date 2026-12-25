@@ -21,7 +21,8 @@ export function run(F,order={},n=12,{fixed={},most=.67,tries=400}={}){const out=
     const thing=F.make(c,{...order,r,seed}),faults=F.check(thing,c,order);if(faults.length){for(const x of faults)refused[x.replace(/[\d.]+/g,'#')]=(refused[x.replace(/[\d.]+/g,'#')]??0)+1;continue}seen.push(f);out.push({id:`${F.id}-${out.length+1}`,seed,choice:c,thing})}
   return{made:out,tried:k,refused}}
 // every way through the slots that fits together, counted exactly
-export function count(F){const slots=Object.keys(F.parts);let n=0;const go=(i,c)=>{if(i===slots.length){n++;return}for(const o of Object.keys(F.parts[slots[i]]))if(fits(F.parts,c,slots[i],o))go(i+1,{...c,[slots[i]]:o})};go(0,{});return n}
+// Two half finished choices that allow and forbid the same things have the same number of endings, so that number is worked out once
+export function count(F){const P=F.parts,slots=Object.keys(P),asked=new Set(slots.flatMap(s=>Object.values(P[s]).flatMap(o=>[...(o.not??[]),...(o.needs??[]).flat()]))),M=new Map();const go=(i,c)=>{if(i===slots.length)return 1;const T=new Set(),N=new Set();for(const[s,o]of Object.entries(c)){for(const x of[o,...(P[s][o].tags??[])])if(asked.has(x))T.add(x);for(const x of P[s][o].not??[])N.add(x)}const k=i+'|'+[...T].sort()+'|'+[...N].sort();if(M.has(k))return M.get(k);let n=0;for(const o of Object.keys(P[slots[i]]))if(fits(P,c,slots[i],o))n+=go(i+1,{...c,[slots[i]]:o});M.set(k,n);return n};return go(0,{})}
 // votes: [{choice, good: true or false}]. Every pair inside a good thing gets a little stronger
 export function learn(F,votes){const M=S[F.id]??={};for(const v of votes){const C=Object.values(v.choice);for(let i=0;i<C.length;i++)for(let j=i+1;j<C.length;j++){const x=M[pair(C[i],C[j])]??=[0,0];x[1]++;x[0]+=v.good?1:0}}writeFileSync(FILE,JSON.stringify(S,null,1)+'\n');return Object.keys(M).length}
 // ---- colors, used by several factories
