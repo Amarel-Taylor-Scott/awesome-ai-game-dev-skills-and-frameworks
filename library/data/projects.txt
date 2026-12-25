@@ -1,0 +1,216 @@
+# purpose | owner/name | what it is good for, in our words | tried: yes = we built something with it, no = on the list only
+# ---------------------------------------------------------------- three.js itself and what sits on it
+three.js: the core | mrdoob/three.js | the 3D library under all our games and films | yes
+three.js: the core | pmndrs/react-three-fiber | three.js written as React parts | no
+three.js: the core | pmndrs/drei | ready helpers for React scenes: cameras, controls, text, loaders | no
+three.js: the core | pmndrs/drei-vanilla | the same kind of helpers without React | no
+three.js: the core | Tresjs/tres | three.js written as Vue parts | no
+three.js: the core | pmndrs/three-stdlib | the example files of three.js as a package of their own | no
+three.js: the core | three-types/three-ts-types | types for TypeScript | no
+three.js: the core | agargaro/three.ez | events, drag and drop, less typing | no
+three.js: the core | aframevr/aframe | three.js scenes written as HTML tags | yes
+three.js: the core | markaren/threepp | the same way of thinking in C++ | no
+three.js: speed | gkjohnson/three-mesh-bvh | finds what a ray or a body touches, very fast | no
+three.js: speed | utsuboco/r3f-perf | shows what a scene costs while it runs | no
+three.js: speed | zeux/meshoptimizer | makes meshes smaller and quicker to draw | no
+three.js: speed | google/draco | packs 3D shapes very small | no
+three.js: speed | StrandedKitty/three-csm | sharp sun shadows over large land | no
+three.js: light and picture | pmndrs/postprocessing | glow, depth of field, color, in one pass | no
+three.js: light and picture | gkjohnson/three-gpu-pathtracer | true light for stills and films | yes
+three.js: light and picture | erichlof/THREE.js-PathTracing-Renderer | true light, live, for small scenes | no
+three.js: light and picture | 0beqz/realism-effects | bounced light and motion blur | no
+three.js: light and picture | OmarShehata/webgl-outlines | clean outlines around 3D things | no
+three.js: light and picture | KodyJKing/hello-threejs | 3D that looks like pixel art, with clean edges | no
+three.js: light and picture | niccolofanton/dithering-shader | ordered dots as a last pass | no
+three.js: shaders | FarazzShaikh/THREE-CustomShaderMaterial | add your own shader to a standard material | no
+three.js: shaders | boytchev/tsl-textures | surfaces worked out by code in the newer shader language of three.js | no
+three.js: shaders | gokayfem/glsl-studies | a thousand small shader studies to learn from | no
+three.js: shaders | lettier/3d-game-shaders-for-beginners | the classic effects explained step by step | no
+three.js: shaders | patriciogonzalezvivo/thebookofshaders | the book most people learn shaders from | no
+three.js: shaders | paper-design/shaders | moving backgrounds without any other library | no
+three.js: shaders | patriciogonzalezvivo/glslViewer | runs a shader from the command line | no
+three.js: particles | Alchemist0823/three.quarks | particle effects with an editor | no
+three.js: particles | creativelifeform/three-nebula | particle system, set up as data | no
+three.js: particles | dgreenheck/threejs-particle-fluids | fluid made of particles | no
+three.js: control | yomotsu/camera-controls | a camera that moves softly between views | no
+three.js: control | hh-hang/three-player-controller | walking and jumping in first and third person | no
+three.js: control | sirioberati/ai-filmmaking-camera-control-seedance-2-5 | block a camera move in three.js before a film | no
+three.js: text and menus | pmndrs/uikit | menus inside a 3D scene | no
+three.js: text and menus | felixmariotto/three-mesh-ui | menus for headsets | no
+three.js: text and menus | vasturiano/three-spritetext | names that float above things | no
+three.js: scanned places | sparkjsdev/spark | shows photographed places made of soft points | no
+three.js: scanned places | mkkellogg/GaussianSplats3D | the same, older and simple | no
+three.js: scanned places | NASA-AMMOS/3DTilesRendererJS | shows whole cities and planets in pieces | no
+three.js: scanned places | takram-design-engineering/three-geospatial | real sky and clouds over a real Earth | yes
+# ---------------------------------------------------------------- worlds, plants, weather
+worlds and weather | dgreenheck/ez-tree | grows trees from settings | no
+worlds and weather | IceCreamYou/THREE.Terrain | makes hills, with many ways to shape them | no
+worlds and weather | ZyFou/ProceduralTerrains | land as a tile, an endless world or a planet | no
+worlds and weather | dgreenheck/threejs-procedural-planets | planets from numbers | no
+worlds and weather | majidmanzarpour/threejs-procedural-dungeon | the same dungeon for the same seed | no
+worlds and weather | brunosimon/infinite-world | an endless land with grass, day and night | no
+worlds and weather | IanCadle/Ultra-Water | an ocean with breakers and foam | no
+worlds and weather | owenyuwono/poseidon | an ocean on the newer WebGPU | no
+worlds and weather | jeantimex/threejs-water | a small pool with true reflections | no
+worlds and weather | Token-Gremlin/natural-disasters | storms and waves, all by code | no
+worlds and weather | StarKnightt/jungle-trail | a jungle without a single picture file | no
+worlds and weather | StarKnightt/golden-line | an endless train ride into the evening | no
+worlds and weather | sloemo01/diorama | a code kit for detailed little worlds | no
+worlds and weather | Kenton-GMI/sakura-crossing | a whole neighborhood on a tiny planet | no
+worlds and weather | SahilK-027/Elemental-Serenity | one small scene that changes with the seasons | no
+worlds and weather | LanLou123/Webgl-Erosion | rain that carves the land while you watch | no
+worlds and weather | Auburn/FastNoiseLite | the noise behind hills and clouds, in many languages | no
+worlds and weather | nylki/lindenmayer | plants from short rules | no
+worlds and weather | mxgmn/WaveFunctionCollapse | endless villages from one small example | no
+worlds and weather | princeton-vl/infinigen | whole landscapes by rules, for stills | no
+worlds and weather | HungryProton/scatter | rules for spreading trees so that it looks natural | no
+worlds and weather | Zylann/godot_voxel | ground that can be dug | no
+worlds and weather | nvkelso/natural-earth-vector | the true map of the world, public domain | yes
+# ---------------------------------------------------------------- animals and rigging
+animals and rigging | maxliebscher/animaJS | hundreds of animals with real footfalls, for three.js | yes
+animals and rigging | majidmanzarpour/threejs-procedural-animals | 24 kinds of furry animals from code. Films only: about 4.5 million triangles each | yes
+animals and rigging | xr843/insect-world | 63 insects, every body worked out by code | yes
+animals and rigging | Mesh2Motion/mesh2motion-app | gives a model bones and motion in the browser | yes
+animals and rigging | PabloMesquida/three-procedural-locomotion | walks, climbs stairs and touches walls without recorded motion | no
+animals and rigging | lo-th/fullik | arms and legs that reach for a point | no
+animals and rigging | gkjohnson/closed-chain-ik-js | the same for machines whose parts form a ring | no
+animals and rigging | pixiv/three-vrm | loads avatars with faces and swinging hair | no
+animals and rigging | ch-bas/rocketbox-threejs | 115 rigged people, ready for three.js | no
+animals and rigging | bandinopla/three-mediapipe-rig | a camera moves a figure, live | no
+animals and rigging | google-ai-edge/mediapipe | reads body, hand and face from a normal camera | no
+animals and rigging | thomasdavis/posers | moves written as small programs that overlap | no
+animals and rigging | Vaei/StylizedDynamics | tails, ears and coats that lag behind and settle | no
+animals and rigging | VAST-AI-Research/UniRig | puts bones into a model by itself, animals too | no
+animals and rigging | VAST-AI-Research/SkinTokens | the next step of the same idea | no
+animals and rigging | Seed3D/Puppeteer | bones and motion for a finished model | no
+animals and rigging | freemocap/freemocap | motion capture with ordinary cameras | no
+animals and rigging | zju3dv/EasyMocap | motion capture for research | no
+animals and rigging | patch-gg/anymove | motion of any creature out of one film | no
+animals and rigging | MaxLiu22/Motion2MixamoRig | motion from a film onto a common skeleton | no
+animals and rigging | guillaumeblanc/ozz-animation | plays bone animation fast, in C++ | no
+animals and rigging | electronicarts/dem-bones | turns a moving mesh into bones | no
+animals and rigging | EL4CTEO/blender-skills | how to rig and film in Blender, written for agents | no
+animals and rigging | jpbouza/BlenRig | a full body rig for Blender | no
+animals and rigging | igelbox/blender-retarget | moves a motion from one skeleton to another | no
+flat figures | EsotericSoftware/spine-runtimes | plays the most common 2D bone format | no
+flat figures | DragonBones/DragonBonesJS | plays 2D bone drawings without a paid editor | no
+flat figures | Inochi2D/inochi-creator | flat figures that breathe and blink | no
+flat figures | RxLaboratory/Duik | rigging inside After Effects | no
+flat figures | zeikar/iki | a drawing that talks and blinks in a page | no
+flat figures | jaisurya-dev-art/rigby2d | bones for a layered drawing, with mouth and film | no
+flat figures | aseprite/aseprite | the usual program for pixel figures | no
+flat figures | Orama-Interactive/Pixelorama | a free pixel program | no
+flat figures | piskelapp/piskel | pixel figures in the browser | no
+flat figures | rive-app/rive-wasm | plays interactive drawings in a page | no
+flat figures | airbnb/lottie-web | plays motion drawings from one small file | yes
+# ---------------------------------------------------------------- engines
+game engines | godotengine/godot | full 2D and 3D engine with an editor | yes
+game engines | phaserjs/phaser | 2D games for browsers | no
+game engines | pixijs/pixijs | very fast flat drawing | yes
+game engines | BabylonJS/Babylon.js | 3D engine for the browser | yes
+game engines | playcanvas/engine | 3D engine for the browser, good weather | yes
+game engines | melonjs/melonJS | small engine for browser games | no
+game engines | excaliburjs/Excalibur | friendly 2D engine in TypeScript | no
+game engines | kaplayjs/kaplay | small and playful 2D library | no
+game engines | bevyengine/bevy | data driven engine in Rust, good for crowds | no
+game engines | raysan5/raylib | small library in C | no
+game engines | libgdx/libgdx | Java games for desktop, phone and web | no
+game engines | kitao/pyxel | tiny retro engine for Python | yes
+game engines | nesbox/TIC-80 | a pretend old computer to make games on | no
+game engines | panda3d/panda3d | 3D engine for Python | yes
+game engines | 4ian/GDevelop | games without writing code | no
+game engines | luanti-org/luanti | block worlds that anybody can change | no
+game engines | instructa/viber3d | a starter for 3D browser games | no
+physics | dimforge/rapier | falling, stacking, ropes. The same result every time | no
+physics | jrouwe/JoltPhysics | rigid bodies for large scenes, C++ | no
+physics | erincatto/box2d | flat physics | no
+physics | google-deepmind/mujoco | bodies with joints and weight. We used it for tails and ears | yes
+physics | recastnavigation/recastnavigation | lets figures find their way around things | no
+playing together | colyseus/colyseus | rooms for online play | no
+playing together | heroiclabs/nakama | accounts, rooms and matchmaking on your own server | no
+playing together | rune/rune | small games for groups | no
+# ---------------------------------------------------------------- films
+films from code | remotion-dev/remotion | films as React parts. Free for companies of up to three people | yes
+films from code | motion-canvas/motion-canvas | lines and diagrams that draw themselves | yes
+films from code | midrender/revideo | many versions of a film without a window | yes
+films from code | ManimCommunity/manim | diagrams and formulas, made in Python | yes
+films from code | 3b1b/manim | the original of it, on the graphics card | yes
+films from code | heygen-com/hyperframes | a film written as a web page. Sends usage data unless you switch it off | yes
+films from code | Zulko/moviepy | cut films in Python | yes
+films from code | dmtrKovalenko/fframes | flat films in Rust, very fast | no
+films from code | gl-transitions/gl-transitions | over a hundred ways to go from one picture to the next | yes
+films from code | mromidev/claude-animated-shorts | cartoon people in a 3D world | yes
+films from code | alexgreensh/anidoodle | hand-drawn styles as code, no graphics card | yes
+films from code | cth9191/animate | short films on a canvas, any style | no
+films from code | artemnovitckii/claude-animation-skills | sixteen looks for short films, as guides | no
+films from code | Vincentwei1021/video-shotcraft | 124 tuned shots: camera, type, cuts | yes
+films from code | doorlessai/stickman-video-director | stick figure films with storyboard rules | no
+films from code | WinkLore/cartoon-shorts-kit | flat people in a painted set, with checks for feet and camera | no
+films from code | charmbracelet/vhs | films of a terminal, written as a script | yes
+films from code | asciinema/agg | the same as a small moving picture | yes
+films from code | acaudwell/Gource | the history of a project as a growing tree | no
+films from code | processing/p5.js | quick sketches in the browser | yes
+films from code | taichi-dev/taichi | clouds of points and fluids in Python | yes
+films from code | mitsuba-renderer/mitsuba3 | fur and light like an oil painting, slow | yes
+films from code | pygfx/pygfx | 3D films in Python without a browser | yes
+recording a page | dmnsgn/canvas-record | turns a canvas into a film in the page | no
+recording a page | amandaghassaei/canvas-capture | the same, simple | no
+recording a page | imgntn/j360 | round view films out of three.js | no
+recording a page | microsoft/playwright | drives a real browser. Our walkthroughs use it | yes
+# ---------------------------------------------------------------- models, textures, sounds
+free models and surfaces | KenneyNL/Starter-Kit-3D-Platformer | a small finished game to take apart | no
+free models and surfaces | KenneyNL/Starter-Kit-City-Builder | the same for building games | no
+free models and surfaces | KenneyNL/Starter-Kit-Racing | the same for racing | no
+free models and surfaces | KenneyNL/Starter-Kit-Match-3 | the same for match games | no
+free models and surfaces | ToxSam/open-source-3D-assets | a register of nearly a thousand models. Read the terms of each | no
+free models and surfaces | ToxSam/open-source-avatars | the same for avatars | no
+free models and surfaces | lucas-martinic/polyfork-catalog | low poly models in themed sets. Own terms | no
+free models and surfaces | sparklinlabs/superpowers-asset-packs | whole packs for games | no
+free models and surfaces | BabylonJS/Assets | models and surfaces of the Babylon project | no
+free models and surfaces | Poly-Haven/polyhavenassets | brings Poly Haven into Blender | no
+free models and surfaces | devanshutak25/3d-resources | a very long list of 3D sources | no
+free models and surfaces | uilianks/kiln | low poly things written as code | no
+making 3D | blender/blender | the free 3D studio. We draw the finest stills with it | yes
+making 3D | JannisX11/blockbench | block figures and simple models | no
+making 3D | huxingyi/dust3d | quick low poly creatures | no
+making 3D | donmccurdy/glTF-Transform | makes model files smaller and cleaner | no
+making 3D | google/model-viewer | shows a model on any page | no
+making 3D | mikedh/trimesh | reads, repairs and measures models in Python | no
+making 3D | microsoft/TRELLIS.2 | a model out of a picture | no
+making 3D | img2threejs/img2threejs | rebuilds a thing in a picture as three.js code | no
+sound | Tonejs/Tone.js | music in the browser | no
+sound | goldfire/howler.js | plays sounds everywhere | no
+sound | chr15m/jsfxr | small retro sounds | no
+sound | increpare/bfxr2 | the same with sliders | no
+sound | maximilianfeix/plinkfx | 300 game sounds as code. Read the terms | no
+sound | wyzowl/sfx-kit | 320 sounds, free of any duty | no
+sound | sgossner/VCSL | recorded instruments, free of any duty | no
+sound | hexgrad/kokoro | a small voice that runs on a normal computer | yes
+# ---------------------------------------------------------------- help from models
+guides for agents | anthropics/skills | the skill format, with examples | yes
+guides for agents | gamedev-skills/awesome-gamedev-agent-skills | 82 guides for many engines | no
+guides for agents | majidmanzarpour/threejs-game-skills | guides for three.js games | no
+guides for agents | CloudAI-X/threejs-skills | three.js explained for agents | no
+guides for agents | scottstts/Threejs-Awesome-Graphics-Agent-Skills | guides for a better picture | no
+guides for agents | dgreenheck/webgpu-claude-skill | the newer way to draw, for agents | no
+guides for agents | Donchitos/Claude-Code-Game-Studios | many roles of a studio as agents | no
+guides for agents | htdt/godogen | builds games with Godot | no
+guides for agents | ahujasid/mcp-for-blender | a model works in Blender | no
+guides for agents | Coding-Solo/godot-mcp | a model runs Godot projects | no
+guides for agents | CoplayDev/unity-mcp | a model works in Unity | no
+players made of rules | dubzzz/fast-check | a program looks for the case that breaks yours | no
+players made of rules | Unity-Technologies/ml-agents | players that learn, for Unity | no
+players made of rules | edbeeching/godot_rl_agents | the same for Godot | no
+players made of rules | lmgame-org/GamingAgent | lets language models play known games | no
+players made of rules | gameworld-project/GameWorld | measures models by what they do in games | no
+# ---------------------------------------------------------------- lists to go on from
+more lists | AxiomeCG/awesome-threejs | the best list for three.js | no
+more lists | terkelg/awesome-creative-coding | books, tools and lessons for drawing with code | no
+more lists | ellisonleao/magictools | everything around making games | no
+more lists | bobeff/open-source-games | games whose code you can read | no
+more lists | miloyip/game-programmer | a path of study | no
+more lists | Calinou/awesome-godot | add-ons for Godot | no
+more lists | agmmnn/awesome-blender | add-ons, models and lessons for Blender | no
+more lists | Yuan-ManX/ai-game-devtools | tools with AI for games | no
+more lists | datamllab/awesome-game-ai | papers and code on players that learn | no
+more lists | johnjago/awesome-uncopyright | things that belong to everybody | no

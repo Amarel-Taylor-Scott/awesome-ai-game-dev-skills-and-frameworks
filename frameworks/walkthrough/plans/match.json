@@ -1,0 +1,7 @@
+{
+ "size": [720, 1280], "fps": 30, "scale": 2, "player": "../players/match.js",
+ "ready": "window.game", "score": "`${game.moves} moves left`",
+ "shots": [
+  {"name": "the first level, whole", "secs": 60, "until": "!document.getElementById('page').hidden&&game.board.done"}
+ ]
+}

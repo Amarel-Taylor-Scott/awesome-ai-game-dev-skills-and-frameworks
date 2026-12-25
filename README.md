@@ -1,6 +1,6 @@
 # Awesome AI game dev skills and frameworks
 
-**One small world, many things.** 41 short skills, eleven small frameworks, nine factories, [86 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
+**One small world, many things.** 43 short skills, twelve small frameworks, nine factories, [87 parts in one container](parts/README.md), a box of yes or no tools, and a starter that turns one text file into two playable games, a brand sheet and a plan. For people, for strong models, and for small cheap ones.
 
 ![Foxes at home, beams of light, a giant fox, a river](media/story.webp)
 
@@ -22,7 +22,7 @@ Everything here was cut out of a real family of games you can play now: **[games
 
 ![Eight animals on a dozen kinds of ground, in fifteen drawing styles](media/parts.jpg)
 
-**[86 parts](parts/README.md)**: textures without seams, hundreds of looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
+**[87 parts](parts/README.md)**: textures without seams, hundreds of looks, a walk in which no foot slides, tails, faces, wheels, ideas, storylines and tools. A test copies each one alone into an empty folder and starts it there.
 
     node parts/parts.mjs find "stop feet sliding"
     docker build -t game-parts -f parts/Dockerfile . && docker run --rm -p 8080:8080 game-parts
@@ -111,6 +111,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | [build-your-own-factory](skills/build-your-own-factory/SKILL.md) | Make a generator out of one text file, with rules and checks and no code |
 | [quests-without-dead-ends](skills/quests-without-dead-ends/SKILL.md) | Design quests in which nobody can get stuck, proved by playing every order |
 | [find-new-formats](skills/find-new-formats/SKILL.md) | Find and test new kinds of films with data instead of advice |
+| [look-it-up-first](skills/look-it-up-first/SKILL.md) | Search what is already known here before you invent or build |
 | [search-for-new-things](skills/search-for-new-things/SKILL.md) | Search fifteen open places at once for tools, sounds, pictures and papers, with their licenses |
 | [consistency-check](skills/consistency-check/SKILL.md) | Hold texts and whole series against one page of truth |
 | [long-work-with-a-supervisor](skills/long-work-with-a-supervisor/SKILL.md) | Run many workshops with one supervisor that spends the next minutes where they help most, checks results and stops by itself |
@@ -124,6 +125,7 @@ Every skill is one page. Copy a folder from `skills/` into `.claude/skills/` of 
 | Skill | Use it to |
 |---|---|
 | [film-from-the-game](skills/film-from-the-game/SKILL.md) | Make clips, trailers and screenshots straight from the running game, picture by picture |
+| [film-a-walkthrough](skills/film-a-walkthrough/SKILL.md) | Let a browser game play itself and film it, with subtitles |
 | [flash-safety-check](skills/flash-safety-check/SKILL.md) | Check films and games for flashes that can harm people with light sensitive epilepsy, and soften them |
 | [sound-of-the-ground](skills/sound-of-the-ground/SKILL.md) | Make steps that fit the ground, and learn why different is not the same as real |
 | [music-from-code](skills/music-from-code/SKILL.md) | Make background music and sounds in the browser from a few lines of code, with a mood for every place |
@@ -262,6 +264,29 @@ A factory is a list of parts, the rules of what fits together, and checks that s
 | consistency | | it makes nothing, it finds contradictions |
 
 ![Twelve animals nobody has seen before, made by the animal factory](media/creatures.jpg)
+
+## The library: what we know, all in one place
+
+    node library/library.mjs find "fur"
+
+| Page | What is in it |
+|---|---|
+| [Styles](library/pages/styles.md) | 325 looks, and which program for which look |
+| [Ideas](library/pages/ideas.md) | 120 small games, 24 storylines, 40 quests, 60 series |
+| [Situations](library/pages/situations.md) | 38 moments that ask something of a player |
+| [Games we learned from](library/pages/games.md) | 40 games: what they do well or badly, and what we made of it |
+| [Projects](library/pages/projects.md) | 207 on GitHub, chosen by hand, with license and last change |
+| [Profiles](library/pages/people.md) | 34 people and groups worth following |
+| [three.js](library/pages/threejs.md) | what we use, lessons, frameworks. And [all 468 add-on files](library/pages/threejs-files.md) |
+| [Rigging](library/pages/rigging.md) | four ways to give things bones, and what went wrong |
+| [Free assets](library/pages/assets.md) | models, movements, surfaces, sounds, maps, with their terms |
+| [Walkthroughs](library/pages/walkthroughs.md) | how a game plays itself and becomes a film |
+
+### A game that plays itself
+
+![A player made of rules drives the starter ride and plays the match game](media/walkthrough.webp)
+
+    python3 frameworks/walkthrough/walkthrough.py GAME PLAN.json film.mp4 film
 
 ## Search for new things, and for new formats
 

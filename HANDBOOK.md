@@ -229,7 +229,32 @@ node kit/kit.mjs moves harbor/look.mp4
 
 The kit says whether something is broken: flashes that can hurt people, sound that is missing or too loud, a picture that stands still. It does not say whether the film is good. For that you need people who are allowed to be strict.
 
-## 12. Does a model understand a noisy group?
+## 12. The game plays itself, on film
+
+A player made of rules drives the ride of chapter 4, and every picture is taken with the clock standing still. First the sheet with three small pictures, then the film with its subtitles:
+
+<!-- needs: ffmpeg playwright -->
+```sh
+python3 frameworks/walkthrough/walkthrough.py harbor/out/ride frameworks/walkthrough/plans/ride-short.json harbor/walk.jpg look
+python3 frameworks/walkthrough/walkthrough.py harbor/out/ride frameworks/walkthrough/plans/ride-short.json harbor/walk.mp4 film
+cat harbor/walk.srt
+```
+
+That is a small one, four seconds long. `plans/ride.json` and `plans/match.json` are the real ones. How to do it with your own game: [walkthroughs](library/pages/walkthroughs.md).
+
+## 13. What is already known
+
+Before you build something, look whether it is there:
+
+```sh
+node library/library.mjs count
+node library/library.mjs find "fur"
+node library/library.mjs find water --only projects,files --n 5
+```
+
+The same as pages to read: [styles](library/pages/styles.md), [ideas](library/pages/ideas.md), [situations](library/pages/situations.md), [games we learned from](library/pages/games.md), [projects](library/pages/projects.md), [profiles](library/pages/people.md), [three.js](library/pages/threejs.md), [rigging](library/pages/rigging.md), [free assets](library/pages/assets.md).
+
+## 14. Does a model understand a noisy group?
 
 First read one lobby yourself, then see how far one gets without understanding anything:
 
@@ -250,7 +275,7 @@ chmod +x harbor/stubborn.sh
 node frameworks/loud-lobby/run.mjs --level 1 --n 5 --name "the stubborn one" --ask "$PWD/harbor/stubborn.sh"
 ```
 
-## 13. Before anybody else sees it
+## 15. Before anybody else sees it
 
 ```sh
 node kit/kit.mjs links harbor/stories
@@ -273,7 +298,7 @@ To give away only a part of a private folder, name the files and folders you wan
 python3 frameworks/clean-copy/clean_copy.py harbor harbor-public world.json letter.txt stories covers
 ```
 
-## 14. Make it better
+## 16. Make it better
 
 1. Show it to two strict readers who do not know each other's answer. Ask for the place, the reason and the repair, not for a number.
 2. Repair the heaviest three. Not all twenty.

@@ -1,0 +1,9 @@
+{
+ "size": [720, 1280], "fps": 30, "scale": 2, "player": "../players/ride.js",
+ "ready": "window.ride", "start": ["#go"], "score": "`${ride.R.letters} letters, ${Math.round(OFF.off/OFF.seen*100)} % beside the road`",
+ "shots": [
+  {"name": "setting out", "skip": 2, "secs": 4},
+  {"name": "far along the road", "skip": 40, "secs": 5},
+  {"name": "until a letter arrives", "skip": 25, "secs": 40, "until": "ride.R.letters>=2"}
+ ]
+}

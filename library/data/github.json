@@ -1,0 +1,1517 @@
+{
+"checked": "2026-12-25",
+"people": {
+"0beqz": {
+"group": false,
+"projects": 11
+},
+"3b1b": {
+"group": false,
+"projects": 6
+},
+"Calinou": {
+"group": false,
+"projects": 178
+},
+"FarazzShaikh": {
+"group": false,
+"projects": 24
+},
+"KenneyNL": {
+"group": false,
+"projects": 13
+},
+"MengTo": {
+"group": false,
+"projects": 27
+},
+"StarKnightt": {
+"group": false,
+"projects": 139
+},
+"ToxSam": {
+"group": false,
+"projects": 11
+},
+"VAST-AI-Research": {
+"group": true,
+"projects": 23
+},
+"brunosimon": {
+"group": false,
+"projects": 78
+},
+"dgreenheck": {
+"group": false,
+"projects": 45
+},
+"donmccurdy": {
+"group": false,
+"projects": 64
+},
+"ektogamat": {
+"group": false,
+"projects": 30
+},
+"gkjohnson": {
+"group": false,
+"projects": 102
+},
+"gokayfem": {
+"group": false,
+"projects": 89
+},
+"increpare": {
+"group": false,
+"projects": 128
+},
+"jeantimex": {
+"group": false,
+"projects": 195
+},
+"keijiro": {
+"group": false,
+"projects": 945
+},
+"lo-th": {
+"group": false,
+"projects": 32
+},
+"majidmanzarpour": {
+"group": false,
+"projects": 8
+},
+"marcofugaro": {
+"group": false,
+"projects": 50
+},
+"mattdesl": {
+"group": false,
+"projects": 447
+},
+"maxliebscher": {
+"group": false,
+"projects": 32
+},
+"mrdoob": {
+"group": false,
+"projects": 51
+},
+"mxgmn": {
+"group": false,
+"projects": 9
+},
+"patriciogonzalezvivo": {
+"group": false,
+"projects": 135
+},
+"pixiv": {
+"group": true,
+"projects": 39
+},
+"pmndrs": {
+"group": true,
+"projects": 107
+},
+"sgossner": {
+"group": false,
+"projects": 2
+},
+"spite": {
+"group": false,
+"projects": 132
+},
+"vasturiano": {
+"group": false,
+"projects": 80
+},
+"wass08": {
+"group": false,
+"projects": 161
+},
+"xr843": {
+"group": false,
+"projects": 15
+},
+"yomotsu": {
+"group": false,
+"projects": 127
+}
+},
+"projects": {
+"0beqz/realism-effects": {
+"changed": "2024-02-04",
+"closed": false,
+"licence": "MIT",
+"stars": 1769
+},
+"3b1b/manim": {
+"changed": "2026-09-09",
+"closed": false,
+"licence": "MIT",
+"stars": 98139
+},
+"3b1b/videos": {
+"changed": "2026-12-16",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 11635
+},
+"4ian/GDevelop": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 30507
+},
+"Alchemist0823/three.quarks": {
+"changed": "2026-11-18",
+"closed": false,
+"licence": "MIT",
+"stars": 1533
+},
+"Auburn/FastNoiseLite": {
+"changed": "2026-10-17",
+"closed": false,
+"licence": "MIT",
+"stars": 3680
+},
+"AxiomeCG/awesome-threejs": {
+"changed": "2026-07-28",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 1063
+},
+"BabylonJS/Assets": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "CC-BY-4.0",
+"stars": 167
+},
+"BabylonJS/Babylon.js": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 26791
+},
+"Calinou/awesome-gamedev": {
+"changed": "2026-08-25",
+"closed": false,
+"licence": "CC-BY-SA-4.0",
+"stars": 3293
+},
+"Calinou/awesome-godot": {
+"changed": "2026-11-09",
+"closed": false,
+"licence": "CC-BY-4.0",
+"stars": 11144
+},
+"CloudAI-X/threejs-skills": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 5648
+},
+"Coding-Solo/godot-mcp": {
+"changed": "2026-04-16",
+"closed": false,
+"licence": "MIT",
+"stars": 7320
+},
+"CoplayDev/unity-mcp": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 16962
+},
+"Donchitos/Claude-Code-Game-Studios": {
+"changed": "2026-11-09",
+"closed": false,
+"licence": "MIT",
+"stars": 44341
+},
+"DragonBones/DragonBonesJS": {
+"changed": "2026-12-12",
+"closed": false,
+"licence": "MIT",
+"stars": 870
+},
+"EL4CTEO/blender-skills": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 7413
+},
+"EsotericSoftware/spine-runtimes": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 5419
+},
+"FarazzShaikh/THREE-CustomShaderMaterial": {
+"changed": "2025-10-12",
+"closed": false,
+"licence": "MIT",
+"stars": 1385
+},
+"HungryProton/scatter": {
+"changed": "2026-09-27",
+"closed": false,
+"licence": "MIT",
+"stars": 3067
+},
+"IanCadle/Ultra-Water": {
+"changed": "2026-11-02",
+"closed": false,
+"licence": "MIT",
+"stars": 753
+},
+"IceCreamYou/THREE.Terrain": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 942
+},
+"Inochi2D/inochi-creator": {
+"changed": "2025-06-16",
+"closed": false,
+"licence": "BSD-2-Clause",
+"stars": 1296
+},
+"JannisX11/blockbench": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 6404
+},
+"KenneyNL/Starter-Kit-3D-Platformer": {
+"changed": "2026-03-12",
+"closed": false,
+"licence": "MIT",
+"stars": 1299
+},
+"KenneyNL/Starter-Kit-City-Builder": {
+"changed": "2026-03-12",
+"closed": false,
+"licence": "MIT",
+"stars": 1544
+},
+"KenneyNL/Starter-Kit-Match-3": {
+"changed": "2026-08-22",
+"closed": false,
+"licence": "MIT",
+"stars": 223
+},
+"KenneyNL/Starter-Kit-Racing": {
+"changed": "2026-08-21",
+"closed": false,
+"licence": "MIT",
+"stars": 493
+},
+"Kenton-GMI/sakura-crossing": {
+"changed": "2026-07-29",
+"closed": false,
+"licence": "MIT",
+"stars": 580
+},
+"KodyJKing/hello-threejs": {
+"changed": "2024-10-06",
+"closed": false,
+"licence": null,
+"stars": 454
+},
+"LanLou123/Webgl-Erosion": {
+"changed": "2024-04-20",
+"closed": false,
+"licence": "MIT",
+"stars": 318
+},
+"ManimCommunity/manim": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 44856
+},
+"MaxLiu22/Motion2MixamoRig": {
+"changed": "2026-10-24",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 2354
+},
+"MengTo/Skills": {
+"changed": "2026-12-21",
+"closed": false,
+"licence": "MIT",
+"stars": 13916
+},
+"MengTo/kage": {
+"changed": "2026-08-09",
+"closed": false,
+"licence": null,
+"stars": 1831
+},
+"Mesh2Motion/mesh2motion-app": {
+"changed": "2026-11-29",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 3972
+},
+"NASA-AMMOS/3DTilesRendererJS": {
+"changed": "2026-12-15",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 2592
+},
+"OmarShehata/webgl-outlines": {
+"changed": "2022-12-09",
+"closed": false,
+"licence": "MIT",
+"stars": 418
+},
+"Orama-Interactive/Pixelorama": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 11566
+},
+"PabloMesquida/three-procedural-locomotion": {
+"changed": "2026-12-21",
+"closed": false,
+"licence": "MIT",
+"stars": 24
+},
+"Poly-Haven/polyhavenassets": {
+"changed": "2026-12-01",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 611
+},
+"RxLaboratory/Duik": {
+"changed": "2026-11-05",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 410
+},
+"SahilK-027/Elemental-Serenity": {
+"changed": "2026-06-17",
+"closed": false,
+"licence": "MIT",
+"stars": 285
+},
+"Seed3D/Puppeteer": {
+"changed": "2025-09-19",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 490
+},
+"StarKnightt/golden-line": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 449
+},
+"StarKnightt/jungle-trail": {
+"changed": "2026-12-06",
+"closed": false,
+"licence": "MIT",
+"stars": 332
+},
+"StrandedKitty/three-csm": {
+"changed": "2023-12-11",
+"closed": false,
+"licence": "MIT",
+"stars": 346
+},
+"Token-Gremlin/natural-disasters": {
+"changed": "2026-09-01",
+"closed": false,
+"licence": "MIT",
+"stars": 322
+},
+"Tonejs/Tone.js": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 15156
+},
+"ToxSam/open-source-3D-assets": {
+"changed": "2026-02-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 186
+},
+"ToxSam/open-source-avatars": {
+"changed": "2026-02-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 122
+},
+"Tresjs/tres": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 3805
+},
+"Unity-Technologies/ml-agents": {
+"changed": "2026-12-14",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 19971
+},
+"VAST-AI-Research/SkinTokens": {
+"changed": "2026-05-12",
+"closed": false,
+"licence": "MIT",
+"stars": 924
+},
+"VAST-AI-Research/TripoSR": {
+"changed": "2026-06-04",
+"closed": false,
+"licence": "MIT",
+"stars": 7788
+},
+"VAST-AI-Research/UniRig": {
+"changed": "2026-06-04",
+"closed": false,
+"licence": "MIT",
+"stars": 2824
+},
+"Vaei/StylizedDynamics": {
+"changed": "2026-08-16",
+"closed": false,
+"licence": null,
+"stars": 6
+},
+"Vincentwei1021/video-shotcraft": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 28873
+},
+"WinkLore/cartoon-shorts-kit": {
+"changed": "2026-12-13",
+"closed": false,
+"licence": "MIT",
+"stars": 200
+},
+"Yuan-ManX/ai-game-devtools": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 1456
+},
+"Zulko/moviepy": {
+"changed": "2026-08-26",
+"closed": false,
+"licence": "MIT",
+"stars": 15416
+},
+"ZyFou/ProceduralTerrains": {
+"changed": "2026-12-21",
+"closed": false,
+"licence": "MIT",
+"stars": 792
+},
+"Zylann/godot_voxel": {
+"changed": "2026-12-11",
+"closed": false,
+"licence": "MIT",
+"stars": 4513
+},
+"acaudwell/Gource": {
+"changed": "2026-12-18",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 13255
+},
+"aframevr/aframe": {
+"changed": "2026-07-13",
+"closed": false,
+"licence": "MIT",
+"stars": 17753
+},
+"agargaro/three.ez": {
+"changed": "2025-10-02",
+"closed": false,
+"licence": "MIT",
+"stars": 374
+},
+"agmmnn/awesome-blender": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 8155
+},
+"ahujasid/mcp-for-blender": {
+"changed": "2026-12-21",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 41204
+},
+"airbnb/lottie-web": {
+"changed": "2025-09-01",
+"closed": false,
+"licence": "MIT",
+"stars": 33388
+},
+"alexgreensh/anidoodle": {
+"changed": "2026-12-07",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 3387
+},
+"amandaghassaei/canvas-capture": {
+"changed": "2023-04-23",
+"closed": false,
+"licence": "MIT",
+"stars": 237
+},
+"anthropics/skills": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": null,
+"stars": 211956
+},
+"artemnovitckii/claude-animation-skills": {
+"changed": "2026-12-14",
+"closed": false,
+"licence": "MIT",
+"stars": 3834
+},
+"asciinema/agg": {
+"changed": "2026-10-27",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 1768
+},
+"aseprite/aseprite": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": null,
+"stars": 41793
+},
+"bandinopla/three-mediapipe-rig": {
+"changed": "2026-04-10",
+"closed": false,
+"licence": null,
+"stars": 148
+},
+"bevyengine/bevy": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 50820
+},
+"blender/blender": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 24268
+},
+"bobeff/open-source-games": {
+"changed": "2026-02-25",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 19183
+},
+"boytchev/tsl-textures": {
+"changed": "2026-12-11",
+"closed": false,
+"licence": "MIT",
+"stars": 300
+},
+"brunosimon/folio-2019": {
+"changed": "2024-05-25",
+"closed": false,
+"licence": "MIT",
+"stars": 4749
+},
+"brunosimon/infinite-world": {
+"changed": "2023-02-05",
+"closed": false,
+"licence": null,
+"stars": 647
+},
+"ch-bas/rocketbox-threejs": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 142
+},
+"charmbracelet/vhs": {
+"changed": "2026-12-16",
+"closed": false,
+"licence": "MIT",
+"stars": 21668
+},
+"chr15m/jsfxr": {
+"changed": "2026-05-05",
+"closed": false,
+"licence": "Unlicense",
+"stars": 539
+},
+"colyseus/colyseus": {
+"changed": "2026-12-12",
+"closed": false,
+"licence": "MIT",
+"stars": 7723
+},
+"creativelifeform/three-nebula": {
+"changed": "2026-10-22",
+"closed": false,
+"licence": "MIT",
+"stars": 1264
+},
+"cth9191/animate": {
+"changed": "2026-10-05",
+"closed": false,
+"licence": "MIT",
+"stars": 3120
+},
+"datamllab/awesome-game-ai": {
+"changed": "2024-06-26",
+"closed": false,
+"licence": "MIT",
+"stars": 990
+},
+"devanshutak25/3d-resources": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 1093
+},
+"dgreenheck/ez-tree": {
+"changed": "2026-07-16",
+"closed": false,
+"licence": "MIT",
+"stars": 1876
+},
+"dgreenheck/threejs-particle-fluids": {
+"changed": "2026-09-28",
+"closed": false,
+"licence": "MIT",
+"stars": 375
+},
+"dgreenheck/threejs-procedural-planets": {
+"changed": "2025-02-03",
+"closed": false,
+"licence": "MIT",
+"stars": 309
+},
+"dgreenheck/webgpu-claude-skill": {
+"changed": "2026-04-10",
+"closed": false,
+"licence": null,
+"stars": 1325
+},
+"dimforge/rapier": {
+"changed": "2026-11-01",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 6499
+},
+"dmnsgn/canvas-record": {
+"changed": "2026-11-13",
+"closed": false,
+"licence": "MIT",
+"stars": 439
+},
+"dmtrKovalenko/fframes": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 7741
+},
+"donmccurdy/glTF-Transform": {
+"changed": "2026-12-18",
+"closed": false,
+"licence": "MIT",
+"stars": 2209
+},
+"doorlessai/stickman-video-director": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 13734
+},
+"dubzzz/fast-check": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 5486
+},
+"edbeeching/godot_rl_agents": {
+"changed": "2026-07-10",
+"closed": false,
+"licence": "MIT",
+"stars": 1660
+},
+"ektogamat/threejs-graces": {
+"changed": "2023-09-12",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 310
+},
+"electronicarts/dem-bones": {
+"changed": "2025-01-17",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 1028
+},
+"ellisonleao/magictools": {
+"changed": "2026-12-11",
+"closed": false,
+"licence": "MIT",
+"stars": 18119
+},
+"erichlof/THREE.js-PathTracing-Renderer": {
+"changed": "2026-11-18",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 2278
+},
+"erincatto/box2d": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 10592
+},
+"excaliburjs/Excalibur": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "BSD-2-Clause",
+"stars": 2402
+},
+"felixmariotto/three-mesh-ui": {
+"changed": "2023-12-03",
+"closed": false,
+"licence": "MIT",
+"stars": 1482
+},
+"freemocap/freemocap": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "AGPL-3.0",
+"stars": 11156
+},
+"gamedev-skills/awesome-gamedev-agent-skills": {
+"changed": "2026-12-20",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 17874
+},
+"gameworld-project/GameWorld": {
+"changed": "2026-12-07",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 332
+},
+"gkjohnson/closed-chain-ik-js": {
+"changed": "2026-12-06",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 336
+},
+"gkjohnson/three-gpu-pathtracer": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 2218
+},
+"gkjohnson/three-mesh-bvh": {
+"changed": "2026-12-16",
+"closed": false,
+"licence": "MIT",
+"stars": 3674
+},
+"gkjohnson/threejs-sandbox": {
+"changed": "2026-12-07",
+"closed": false,
+"licence": "MIT",
+"stars": 875
+},
+"gl-transitions/gl-transitions": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 2318
+},
+"godotengine/godot": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 122749
+},
+"gokayfem/glsl-studies": {
+"changed": "2026-12-14",
+"closed": false,
+"licence": "MIT",
+"stars": 2337
+},
+"gokayfem/reference-to-game": {
+"changed": "2026-11-22",
+"closed": false,
+"licence": "MIT",
+"stars": 468
+},
+"goldfire/howler.js": {
+"changed": "2025-11-23",
+"closed": false,
+"licence": "MIT",
+"stars": 25507
+},
+"google-ai-edge/mediapipe": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 38321
+},
+"google-deepmind/mujoco": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 19248
+},
+"google/draco": {
+"changed": "2026-12-02",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 7599
+},
+"google/model-viewer": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 8470
+},
+"guillaumeblanc/ozz-animation": {
+"changed": "2026-08-01",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 3487
+},
+"heroiclabs/nakama": {
+"changed": "2026-12-19",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 13943
+},
+"hexgrad/kokoro": {
+"changed": "2025-08-06",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 11013
+},
+"heygen-com/hyperframes": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 113469
+},
+"hh-hang/three-player-controller": {
+"changed": "2026-10-30",
+"closed": false,
+"licence": "MIT",
+"stars": 337
+},
+"htdt/godogen": {
+"changed": "2026-11-21",
+"closed": false,
+"licence": "MIT",
+"stars": 7881
+},
+"huxingyi/dust3d": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 3792
+},
+"igelbox/blender-retarget": {
+"changed": "2022-05-10",
+"closed": false,
+"licence": "MIT",
+"stars": 155
+},
+"img2threejs/img2threejs": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 23753
+},
+"imgntn/j360": {
+"changed": "2025-06-05",
+"closed": false,
+"licence": null,
+"stars": 302
+},
+"increpare/PuzzleScript": {
+"changed": "2026-12-08",
+"closed": false,
+"licence": "MIT",
+"stars": 1125
+},
+"increpare/bfxr2": {
+"changed": "2026-12-15",
+"closed": false,
+"licence": "MIT",
+"stars": 389
+},
+"instructa/viber3d": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 635
+},
+"jaisurya-dev-art/rigby2d": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 712
+},
+"jeantimex/threejs-water": {
+"changed": "2026-09-07",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 279
+},
+"jeantimex/webgpu-water": {
+"changed": "2026-06-21",
+"closed": false,
+"licence": "MIT",
+"stars": 291
+},
+"johnjago/awesome-uncopyright": {
+"changed": "2024-05-30",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 656
+},
+"jpbouza/BlenRig": {
+"changed": "2026-11-16",
+"closed": false,
+"licence": "GPL-3.0",
+"stars": 199
+},
+"jrouwe/JoltPhysics": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 13541
+},
+"kaplayjs/kaplay": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 1861
+},
+"keijiro/KinoGlitch": {
+"changed": "2023-12-05",
+"closed": false,
+"licence": null,
+"stars": 2831
+},
+"keijiro/SkeletalGeometricEffects": {
+"changed": "2019-02-06",
+"closed": false,
+"licence": null,
+"stars": 477
+},
+"kitao/pyxel": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 18746
+},
+"lettier/3d-game-shaders-for-beginners": {
+"changed": "2023-06-25",
+"closed": false,
+"licence": null,
+"stars": 20265
+},
+"libgdx/libgdx": {
+"changed": "2026-12-20",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 25674
+},
+"lmgame-org/GamingAgent": {
+"changed": "2025-11-16",
+"closed": false,
+"licence": "MIT",
+"stars": 1016
+},
+"lo-th/fullik": {
+"changed": "2026-12-18",
+"closed": false,
+"licence": "MIT",
+"stars": 481
+},
+"luanti-org/luanti": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 14019
+},
+"lucas-martinic/polyfork-catalog": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 1210
+},
+"majidmanzarpour/threejs-game-skills": {
+"changed": "2026-12-10",
+"closed": false,
+"licence": "MIT",
+"stars": 3989
+},
+"majidmanzarpour/threejs-procedural-animals": {
+"changed": "2026-10-02",
+"closed": false,
+"licence": "MIT",
+"stars": 96
+},
+"majidmanzarpour/threejs-procedural-dungeon": {
+"changed": "2026-07-05",
+"closed": false,
+"licence": "MIT",
+"stars": 561
+},
+"marcofugaro/three-projected-material": {
+"changed": "2024-07-04",
+"closed": false,
+"licence": "MIT",
+"stars": 713
+},
+"marcofugaro/threejs-modern-app": {
+"changed": "2023-11-21",
+"closed": false,
+"licence": "MIT",
+"stars": 382
+},
+"markaren/threepp": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 1304
+},
+"mattdesl/canvas-sketch": {
+"changed": "2026-06-02",
+"closed": false,
+"licence": "MIT",
+"stars": 5345
+},
+"maximilianfeix/plinkfx": {
+"changed": "2026-12-10",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 179
+},
+"maxliebscher/animaJS": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 182
+},
+"melonjs/melonJS": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 6573
+},
+"microsoft/TRELLIS.2": {
+"changed": "2026-07-10",
+"closed": false,
+"licence": "MIT",
+"stars": 13947
+},
+"microsoft/playwright": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 103367
+},
+"midrender/revideo": {
+"changed": "2026-07-15",
+"closed": false,
+"licence": "MIT",
+"stars": 4313
+},
+"mikedh/trimesh": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 3792
+},
+"miloyip/game-programmer": {
+"changed": "2024-03-28",
+"closed": false,
+"licence": null,
+"stars": 18774
+},
+"mitsuba-renderer/mitsuba3": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 3073
+},
+"mkkellogg/GaussianSplats3D": {
+"changed": "2025-10-19",
+"closed": false,
+"licence": "MIT",
+"stars": 3006
+},
+"motion-canvas/motion-canvas": {
+"changed": "2026-07-02",
+"closed": false,
+"licence": "MIT",
+"stars": 21629
+},
+"mrdoob/three.js": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 122572
+},
+"mromidev/claude-animated-shorts": {
+"changed": "2026-11-01",
+"closed": false,
+"licence": "MIT",
+"stars": 7668
+},
+"mxgmn/MarkovJunior": {
+"changed": "2026-03-20",
+"closed": false,
+"licence": "MIT",
+"stars": 8684
+},
+"mxgmn/WaveFunctionCollapse": {
+"changed": "2026-10-15",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 25660
+},
+"nesbox/TIC-80": {
+"changed": "2026-12-15",
+"closed": false,
+"licence": "MIT",
+"stars": 6250
+},
+"niccolofanton/dithering-shader": {
+"changed": "2026-09-20",
+"closed": false,
+"licence": "MIT",
+"stars": 302
+},
+"nvkelso/natural-earth-vector": {
+"changed": "2024-04-22",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 2326
+},
+"nylki/lindenmayer": {
+"changed": "2025-06-17",
+"closed": false,
+"licence": "MIT",
+"stars": 211
+},
+"owenyuwono/poseidon": {
+"changed": "2026-08-20",
+"closed": false,
+"licence": "MIT",
+"stars": 331
+},
+"panda3d/panda3d": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 5301
+},
+"paper-design/shaders": {
+"changed": "2026-12-18",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 4281
+},
+"patch-gg/anymove": {
+"changed": "2026-11-13",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 828
+},
+"patriciogonzalezvivo/glslViewer": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "BSD-3-Clause",
+"stars": 5376
+},
+"patriciogonzalezvivo/thebookofshaders": {
+"changed": "2026-02-28",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 7117
+},
+"phaserjs/phaser": {
+"changed": "2026-12-10",
+"closed": false,
+"licence": "MIT",
+"stars": 41162
+},
+"piskelapp/piskel": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 13102
+},
+"pixijs/pixijs": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 49313
+},
+"pixiv/three-vrm": {
+"changed": "2026-12-22",
+"closed": false,
+"licence": "MIT",
+"stars": 2413
+},
+"playcanvas/engine": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 17582
+},
+"pmndrs/drei": {
+"changed": "2026-12-08",
+"closed": false,
+"licence": "MIT",
+"stars": 10336
+},
+"pmndrs/drei-vanilla": {
+"changed": "2026-02-20",
+"closed": false,
+"licence": "MIT",
+"stars": 626
+},
+"pmndrs/postprocessing": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "Zlib",
+"stars": 3162
+},
+"pmndrs/react-three-fiber": {
+"changed": "2026-12-08",
+"closed": false,
+"licence": "MIT",
+"stars": 34644
+},
+"pmndrs/three-stdlib": {
+"changed": "2026-06-26",
+"closed": false,
+"licence": "MIT",
+"stars": 864
+},
+"pmndrs/uikit": {
+"changed": "2026-12-11",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 3285
+},
+"princeton-vl/infinigen": {
+"changed": "2026-12-09",
+"closed": false,
+"licence": "BSD-3-Clause",
+"stars": 7671
+},
+"processing/p5.js": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "LGPL-2.1",
+"stars": 24606
+},
+"pygfx/pygfx": {
+"changed": "2026-11-30",
+"closed": false,
+"licence": "BSD-2-Clause",
+"stars": 881
+},
+"raysan5/raylib": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "Zlib",
+"stars": 36110
+},
+"recastnavigation/recastnavigation": {
+"changed": "2026-02-27",
+"closed": false,
+"licence": "Zlib",
+"stars": 8931
+},
+"remotion-dev/remotion": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 81379
+},
+"rive-app/rive-wasm": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 1084
+},
+"rune/rune": {
+"changed": "2026-11-27",
+"closed": false,
+"licence": "MIT",
+"stars": 439
+},
+"scottstts/Threejs-Awesome-Graphics-Agent-Skills": {
+"changed": "2026-12-04",
+"closed": false,
+"licence": "MIT",
+"stars": 1160
+},
+"sgossner/VCSL": {
+"changed": "2026-01-14",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 392
+},
+"sgossner/VSCO-2-CE": {
+"changed": "2021-04-06",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 738
+},
+"sirioberati/ai-filmmaking-camera-control-seedance-2-5": {
+"changed": "2026-11-07",
+"closed": false,
+"licence": "MIT",
+"stars": 850
+},
+"sloemo01/diorama": {
+"changed": "2026-11-16",
+"closed": false,
+"licence": "MIT",
+"stars": 849
+},
+"sparkjsdev/spark": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 4187
+},
+"sparklinlabs/superpowers-asset-packs": {
+"changed": "2019-09-21",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 1338
+},
+"spite/Wagner": {
+"changed": "2024-05-26",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 1089
+},
+"taichi-dev/taichi": {
+"changed": "2026-10-05",
+"closed": false,
+"licence": "Apache-2.0",
+"stars": 28515
+},
+"takram-design-engineering/three-geospatial": {
+"changed": "2026-05-27",
+"closed": false,
+"licence": "MIT",
+"stars": 1826
+},
+"terkelg/awesome-creative-coding": {
+"changed": "2026-07-21",
+"closed": false,
+"licence": null,
+"stars": 15771
+},
+"thomasdavis/posers": {
+"changed": "2026-01-04",
+"closed": false,
+"licence": null,
+"stars": 4
+},
+"three-types/three-ts-types": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": null,
+"stars": 306
+},
+"uilianks/kiln": {
+"changed": "2026-11-11",
+"closed": false,
+"licence": "MIT",
+"stars": 106
+},
+"utsuboco/r3f-perf": {
+"changed": "2024-12-20",
+"closed": false,
+"licence": "MIT",
+"stars": 785
+},
+"vasturiano/3d-force-graph": {
+"changed": "2026-12-24",
+"closed": false,
+"licence": "MIT",
+"stars": 6714
+},
+"vasturiano/globe.gl": {
+"changed": "2026-08-22",
+"closed": false,
+"licence": "MIT",
+"stars": 3278
+},
+"vasturiano/three-spritetext": {
+"changed": "2025-06-30",
+"closed": false,
+"licence": "MIT",
+"stars": 376
+},
+"wass08/r3f-wawatmos-starter": {
+"changed": "2023-03-23",
+"closed": false,
+"licence": null,
+"stars": 20
+},
+"wyzowl/sfx-kit": {
+"changed": "2026-10-20",
+"closed": false,
+"licence": "CC0-1.0",
+"stars": 750
+},
+"xr843/insect-world": {
+"changed": "2026-10-17",
+"closed": false,
+"licence": "MIT",
+"stars": 826
+},
+"yomotsu/camera-controls": {
+"changed": "2026-10-21",
+"closed": false,
+"licence": "MIT",
+"stars": 2484
+},
+"zeikar/iki": {
+"changed": "2026-12-25",
+"closed": false,
+"licence": "MIT",
+"stars": 136
+},
+"zeux/meshoptimizer": {
+"changed": "2026-12-23",
+"closed": false,
+"licence": "MIT",
+"stars": 9659
+},
+"zju3dv/EasyMocap": {
+"changed": "2026-09-15",
+"closed": false,
+"licence": "NOASSERTION",
+"stars": 5026
+}
+}
+}

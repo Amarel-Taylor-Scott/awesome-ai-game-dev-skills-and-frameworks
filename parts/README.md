@@ -124,6 +124,7 @@ A new part is a file and one line in [catalogue.mjs](catalogue.mjs). Then `node 
 | [Animal factory](pages/creature-factory.md) | Draws animals nobody has seen before, each with a name and a habit. |
 | [A factory of your own, without code](pages/own-factory.md) | Write one text file with slots, options and sentences, and it becomes a factory with rules, checks and no copies. |
 | [Search many open places at once](pages/scout.md) | One question goes to fifteen places at once: code, packages, papers, data, pictures, sounds, films, answers and talk. |
+| [A browser game plays itself and is filmed](pages/walkthrough.md) | A player made of rules plays, the clock of the page stands still between two pictures, and the film comes out smooth on a slow computer, with subtitles. |
 | [Which kinds of titles really do better](pages/title-shapes.md) | Takes lists of films with titles, lengths and views, compares each film with the usual one of its own channel, finds what goes together with more views, and tests it on channels it has not looked at. |
 | [Are two pictures the same?](pages/kit-alike.md) | A small black box that says how different two pictures are, so a change that nobody wanted is seen. |
 | [Does the world go on?](pages/kit-endless.md) | A small black box that looks for holes in worlds that are made from a seed. |

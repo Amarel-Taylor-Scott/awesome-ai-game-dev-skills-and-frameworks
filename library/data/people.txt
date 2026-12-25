@@ -1,0 +1,35 @@
+# GitHub name | what one finds there, in our words | look at first (projects, with commas)
+mrdoob | started three.js and still builds it | mrdoob/three.js
+pmndrs | a group: most helpers around three.js and React | pmndrs/react-three-fiber, pmndrs/drei, pmndrs/postprocessing
+gkjohnson | speed, true light, machines with joints | gkjohnson/three-mesh-bvh, gkjohnson/three-gpu-pathtracer, gkjohnson/threejs-sandbox
+donmccurdy | everything about the glTF file format | donmccurdy/glTF-Transform
+dgreenheck | trees, planets, fluids, with lessons that explain them | dgreenheck/ez-tree, dgreenheck/threejs-procedural-planets, dgreenheck/webgpu-claude-skill
+majidmanzarpour | animals, dungeons and guides, all from code | majidmanzarpour/threejs-procedural-animals, majidmanzarpour/threejs-procedural-dungeon, majidmanzarpour/threejs-game-skills
+maxliebscher | animals that put their feet down where they should | maxliebscher/animaJS
+xr843 | insects, every body by code | xr843/insect-world
+brunosimon | playful worlds in the browser, and a well known course | brunosimon/infinite-world, brunosimon/folio-2019
+vasturiano | graphs and globes in 3D | vasturiano/3d-force-graph, vasturiano/globe.gl
+yomotsu | cameras that move softly | yomotsu/camera-controls
+FarazzShaikh | shaders on top of standard materials | FarazzShaikh/THREE-CustomShaderMaterial
+marcofugaro | patterns for clean three.js projects | marcofugaro/threejs-modern-app, marcofugaro/three-projected-material
+mattdesl | generative art and the tools for it | mattdesl/canvas-sketch
+patriciogonzalezvivo | shaders: the book, the viewer, the library | patriciogonzalezvivo/thebookofshaders, patriciogonzalezvivo/glslViewer
+keijiro | hundreds of small Unity studies on light, sound and movement | keijiro/SkeletalGeometricEffects, keijiro/KinoGlitch
+spite | effects and experiments for three.js | spite/Wagner
+jeantimex | water and flight paths, clearly written | jeantimex/threejs-water, jeantimex/webgpu-water
+StarKnightt | whole places without picture files | StarKnightt/jungle-trail, StarKnightt/golden-line
+ektogamat | finished three.js scenes to take apart | ektogamat/threejs-graces
+wass08 | lessons for React and three.js, step by step | wass08/r3f-wawatmos-starter
+0beqz | realism for three.js | 0beqz/realism-effects
+lo-th | physics and bodies in the browser | lo-th/fullik
+mxgmn | worlds out of examples and rules | mxgmn/WaveFunctionCollapse, mxgmn/MarkovJunior
+KenneyNL | starter games and free parts | KenneyNL/Starter-Kit-3D-Platformer, KenneyNL/Starter-Kit-Racing
+Calinou | Godot, and lists that are kept up | Calinou/awesome-gamedev, Calinou/awesome-godot
+ToxSam | registers of free models and avatars | ToxSam/open-source-3D-assets, ToxSam/open-source-avatars
+sgossner | recorded instruments, free of any duty | sgossner/VCSL, sgossner/VSCO-2-CE
+3b1b | films that explain mathematics, with their code | 3b1b/manim, 3b1b/videos
+increpare | hundreds of tiny games and the tools for them | increpare/PuzzleScript, increpare/bfxr2
+pixiv | avatars in the browser | pixiv/three-vrm
+VAST-AI-Research | bones and models worked out by a machine | VAST-AI-Research/UniRig, VAST-AI-Research/TripoSR
+MengTo | designed 3D pages and scenes | MengTo/kage, MengTo/Skills
+gokayfem | shader studies and guides for games | gokayfem/glsl-studies, gokayfem/reference-to-game

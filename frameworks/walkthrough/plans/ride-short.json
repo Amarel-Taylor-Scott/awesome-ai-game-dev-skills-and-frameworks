@@ -1,0 +1,5 @@
+{
+ "size": [360, 640], "fps": 15, "scale": 1, "player": "../players/ride.js",
+ "ready": "window.ride", "start": ["#go"], "score": "`${ride.R.letters} letters, ${Math.round(OFF.off/OFF.seen*100)} % beside the road`",
+ "shots": [{"name": "on the road", "skip": 6, "secs": 4}]
+}

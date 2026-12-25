@@ -1,6 +1,6 @@
 # awesome-ai-game-dev-skills-and-frameworks
 
-> 27 short skills, six small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one small world, many things. One small world, many things.
+> 43 short skills, twelve small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one small world, many things. One small world, many things.
 
 ## Start here
 

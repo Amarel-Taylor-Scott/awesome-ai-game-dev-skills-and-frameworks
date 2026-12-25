@@ -1,0 +1,12 @@
+#!/usr/bin/env node
+// Reads a three.js package and lists every add-on file with what it says about itself.   node library/three.mjs node_modules/three   ->  library/data/three-files.json
+import {readFileSync,readdirSync,statSync,writeFileSync} from 'node:fs';import {join,relative,dirname} from 'node:path';import {fileURLToPath} from 'node:url';
+const R=process.argv[2],H=dirname(fileURLToPath(import.meta.url));if(!R){console.log('node library/three.mjs FOLDER_OF_THREE');process.exit(1)}
+const base=join(R,'examples/jsm'),walk=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return statSync(p).isDirectory()?(f==='libs'?[]:walk(p)):p.endsWith('.js')?[p]:[]});
+const clean=t=>t.replace(/^\s*\* ?/gm,'').replace(/\{@link\s+([^}\s|]+)[|\s]*([^}]*)\}/g,(m,u,n)=>n.trim()||(/^http/.test(u)?'':u)).replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/```[\s\S]*?```/g,'').replace(/`/g,''),first=t=>{const s=t.split(/\n\s*\n|\n\s*@/)[0].replace(/\s+/g,' ').trim();const m=s.match(/^.*?[.!?](?=\s[A-Z]|$)/);return(m?m[0]:s).slice(0,230)};
+const files=walk(base).map(p=>{const t=readFileSync(p,'utf8'),docs=[...t.matchAll(/\/\*\*([\s\S]*?)\*\/\s*(?:export\s+(?:default\s+)?)?(class|function|const)?\s*(\w+)?/g)],name=p.split('/').at(-1).replace('.js','');
+ const own=docs.find(d=>d[3]===name&&!/@module/.test(d[1]))??docs.find(d=>d[2]==='class'&&!/@module/.test(d[1]))??docs.find(d=>/^(function|const)$/.test(d[2]??'')&&!/@(private|module|typedef)/.test(d[1]));
+ const names=[...new Set([...t.matchAll(/export\s+(?:default\s+)?(?:class|function|const|let)\s+(\w+)/g)].map(m=>m[1]).concat([...t.matchAll(/export\s*\{([^}]*)\}/g)].flatMap(m=>m[1].split(',').map(x=>x.trim().split(/\s+as\s+/).at(-1)).filter(Boolean)),[...t.matchAll(/export\s+default\s+(\w+)\s*;/g)].map(m=>m[1]).filter(x=>!/^(class|function)$/.test(x))))];
+ return{file:relative(base,p),kind:relative(base,p).includes('/')?relative(base,dirname(p)):'(top)',what:own?first(clean(own[1])).replace(/^@.*$/,''):'',gives:names.slice(0,12)}}).sort((a,b)=>a.file.localeCompare(b.file));
+const version=JSON.parse(readFileSync(join(R,'package.json'),'utf8')).version;writeFileSync(join(H,'data/three-files.json'),JSON.stringify({version,licence:'MIT',from:'https://github.com/mrdoob/three.js/tree/dev/examples/jsm',files},null,0).replace(/\{"file"/g,'\n{"file"'));
+console.log(`three.js ${version}: ${files.length} files, ${files.filter(f=>f.what).length} say what they do`);

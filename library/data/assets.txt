@@ -1,0 +1,24 @@
+# kind | source | what is there | terms, as we read them. Always read the page of the very thing you take | used by us: yes, no | link
+models | Quaternius | low poly people, animals, buildings, and two large libraries of movements | CC0 | yes | https://quaternius.com
+models | Kenney | thousands of game parts in one style, 2D, 3D and sound | CC0 | no | https://kenney.nl/assets
+models | Poly Haven | models, surfaces and skies of very high quality | CC0 | no | https://polyhaven.com
+models | Mesh2Motion | birds and other bodies with bones and movements | the models CC0, the program MIT | yes | https://github.com/Mesh2Motion/mesh2motion-app
+models | animaJS | 252 animals of its own, with walks, flights and swimming. A few extra models come from others, with their own notes | MIT, credits in the folder | yes | https://github.com/maxliebscher/animaJS
+models | Insect World | 63 insects | MIT | yes | https://github.com/xr843/insect-world
+models | Sketchfab | very large. Filter by license and read each one | differs for each model | no | https://sketchfab.com/features/free-3d-models
+models | NASA 3D Resources | space ships, planets, instruments | mostly free of rights, names and logos excepted | no | https://github.com/nasa/NASA-3D-Resources
+models | Smithsonian Open Access | scanned things out of museums | CC0 where marked | no | https://www.si.edu/openaccess
+movement | CMU motion capture | over two thousand recorded human movements | free, also in things you sell; do not resell the raw data | yes | http://mocap.cs.cmu.edu
+movement | Mixamo | people with bones and many movements | free inside your project with an Adobe account, not to pass on as files | no | https://www.mixamo.com
+surfaces | ambientCG | ground, snow, bark, stone, wood | CC0 | yes | https://ambientcg.com
+surfaces | our own fourteen | paper, bark, snow and more, worked out by code, no seam, any size | MIT | yes | https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/tree/main/parts/textures
+sound | BigSoundBank | single true noises: steps, doors, weather | CC0 on the page of each sound we took | yes | https://bigsoundbank.com
+sound | OpenGameArt | sounds, music and pictures for games | differs, filter for CC0 | yes | https://opengameart.org
+sound | Freesound | half a million sounds | differs for each sound: CC0, BY or BY-NC | no | https://freesound.org
+sound | VSCO 2 Community Edition | a recorded orchestra, note by note | CC0 | yes | https://github.com/sgossner/VSCO-2-CE
+sound | VCSL | more recorded instruments | CC0 | no | https://github.com/sgossner/VCSL
+maps | Natural Earth | coasts, borders, rivers of the world | public domain | yes | https://www.naturalearthdata.com
+maps | OpenStreetMap | every street | ODbL: name the source, share changed data alike | no | https://www.openstreetmap.org/copyright
+pictures | Wikimedia Commons | photos to look at before you build something | differs for each picture | yes | https://commons.wikimedia.org
+pictures | Openverse | one search over many free picture and sound collections | differs, can be filtered | yes | https://openverse.org
+letters | Google Fonts | letters for games and films | mostly OFL: put the license beside the font | yes | https://fonts.google.com

@@ -1949,6 +1949,36 @@
   "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/scout.md"
  },
  {
+  "id": "walkthrough",
+  "kind": "tool",
+  "title": "A browser game plays itself and is filmed",
+  "files": [
+   "frameworks/walkthrough/walkthrough.py"
+  ],
+  "use": "python3 frameworks/walkthrough/walkthrough.py GAME PLAN.json film.mp4 film",
+  "text": "A player made of rules plays, the clock of the page stands still between two pictures, and the film comes out smooth on a slow computer, with subtitles. First a sheet with three small pictures of every shot. Two players and three plans are with it.",
+  "asked": [
+   "record a gameplay walkthrough automatically",
+   "make a trailer from a browser game",
+   "autoplay a game and film it",
+   "smooth screen recording of a canvas game"
+  ],
+  "licence": "MIT",
+  "links": [],
+  "names": [
+   "autoplay",
+   "gameplay recorder",
+   "walkthrough video",
+   "deterministic capture"
+  ],
+  "folder": "../frameworks/walkthrough",
+  "attributes": {
+   "needs": "playwright, ffmpeg",
+   "sound": false
+  },
+  "page": "https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks/blob/main/parts/pages/walkthrough.md"
+ },
+ {
   "id": "title-shapes",
   "kind": "tool",
   "title": "Which kinds of titles really do better",

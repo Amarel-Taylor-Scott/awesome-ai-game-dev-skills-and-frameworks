@@ -1,0 +1,23 @@
+# you want | use | what we saw
+rich 3D with fur and snow, for everyday films | three.js, on WebGPU if you can | the best light for the least work
+the finest single pictures | Blender, first EEVEE, then Cycles | slow, and worth it for a poster
+many 3D films without a browser | pygfx | quick and plain
+weather, mist, time of day | PlayCanvas or Godot | good air and light without much work
+tails, ears and things that fall by weight | MuJoCo for the movement, another engine for the picture | it does not draw nicely, it moves rightly
+fur like an oil painting | Mitsuba 3 | very slow, crashes now and then
+pixel art, battles, fire | Pyxel | costs next to nothing
+painted, watercolor | Skia, from Python or Node | our choice for daily short films: no browser, no graphics card
+pencil and crayon | p5.js, py5 | hatching looks drawn by hand
+stained glass, smooth color | Synfig | slow, very clean
+neon | anime.js, GStreamer | glow on dark works at once
+clouds of light points | Taichi, ManimGL | thousands of points, one idea
+lines that draw themselves, blueprints | Motion Canvas | the clearest for "how it works"
+charts and mathematics | Manim | exact, a little stiff
+a small file that also runs on a page | Lottie | a poster that moves
+moving words only | Typst | print quality
+a tool in a terminal | VHS, agg | the film is a script
+many versions from data | Remotion | text and 3D together
+joining, titles, sound | MLT, MoviePy | no look of their own
+from space down to a street | MapLibre GL | for routes
+an old atlas with a ship | D3 | no browser needed
+real sky over real land | Cesium, three-geospatial | true horizon and city lights

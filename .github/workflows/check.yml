@@ -14,4 +14,4 @@ jobs:
       - run: npm install --prefix parts --no-audit --no-fund
       - run: node --test test/parts.test.mjs
       - run: docker build -q -t game-parts -f parts/Dockerfile . && docker run -d --name parts -p 8080:8080 game-parts && sleep 2 && curl -sf localhost:8080/health && curl -sf -o /dev/null localhost:8080/three/three.module.js && docker rm -f parts
-      - run: node --test test/repo.test.mjs test/lobby.test.mjs test/factories.test.mjs test/scout.test.mjs
+      - run: node --test test/repo.test.mjs test/lobby.test.mjs test/factories.test.mjs test/scout.test.mjs test/library.test.mjs
